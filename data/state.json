@@ -1786,6 +1786,79 @@
       "status": "incomplete",
       "partialAdded": 2,
       "partialUpdated": 0
+    },
+    {
+      "startedAt": "2026-11-15T20:28:41.489751+00:00",
+      "finishedAt": "2026-11-15T20:31:35.540704+00:00",
+      "sources": [
+        {
+          "name": "Regional Development Victoria",
+          "url": "https://www.rdv.vic.gov.au/news",
+          "status": "failed",
+          "error": "Robots access failed (403); collection stopped"
+        },
+        {
+          "name": "City of Greater Bendigo",
+          "url": "https://www.bendigo.vic.gov.au/about-us/news-and-media",
+          "status": "success",
+          "coverage": {
+            "discoveredLinks": 14,
+            "checkedPages": 14,
+            "windowLimit": 12,
+            "boundedCoverage": true
+          }
+        },
+        {
+          "name": "Greater Shepparton Council",
+          "url": "https://greatershepparton.vic.gov.au/whats-happening/news",
+          "status": "failed",
+          "error": "Network/proxy connection failed: timed out"
+        },
+        {
+          "name": "Mildura Rural City Council",
+          "url": "https://www.mildura.vic.gov.au/Contact-us/News-and-media/Media-Releases",
+          "status": "failed",
+          "error": "Discovery returned no article links; not evidence of no developments"
+        },
+        {
+          "name": "The Shepparton Adviser",
+          "url": "https://www.sheppadviser.com.au/feed/",
+          "status": "success",
+          "coverage": {
+            "discoveredLinks": 1,
+            "checkedPages": 3,
+            "windowLimit": 12,
+            "boundedCoverage": false
+          }
+        },
+        {
+          "name": "Bendigo Times",
+          "url": "https://timesnewsgroup.com.au/bendigotimes/feed/",
+          "status": "success",
+          "coverage": {
+            "discoveredLinks": 10,
+            "checkedPages": 11,
+            "windowLimit": 12,
+            "boundedCoverage": false
+          }
+        },
+        {
+          "name": "Foodmach Careers",
+          "url": "https://foodmach.com.au/jobs/",
+          "status": "success",
+          "coverage": {
+            "discoveredLinks": 0,
+            "checkedPages": 2,
+            "windowLimit": 12,
+            "boundedCoverage": false
+          }
+        }
+      ],
+      "added": 0,
+      "updated": 0,
+      "status": "incomplete",
+      "partialAdded": 2,
+      "partialUpdated": 0
     }
   ],
   "partialRecords": [
@@ -2280,7 +2353,7 @@
       "verification": "source checked",
       "confidence": "Source text checked; commercial relevance is inference",
       "firstDiscovered": "2026-11-05T03:31:40.257994+00:00",
-      "lastChecked": "2026-11-08T20:25:27.760585+00:00",
+      "lastChecked": "2026-11-15T20:29:12.220584+00:00",
       "change": "Unchanged",
       "history": [
         {
@@ -2541,7 +2614,7 @@
       "verification": "source checked",
       "confidence": "Source text checked; commercial relevance is inference",
       "firstDiscovered": "2026-11-05T03:32:58.334451+00:00",
-      "lastChecked": "2026-11-08T20:27:19.012704+00:00",
+      "lastChecked": "2026-11-15T20:31:03.698023+00:00",
       "change": "Unchanged",
       "history": [
         {
@@ -2666,7 +2739,7 @@
       "verification": "source checked",
       "confidence": "Source text checked; commercial relevance is inference",
       "firstDiscovered": "2026-11-05T03:33:18.434311+00:00",
-      "lastChecked": "2026-11-08T20:27:19.015675+00:00",
+      "lastChecked": "2026-11-15T20:31:03.699990+00:00",
       "change": "Unchanged",
       "history": [],
       "evidence": [
@@ -2739,7 +2812,7 @@
       "verification": "source checked",
       "confidence": "Source text checked; commercial relevance is inference",
       "firstDiscovered": "2026-11-05T03:33:18.434311+00:00",
-      "lastChecked": "2026-11-08T20:27:19.015920+00:00",
+      "lastChecked": "2026-11-15T20:31:03.700145+00:00",
       "change": "Unchanged",
       "history": [
         {
@@ -2945,7 +3018,7 @@
       "verification": "source checked",
       "confidence": "Source text checked; commercial relevance is inference",
       "firstDiscovered": "2026-11-05T03:33:42.627491+00:00",
-      "lastChecked": "2026-11-08T20:27:43.650723+00:00",
+      "lastChecked": "2026-11-15T20:31:28.248402+00:00",
       "change": "Unchanged",
       "history": [
         {
@@ -3145,7 +3218,7 @@
       "verification": "source checked",
       "confidence": "Source text checked; commercial relevance is inference",
       "firstDiscovered": "2026-11-05T03:34:10.312128+00:00",
-      "lastChecked": "2026-11-08T20:27:51.004235+00:00",
+      "lastChecked": "2026-11-15T20:31:35.531256+00:00",
       "change": "Unchanged",
       "history": [
         {
@@ -3385,9 +3458,157 @@
       "priority": "Monitor",
       "changedAt": "2026-11-08T20:27:51.005465+00:00",
       "coverageStatus": "Partial coverage — completed source only"
+    },
+    {
+      "id": "A84ff8806963ceba55cfd",
+      "company": "Organisation unverified",
+      "region": "Bendigo",
+      "town": "Bendigo",
+      "geographicMatches": [
+        {
+          "branch": "Bendigo",
+          "town": "Bendigo"
+        }
+      ],
+      "sector": "Industry unverified",
+      "type": "Market trends",
+      "date": "2026-11-09",
+      "headline": "Greater Bendigo welcomes new Mayor and Deputy Mayor",
+      "summary": "\"Small businesses are the lifeblood of our local economy. They create jobs, bring our streets to life and give Greater Bendigo its character. I want Council to keep creating opportunities for businesses to succeed while strengthening Greater Bendigo's reputation as a leader in tourism, innovation and economic development.",
+      "source": "City of Greater Bendigo",
+      "url": "https://www.bendigo.vic.gov.au/about-us/news-and-media/greater-bendigo-welcomes-new-mayor-and-deputy-mayor-0",
+      "state": "New",
+      "note": "",
+      "contact": "Operations / HR / procurement role — name unverified",
+      "contactUrl": "",
+      "relationship": "Unverified",
+      "primarySource": true,
+      "verification": "source checked",
+      "confidence": "Source text checked; commercial relevance is inference",
+      "firstDiscovered": "2026-11-15T20:29:12.225979+00:00",
+      "lastChecked": "2026-11-15T20:29:12.225983+00:00",
+      "change": "New",
+      "history": [],
+      "evidence": [
+        {
+          "url": "https://www.bendigo.vic.gov.au/about-us/news-and-media/greater-bendigo-welcomes-new-mayor-and-deputy-mayor-0",
+          "publisher": "City of Greater Bendigo",
+          "publicationDate": "2026-11-09",
+          "retrievedAt": "2026-11-15T20:29:12.225985+00:00",
+          "sha256": "58354b4159eb0188763f56973355e34e63a2cec55ec4d1044f1e3c40eeb7cd61",
+          "snapshot": "data/evidence/58354b4159eb0188763f56973355e34e63a2cec55ec4d1044f1e3c40eeb7cd61.txt",
+          "quotes": [
+            "\"Small businesses are the lifeblood of our local economy. They create jobs, bring our streets to life and give Greater Bendigo its character. I want Council to keep creating opportunities for businesses to succeed while strengthening Greater Bendigo's reputation as a leader in tourism, innovation and economic development."
+          ]
+        }
+      ],
+      "angle": "Inference: investigate site timing, workforce plans and existing supplier arrangements. External recruitment demand is unconfirmed.",
+      "assessment": {
+        "score": 9,
+        "maximum": 14,
+        "criteria": {
+          "workforceDemand": 4,
+          "serviceRelevance": 0,
+          "timing": 2,
+          "commercialPotential": 0,
+          "evidenceStrength": 3
+        },
+        "priority": "Monitor",
+        "reasons": [
+          "workforceDemand: 4",
+          "serviceRelevance: 0",
+          "timing: 2",
+          "commercialPotential: 0",
+          "evidenceStrength: 3",
+          "Published direct recruitment does not confirm external provider demand.",
+          "Risk, competitor or economic context: separated from sales opportunities."
+        ],
+        "ageDays": 7
+      },
+      "priority": "Monitor",
+      "changedAt": "2026-11-15T20:31:35.538894+00:00",
+      "coverageStatus": "Partial coverage — completed source only"
+    },
+    {
+      "id": "A47788175fd4c313584b3",
+      "company": "Organisation unverified",
+      "region": "Bendigo",
+      "town": "Bendigo",
+      "geographicMatches": [
+        {
+          "branch": "Bendigo",
+          "town": "Bendigo"
+        },
+        {
+          "branch": "Bendigo",
+          "town": "Castlemaine"
+        },
+        {
+          "branch": "Bendigo",
+          "town": "Maryborough"
+        }
+      ],
+      "sector": "Industry unverified",
+      "type": "Expansion & investment",
+      "date": "2026-11-13",
+      "headline": "DUMAWUL bus to help cultural immersion",
+      "summary": "“This new accessible minibus will allow us to transport groups seamlessly across Country, while creating opportunities to expand our cultural offerings into the future.”\n\n“We sincerely thank Bendigo Bank for their generous investment and look forward to seeing this vehicle become a familiar sight across Dja Dja Wurrung Country and Central Victoria.”",
+      "source": "Bendigo Times",
+      "url": "https://timesnewsgroup.com.au/bendigotimes/news/dumawul-bus-to-help-cultural-immersion",
+      "state": "New",
+      "note": "",
+      "contact": "Operations / HR / procurement role — name unverified",
+      "contactUrl": "",
+      "relationship": "Unverified",
+      "primarySource": false,
+      "verification": "source checked",
+      "confidence": "Source text checked; commercial relevance is inference",
+      "firstDiscovered": "2026-11-15T20:31:28.254599+00:00",
+      "lastChecked": "2026-11-15T20:31:28.254601+00:00",
+      "change": "New",
+      "history": [],
+      "evidence": [
+        {
+          "url": "https://timesnewsgroup.com.au/bendigotimes/news/dumawul-bus-to-help-cultural-immersion",
+          "publisher": "Bendigo Times",
+          "publicationDate": "2026-11-13",
+          "retrievedAt": "2026-11-15T20:31:28.254602+00:00",
+          "sha256": "3b292adb057a6d3f0d593ce0df4d54c1efa5ba83a504a846577d021ecfe39585",
+          "snapshot": "data/evidence/3b292adb057a6d3f0d593ce0df4d54c1efa5ba83a504a846577d021ecfe39585.txt",
+          "quotes": [
+            "“This new accessible minibus will allow us to transport groups seamlessly across Country, while creating opportunities to expand our cultural offerings into the future.”",
+            "“We sincerely thank Bendigo Bank for their generous investment and look forward to seeing this vehicle become a familiar sight across Dja Dja Wurrung Country and Central Victoria.”"
+          ]
+        }
+      ],
+      "angle": "Inference: investigate site timing, workforce plans and existing supplier arrangements. External recruitment demand is unconfirmed.",
+      "assessment": {
+        "score": 9,
+        "maximum": 14,
+        "criteria": {
+          "workforceDemand": 2,
+          "serviceRelevance": 3,
+          "timing": 2,
+          "commercialPotential": 0,
+          "evidenceStrength": 2
+        },
+        "priority": "Monitor",
+        "reasons": [
+          "workforceDemand: 2",
+          "serviceRelevance: 3",
+          "timing: 2",
+          "commercialPotential: 0",
+          "evidenceStrength: 2",
+          "Published direct recruitment does not confirm external provider demand."
+        ],
+        "ageDays": 3
+      },
+      "priority": "Monitor",
+      "changedAt": "2026-11-15T20:31:35.538948+00:00",
+      "coverageStatus": "Partial coverage — completed source only"
     }
   ],
-  "lastPartialUpdate": "2026-11-08T20:27:51.005752+00:00",
+  "lastPartialUpdate": "2026-11-15T20:31:35.539132+00:00",
   "lastReprocessing": {
     "at": "2026-11-05T03:36:46.463966+00:00",
     "reason": "Corrected content scope, company attribution and publication metadata using original source snapshots",

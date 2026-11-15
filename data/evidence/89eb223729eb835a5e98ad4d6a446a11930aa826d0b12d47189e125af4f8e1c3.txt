@@ -1,0 +1,431 @@
+	<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Bendigo Times</title>
+	<atom:link href="https://timesnewsgroup.com.au/bendigotimes/feed/" rel="self" type="application/rss+xml" />
+	<link>https://timesnewsgroup.com.au/bendigotimes/</link>
+	<description></description>
+	<lastBuildDate>Sat, 14 Nov 2026 17:00:00 +0000</lastBuildDate>
+	<language>en-AU</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+
+<image>
+	<url>https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2021/02/favicon.png</url>
+	<title>Bendigo Times</title>
+	<link>https://timesnewsgroup.com.au/bendigotimes/</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>Letter calls for problem-solving around Epsom Primary School</title>
+		<link>https://timesnewsgroup.com.au/bendigotimes/news/letter-calls-for-problem-solving-around-epsom-primary-school/</link>
+		
+		<dc:creator><![CDATA[Edwina Williams]]></dc:creator>
+		<pubDate>Sun, 15 Nov 2026 17:00:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://timesnewsgroup.com.au/bendigotimes/?p=119111</guid>
+
+					<description><![CDATA[<img width="640" height="336" src="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-22-1024x538.png" class="webfeedsFeaturedVisual wp-post-image" alt="Epsom Primary School Traffic" style="display: block; margin-bottom: 10px; clear: both; max-width: 100%;" decoding="async" fetchpriority="high" srcset="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-22-1024x538.png 1024w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-22-300x158.png 300w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-22-768x403.png 768w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-22.png 1200w" sizes="(max-width: 640px) 100vw, 640px" /><p>Dear editor, The state government must take responsibility for resolving the traffic problems confronting the Epsom Primary School – after all it was the state government that created the problem in the first place. It shouldn&#8217;t be up to the parents and the City of Greater Bendigo to resolve a problem the government was warned [...]</p>
+<p><a class="btn btn-secondary understrap-read-more-link" href="https://timesnewsgroup.com.au/bendigotimes/news/letter-calls-for-problem-solving-around-epsom-primary-school/">Read More...</a></p>
+<p>The post <a href="https://timesnewsgroup.com.au/bendigotimes/news/letter-calls-for-problem-solving-around-epsom-primary-school/">Letter calls for problem-solving around Epsom Primary School</a> appeared first on <a href="https://timesnewsgroup.com.au/bendigotimes">Bendigo Times</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<img width="640" height="336" src="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-22-1024x538.png" class="webfeedsFeaturedVisual wp-post-image" alt="Epsom Primary School Traffic" style="display: block; margin-bottom: 10px; clear: both; max-width: 100%;" decoding="async" srcset="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-22-1024x538.png 1024w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-22-300x158.png 300w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-22-768x403.png 768w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-22.png 1200w" sizes="(max-width: 640px) 100vw, 640px" /><p>Dear editor,</p>
+<p>The state government must take responsibility for resolving the traffic problems confronting the Epsom Primary School – after all it was the state government that created the problem in the first place.</p>
+<p>It shouldn&#8217;t be up to the parents and the City of Greater Bendigo to resolve a problem the government was warned about years ago and could have avoided.</p>
+<p>The new school should never have been rebuilt on the site of the old school.</p>
+<p>&nbsp;</p>
+<figure id="attachment_30038" aria-describedby="caption-attachment-30038" style="width: 600px" class="wp-caption aligncenter"><img decoding="async" class="wp-image-30038" src="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/South-010626-21-1024_47715.jpg" alt="" width="600" height="600" /><figcaption id="caption-attachment-30038" class="wp-caption-text">Howard Street in front of Epsom Primary School. Photo: Adam Carswell/file</figcaption></figure>
+<p>&nbsp;</p>
+<p>Both the government and the Victorian education department were warned back then the school would face these traffic problems if it remained on the old small and constrained site.</p>
+<p>The issue emerged about 10 years ago when the City of Greater Bendigo was planning for the future needs of the Epsom Hunty corridor, a designated major growth area.</p>
+<p>There was significant debate about whether the school should continue to expand on its original Howard Street site or whether the education department should secure a larger greenfield site elsewhere in Epsom.</p>
+<p>The concern was that the school occupied a relatively constrained historic site when Epsom was experiencing some of the fastest residential growth in Greater Bendigo.</p>
+<p>The arguments raised by council representatives, parents and sections of the community included:</p>
+<p>• The existing site had limited room for future expansion.</p>
+<p>• Traffic congestion and student drop-off problems on Howard Street were becoming increasingly difficult.</p>
+<p>• The school&#8217;s long-term enrolment catchment was growing much faster than had originally been anticipated.</p>
+<p>• A new, larger site could potentially provide better sporting facilities, parking and future classroom capacity.</p>
+<p>• The department ultimately went against the warnings and chose to remain on the existing site. The government then allocated $5.7 million in the 2015-16 State Budget to rebuild and modernise the old school.</p>
+<p>However by 2018 high enrolments were apparently already becoming an issue for the school.</p>
+<p>With the state election this month and the seat of Bendigo East apparently up for grabs, parents have the chance to pressure the state government and the Bendigo East candidates to commit to finding a long-term solution.</p>
+<p>Peter Hargreaves</p>
+<p>Former town planner with the City of Greater Bendigo</p>
+<p>The post <a href="https://timesnewsgroup.com.au/bendigotimes/news/letter-calls-for-problem-solving-around-epsom-primary-school/">Letter calls for problem-solving around Epsom Primary School</a> appeared first on <a href="https://timesnewsgroup.com.au/bendigotimes">Bendigo Times</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>ANZ commits to opening a new branch in Bendigo</title>
+		<link>https://timesnewsgroup.com.au/bendigotimes/news/anz-commits-to-opening-a-new-branch-in-bendigo/</link>
+		
+		<dc:creator><![CDATA[Kieran Iles]]></dc:creator>
+		<pubDate>Sat, 14 Nov 2026 17:00:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://timesnewsgroup.com.au/bendigotimes/?p=119099</guid>
+
+					<description><![CDATA[<img width="640" height="336" src="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-46-1024x538.jpg" class="webfeedsFeaturedVisual wp-post-image" alt="ANZ Bendigo Branch Opening" style="display: block; margin-bottom: 10px; clear: both; max-width: 100%;" decoding="async" loading="lazy" srcset="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-46-1024x538.jpg 1024w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-46-300x158.jpg 300w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-46-768x403.jpg 768w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-46.jpg 1200w" sizes="auto, (max-width: 640px) 100vw, 640px" /><p>Defying the trend of bank closures by some companies, ANZ has announced plans to open a new branch in Bendigo. ANZ general manager of branch network for Victoria Kathleen Jahourb said the move would help the company strengthen its presence in regional Australia, while investing in face-to-face banking in one of Victoria&#8217;s largest and fastest-growing [...]</p>
+<p><a class="btn btn-secondary understrap-read-more-link" href="https://timesnewsgroup.com.au/bendigotimes/news/anz-commits-to-opening-a-new-branch-in-bendigo/">Read More...</a></p>
+<p>The post <a href="https://timesnewsgroup.com.au/bendigotimes/news/anz-commits-to-opening-a-new-branch-in-bendigo/">ANZ commits to opening a new branch in Bendigo</a> appeared first on <a href="https://timesnewsgroup.com.au/bendigotimes">Bendigo Times</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<img width="640" height="336" src="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-46-1024x538.jpg" class="webfeedsFeaturedVisual wp-post-image" alt="ANZ Bendigo Branch Opening" style="display: block; margin-bottom: 10px; clear: both; max-width: 100%;" decoding="async" loading="lazy" srcset="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-46-1024x538.jpg 1024w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-46-300x158.jpg 300w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-46-768x403.jpg 768w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-46.jpg 1200w" sizes="auto, (max-width: 640px) 100vw, 640px" /><p>Defying the trend of bank closures by some companies, ANZ has announced plans to open a new branch in Bendigo.</p>
+<p>ANZ general manager of branch network for Victoria Kathleen Jahourb said the move would help the company strengthen its presence in regional Australia, while investing in face-to-face banking in one of Victoria&#8217;s largest and fastest-growing communities.</p>
+<p>The new branch reflects ANZ&#8217;s long-term commitment to regional Australia and recognises the important role branches continue to play in providing customers and communities with access to cash, face-to-face banking services and support when they need it.</p>
+<p>It also builds on ANZ&#8217;s previously announced $30 million investment in its branch network and the recent expansion of Saturday trading at selected branches across Australia.</p>
+<p>ANZ is currently considering potential locations across Bendigo to identify a site that will best serve customers, provide an accessible and convenient place to bank, and create a great environment for employees to work.</p>
+<p>The bank&#8217;s existing Bendigo branch is located in Mitchell Street.</p>
+<p>Jahour said maintaining access to regional face to-face banking remained a priority for the ANZ.</p>
+<p>&#8220;Branches remain an important part of how many people choose to bank, particularly in regional communities,&#8221; she said.</p>
+<p>&#8220;They provide customers with access to cash, face-to-face banking services and trusted support when they need it most.</p>
+<p>&#8220;Bendigo is a thriving regional community and opening a new branch here demonstrates our commitment to regional Australia while giving local customers another convenient place to do their banking.&#8221;</p>
+<p>The Bendigo branch supports ANZ&#8217;s new Regional Branch Commitment, under which ANZ will maintain a branch presence in every regional community where either ANZ or Suncorp Bank operates today until at least December 2030.</p>
+<p>ANZ has also committed to maintaining at least two branches in regional communities with populations of more than 100,000 people and at least three branches in communities with populations above 200,000.</p>
+<p>The post <a href="https://timesnewsgroup.com.au/bendigotimes/news/anz-commits-to-opening-a-new-branch-in-bendigo/">ANZ commits to opening a new branch in Bendigo</a> appeared first on <a href="https://timesnewsgroup.com.au/bendigotimes">Bendigo Times</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Ruby&#8217;s time to sparkle as Vixens training partner</title>
+		<link>https://timesnewsgroup.com.au/bendigotimes/sport/rubys-time-to-sparkle-as-vixens-training-partner/</link>
+		
+		<dc:creator><![CDATA[Kieran Iles]]></dc:creator>
+		<pubDate>Sat, 14 Nov 2026 17:00:00 +0000</pubDate>
+				<category><![CDATA[Sport]]></category>
+		<guid isPermaLink="false">https://timesnewsgroup.com.au/bendigotimes/?p=119103</guid>
+
+					<description><![CDATA[<img width="640" height="336" src="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-47-1024x538.jpg" class="webfeedsFeaturedVisual wp-post-image" alt="Ruby Turner Vixens Training Partner" style="display: block; margin-bottom: 10px; clear: both; max-width: 100%;" decoding="async" loading="lazy" srcset="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-47-1024x538.jpg 1024w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-47-300x158.jpg 300w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-47-768x403.jpg 768w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-47.jpg 1200w" sizes="auto, (max-width: 640px) 100vw, 640px" /><p>A staple of the Super Netball Reserves competition since its inception, Bendigo Strikers defender Ruby Turner will get the chance to take her game to an even higher level in 2027. Turner, who hails from Bendigo league club Sandhurst and is a multiple premiership winner with the Dragons, has been signed as a Vixens training [...]</p>
+<p><a class="btn btn-secondary understrap-read-more-link" href="https://timesnewsgroup.com.au/bendigotimes/sport/rubys-time-to-sparkle-as-vixens-training-partner/">Read More...</a></p>
+<p>The post <a href="https://timesnewsgroup.com.au/bendigotimes/sport/rubys-time-to-sparkle-as-vixens-training-partner/">Ruby&#8217;s time to sparkle as Vixens training partner</a> appeared first on <a href="https://timesnewsgroup.com.au/bendigotimes">Bendigo Times</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<img width="640" height="336" src="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-47-1024x538.jpg" class="webfeedsFeaturedVisual wp-post-image" alt="Ruby Turner Vixens Training Partner" style="display: block; margin-bottom: 10px; clear: both; max-width: 100%;" decoding="async" loading="lazy" srcset="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-47-1024x538.jpg 1024w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-47-300x158.jpg 300w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-47-768x403.jpg 768w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-47.jpg 1200w" sizes="auto, (max-width: 640px) 100vw, 640px" /><p>A staple of the Super Netball Reserves competition since its inception, Bendigo Strikers defender Ruby Turner will get the chance to take her game to an even higher level in 2027.</p>
+<p>Turner, who hails from Bendigo league club Sandhurst and is a multiple premiership winner with the Dragons, has been signed as a Vixens training partner.</p>
+<p>Recognition of her continued development through the Victorian pathway, Turner joins previously announced training partners Tara Watson, Mia Lavis, Ruby Pekin-Schlicht and Sloan Burton, and fellow new signing Mackenzie O&#8217;Dwyer.</p>
+<p>Now playing her VNL championship netball with Boroondara Express, O&#8217;Dwyer, 19, was a foundation player with the Strikers&#8217; 23-and-under team.</p>
+<p>As a training partner, Turner will have further opportunities to develop within the club&#8217;s high-performance environment.</p>
+<p>Her elevation comes in her third season in the Vixens Academy program and is a reward for her consistency and continued development.</p>
+<p>The 184cm goal keeper and goal defence grew up in Bendigo, where she started playing netball in grade 3.</p>
+<p>She has since competed across state, national and elite development programs.</p>
+<p>Turner began her VNL career with North East Blaze, representing the club from 2020 to 2023 before joining the Strikers for their inaugural season in 2024.</p>
+<p>Her representative achievements include selection in the Victorian 19-and-under team and Australian 19-and-under squad in 2020 and 2021.</p>
+<p>Turner later joined the Collingwood Magpies Academy in 2022 and 2023 before progressing to the Mavericks Academy in 2024.</p>
+<p>In 2025 and 2026, Turner was part of the Vixens Academy team, gaining valuable experience within the club&#8217;s high-performance system, playing for the Vixens Reserves and reaching the VNL finals.</p>
+<p>Outside netball, Turner works as an occupational therapist, combining her professional career with her ongoing commitment to the sport.</p>
+<p>Melbourne Vixens general manager high performance and pathways Sharelle McMahon welcomed Turner and O&#8217;Dwyer to the program.</p>
+<figure id="attachment_30038-2" aria-describedby="caption-attachment-30038-2" style="width: 600px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" class="wp-image-30038" src="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/2dc0a07b-5862-4d85-a_82777.jpg" alt="" width="600" height="600" /><figcaption id="caption-attachment-30038-2" class="wp-caption-text">Ruby Turner has established herself as one of the BFNL&#8217;s premier defenders. Photo: Fort Bend Film Club.</figcaption></figure>
+<p>&nbsp;</p>
+<p>&#8220;It&#8217;s fantastic to see two more athletes who began as juniors, progressed through the Victorian pathway program and represented Victoria earn the opportunity to join our training partner program for 2027,&#8221; McMahon said.</p>
+<p>&#8220;Mackenzie has continued to develop her game through the VNL and Victorian representative programs, while Ruby has shown great consistency and commitment throughout her time in the Vixens Academy.</p>
+<p>&#8220;Both players have worked hard to reach this point and being Vixens training partners will give them a valuable opportunity to continue developing within our high-performance environment, learn from our elite athletes and take the next steps in their netball journeys.&#8221;</p>
+<p>News of her elevation to the training partner program was celebrated by the Bendigo Strikers.</p>
+<p>&#8220;An incredible goal keeper and goal defence who will take the next step in her netball journey following three seasons in the Melbourne Vixens Academy,&#8221; club president Melinda Keighran said.</p>
+<p>&#8220;An exciting opportunity to continue developing, learning and growing in an elite environment, Ruby&#8217;s selection is a testament to her hard work and commitment.</p>
+<p>&#8220;We are incredibly proud of you, Ruby, and can&#8217;t wait to see what comes next.&#8221;</p>
+<p>Turner becomes the first Vixens training partner from Bendigo since Ruby Barkmeyer in 2024 before her full-time return to the Bendigo Football Netball League in 2025.</p>
+<p>Barkmeyer previously spent time on the full-time Vixens roster in 2021-22.</p>
+<p>The two Rubys were on different sides in this year&#8217;s BFNL A-grade grand final, Turner with Sandhurst and Barkmeyer with back-to-back premiers Kangaroo Flat.</p>
+<p>One of Turner&#8217;s partners in defence has been re-signed as a training partner for 2027 by Melbourne Mavericks, after being elevated to a permanent replacement player in 2026.</p>
+<p>Another Striker, goal attack/goal shooter Teal Hocking was a Mavs training partner also this year.</p>
+<p>The post <a href="https://timesnewsgroup.com.au/bendigotimes/sport/rubys-time-to-sparkle-as-vixens-training-partner/">Ruby&#8217;s time to sparkle as Vixens training partner</a> appeared first on <a href="https://timesnewsgroup.com.au/bendigotimes">Bendigo Times</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>from the office of ROLAND ROCCHICCIOLI</title>
+		<link>https://timesnewsgroup.com.au/bendigotimes/living/from-the-office-of-roland-rocchiccioli-36/</link>
+		
+		<dc:creator><![CDATA[Roland Rocchiccioli]]></dc:creator>
+		<pubDate>Sat, 14 Nov 2026 17:00:00 +0000</pubDate>
+				<category><![CDATA[Living]]></category>
+		<guid isPermaLink="false">https://timesnewsgroup.com.au/bendigotimes/?p=119109</guid>
+
+					<description><![CDATA[<img width="640" height="336" src="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-50-1024x538.jpg" class="webfeedsFeaturedVisual wp-post-image" alt="Roland Rocchiccioli Media Critique" style="display: block; margin-bottom: 10px; clear: both; max-width: 100%;" decoding="async" loading="lazy" srcset="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-50-1024x538.jpg 1024w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-50-300x158.jpg 300w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-50-768x403.jpg 768w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-50.jpg 1200w" sizes="auto, (max-width: 640px) 100vw, 640px" /><p>Once, journalism was a noble profession. Its nobility rested in its discipline and integrity. In 1921, C.P. Scott, editor of the Manchester Guardian, set down its creed in seven words: “Comment is free, but facts are sacred”. On that obligation rested the press’s claim to be the Fourth Estate — an institution entitled to hold [...]</p>
+<p><a class="btn btn-secondary understrap-read-more-link" href="https://timesnewsgroup.com.au/bendigotimes/living/from-the-office-of-roland-rocchiccioli-36/">Read More...</a></p>
+<p>The post <a href="https://timesnewsgroup.com.au/bendigotimes/living/from-the-office-of-roland-rocchiccioli-36/">from the office of ROLAND ROCCHICCIOLI</a> appeared first on <a href="https://timesnewsgroup.com.au/bendigotimes">Bendigo Times</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<img width="640" height="336" src="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-50-1024x538.jpg" class="webfeedsFeaturedVisual wp-post-image" alt="Roland Rocchiccioli Media Critique" style="display: block; margin-bottom: 10px; clear: both; max-width: 100%;" decoding="async" loading="lazy" srcset="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-50-1024x538.jpg 1024w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-50-300x158.jpg 300w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-50-768x403.jpg 768w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-50.jpg 1200w" sizes="auto, (max-width: 640px) 100vw, 640px" /><p><strong>Once, journalism was a noble profession. Its nobility rested in its discipline and integrity. In 1921, C.P. Scott, editor of the Manchester Guardian, set down its creed in seven words: “Comment is free, but facts are sacred”.</strong></p>
+<p>On that obligation rested the press’s claim to be the Fourth Estate — an institution entitled to hold power to account because it was, itself, accountable to the truth.</p>
+<p>American critic Neil Postman cautioned that when news is shaped by the demands of entertainment, it stops informing and starts amusing the public: it becomes infotainment whose currency is emotional arousal thriving on conflict, villains, and frauds. Consequently, truth and reputation are surrendered to the format.</p>
+<p>Regularly, police officers are subjected to ad hominem. The ordinary work of policing is never reported — it does not rate a paragraph; however, when a single officer behaves disgracefully the story spawns headlines of embedded “toxic culture” and “systemic rot”. Through fallacious composition — ascribing the fault of one cohort to the thousands of other decent men and women — they are convicted by a shoddy turn of phrase. Every officer is left wearing the slur — guilty by association.</p>
+<p>That is not analysis. It is witting, brazen demonisation. The headline will outlive the facts, and any correction, should it be offered, is buried. Regardless, they publish because outrage sells and decency does not. It is a reprehensible modus operandi: the reputation of honourable people exchanged for ratings and clickbait.</p>
+<p>Repeated aberration eventually becomes fact. Ethically, correspondents asked, always: “Can we establish this?” Now they ask: “Can anyone prove it is not so?” Editorialising, verbal flaccidity, and repetitive media insinuation leave the public ill-informed. It is undermining the stability on which our freedom of the press depends.</p>
+<p>Stripping law enforcement does not establish a freer society. It creates a more frightened ethos in which the law yields to force and society’s most vulnerable are first to suffer. Press distortion for the sake of a headline is not holding power to account.</p>
+<p>Sir Robert Peel, founder of modern policing, said in 1829: “the police are the public, and the public are the police”. They are not an occupying army. They stand between us and anarchy. Every police officer is a fellow Australian in uniform. Theirs is the duty every citizen shares in principle. Officers doing their duty with courage and restraint are viewed with suspicion and contempt by sections of the community whom they are sworn to protect. They are abused in the street for wearing the uniform. Many leave the force. Few are thanked.</p>
+<p>Journalism has an honourable record of exposing egregious wrongdoing; however, the capacity demands precision. An inaccurate generic accusation will travel further and sell better than truth. Conflict and fear generate higher ratings than virtue. Access to the public consciousness comes with onerous responsibility; linguistic exactitude is being discarded; painting with broad brushstrokes to achieve an effect is a profound abrogation.</p>
+<p>Facts are sacred. Press failure to distinguish the conduct of the few from that of the many, or to identify a witness from a bystander, has lowered and betrayed its strict guidelines. Differentiation between minority and majority is imperative. A corrupt unit, or a single criminal officer can be identified, named, and punished. A smear against an entire force is indelible. It does not punish the guilty; it hides them among the innocent and penalises the innocent in their place.</p>
+<p>Those who traffic in insinuation, who sacrifice the innocent for the sake of a headline, and who demonise all the men and women standing between us and lawlessness are entertainers with press passes. The public should treat them with the disdain they deserve.</p>
+<p>Contact <a href="mailto:roland@rolandroc.com" target="_blank" rel="noopener">roland@rolandroc.com</a></p>
+<p>The post <a href="https://timesnewsgroup.com.au/bendigotimes/living/from-the-office-of-roland-rocchiccioli-36/">from the office of ROLAND ROCCHICCIOLI</a> appeared first on <a href="https://timesnewsgroup.com.au/bendigotimes">Bendigo Times</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Spirit, Powercor partner up to aid grassroots clubs</title>
+		<link>https://timesnewsgroup.com.au/bendigotimes/sport/spirit-powercor-partner-up-to-aid-grassroots-clubs/</link>
+		
+		<dc:creator><![CDATA[Kieran Iles]]></dc:creator>
+		<pubDate>Fri, 13 Nov 2026 17:00:00 +0000</pubDate>
+				<category><![CDATA[Sport]]></category>
+		<guid isPermaLink="false">https://timesnewsgroup.com.au/bendigotimes/?p=119077</guid>
+
+					<description><![CDATA[<img width="640" height="336" src="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-34-1-1024x538.jpg" class="webfeedsFeaturedVisual wp-post-image" alt="Bendigo Spirit Powercor Grants" style="display: block; margin-bottom: 10px; clear: both; max-width: 100%;" decoding="async" loading="lazy" srcset="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-34-1-1024x538.jpg 1024w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-34-1-300x158.jpg 300w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-34-1-768x403.jpg 768w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-34-1.jpg 1200w" sizes="auto, (max-width: 640px) 100vw, 640px" /><p>BASKETBALL Bendigo Spirit and long-standing partner Powercor have again teamed-up to give back to local sporting clubs and community groups, launching the new Powercor Community Grants Program for the 2026-27 WNBL season. The initiative will provide clubs and community organisations across Bendigo and surrounding regions with an opportunity to raise valuable funds simply by encouraging [...]</p>
+<p><a class="btn btn-secondary understrap-read-more-link" href="https://timesnewsgroup.com.au/bendigotimes/sport/spirit-powercor-partner-up-to-aid-grassroots-clubs/">Read More...</a></p>
+<p>The post <a href="https://timesnewsgroup.com.au/bendigotimes/sport/spirit-powercor-partner-up-to-aid-grassroots-clubs/">Spirit, Powercor partner up to aid grassroots clubs</a> appeared first on <a href="https://timesnewsgroup.com.au/bendigotimes">Bendigo Times</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<img width="640" height="336" src="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-34-1-1024x538.jpg" class="webfeedsFeaturedVisual wp-post-image" alt="Bendigo Spirit Powercor Grants" style="display: block; margin-bottom: 10px; clear: both; max-width: 100%;" decoding="async" loading="lazy" srcset="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-34-1-1024x538.jpg 1024w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-34-1-300x158.jpg 300w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-34-1-768x403.jpg 768w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-34-1.jpg 1200w" sizes="auto, (max-width: 640px) 100vw, 640px" /><p>BASKETBALL</p>
+<p>Bendigo Spirit and long-standing partner Powercor have again teamed-up to give back to local sporting clubs and community groups, launching the new Powercor Community Grants Program for the 2026-27 WNBL season.</p>
+<p>The initiative will provide clubs and community organisations across Bendigo and surrounding regions with an opportunity to raise valuable funds simply by encouraging their members, families and supporters to attend Bendigo Spirit home games.</p>
+<p>Through the program, participating clubs and community groups will receive a unique ticketing code to share with their networks, with a portion of ticket sales made using that code returned to the nominated organisation.</p>
+<p>For every ticket purchased using their unique code, participating clubs and community groups will receive $2.50 from each child ticket, $5 from each adult ticket and $15 from each family ticket, providing a valuable fundraising opportunity throughout the season.</p>
+<p>Bendigo Spirit general manager Dan Jackson said the program was an exciting way to give back to the community that continues to support the club.</p>
+<p>&#8220;Grassroots sporting clubs and community groups are the heartbeat of regional communities, and we know how much work goes into keeping them running,&#8221; he said.</p>
+<p>&#8220;We&#8217;re incredibly fortunate to have such passionate support throughout Bendigo and the surrounding regions, and this program gives us an opportunity to return that support in a really meaningful way.</p>
+<p>&#8220;Whether it&#8217;s helping a local basketball club purchase new equipment, supporting junior development or providing much-needed funds for community activities, we want to make a positive difference.</p>
+<p>&#8220;Thanks to Powercor, every ticket purchased through a participating club or group&#8217;s code is an opportunity to give something back, while bringing more people together to enjoy Bendigo Spirit basketball.&#8221;</p>
+<p>Powercor general manager of corporate affairs, customer and strategy Scott Russell said the initiative reinforced the organisation&#8217;s commitment to supporting the communities in which it operates.</p>
+<p>&#8220;At Powercor, we&#8217;re proud to support initiatives that make a tangible difference to local communities,&#8221; he said.</p>
+<p>&#8220;Community clubs and organisations play such an important role in bringing people together, and we&#8217;re delighted to partner with Bendigo Spirit on a program that helps them raise funds while celebrating elite women&#8217;s sport.</p>
+<p>&#8220;We look forward to seeing local groups embrace the opportunity and benefit from the program throughout the season.&#8221;</p>
+<p>The program will be promoted across Bendigo Spirit home games and digital channels throughout the season, with local sporting clubs and community groups encouraged to register and get involved.</p>
+<p>The Spirit will play their next home game at Red Energy Arena this Saturday 14 November against Sydney Uni Flames.</p>
+<p>The post <a href="https://timesnewsgroup.com.au/bendigotimes/sport/spirit-powercor-partner-up-to-aid-grassroots-clubs/">Spirit, Powercor partner up to aid grassroots clubs</a> appeared first on <a href="https://timesnewsgroup.com.au/bendigotimes">Bendigo Times</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Big Al going the extra mile for men&#8217;s mental health</title>
+		<link>https://timesnewsgroup.com.au/bendigotimes/news/big-al-going-the-extra-mile-for-mens-mental-health/</link>
+		
+		<dc:creator><![CDATA[Kieran Iles]]></dc:creator>
+		<pubDate>Fri, 13 Nov 2026 17:00:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://timesnewsgroup.com.au/bendigotimes/?p=119080</guid>
+
+					<description><![CDATA[<img width="640" height="853" src="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/Al2_56096-768x1024.jpg" class="webfeedsFeaturedVisual wp-post-image" alt="Big Al Mental Health" style="display: block; margin-bottom: 10px; clear: both; max-width: 100%;" decoding="async" loading="lazy" srcset="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/Al2_56096-768x1024.jpg 768w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/Al2_56096-225x300.jpg 225w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/Al2_56096-1152x1536.jpg 1152w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/Al2_56096.jpg 1200w" sizes="auto, (max-width: 640px) 100vw, 640px" /><p>When it comes to his men&#8217;s mental health advocacy, Alan Thorpe is certainly walking the talk. The much-travelled Ballarat man – affectionately known as Big Al – has never shied away from his own struggles – fueling a steely desire to make a difference in other people&#8217;s lives. &#8220;I&#8217;ve got bipolar, depression, anxiety, trauma, PTSD,&#8221; [...]</p>
+<p><a class="btn btn-secondary understrap-read-more-link" href="https://timesnewsgroup.com.au/bendigotimes/news/big-al-going-the-extra-mile-for-mens-mental-health/">Read More...</a></p>
+<p>The post <a href="https://timesnewsgroup.com.au/bendigotimes/news/big-al-going-the-extra-mile-for-mens-mental-health/">Big Al going the extra mile for men&#8217;s mental health</a> appeared first on <a href="https://timesnewsgroup.com.au/bendigotimes">Bendigo Times</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<img width="640" height="853" src="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/Al2_56096-768x1024.jpg" class="webfeedsFeaturedVisual wp-post-image" alt="Big Al Mental Health" style="display: block; margin-bottom: 10px; clear: both; max-width: 100%;" decoding="async" loading="lazy" srcset="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/Al2_56096-768x1024.jpg 768w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/Al2_56096-225x300.jpg 225w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/Al2_56096-1152x1536.jpg 1152w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/Al2_56096.jpg 1200w" sizes="auto, (max-width: 640px) 100vw, 640px" /><p>When it comes to his men&#8217;s mental health advocacy, Alan Thorpe is certainly walking the talk.</p>
+<p>The much-travelled Ballarat man – affectionately known as Big Al – has never shied away from his own struggles – fueling a steely desire to make a difference in other people&#8217;s lives.</p>
+<p>&#8220;I&#8217;ve got bipolar, depression, anxiety, trauma, PTSD,&#8221; Thorpe said.</p>
+<p>&#8220;It took a long time for me to get the balls to be on social media about it because there is a lot of judgment.</p>
+<figure id="attachment_30038-3" aria-describedby="caption-attachment-30038-3" style="width: 600px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" class="wp-image-30038" src="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/Al3_56383.jpg" alt="" width="600" height="600" /><figcaption id="caption-attachment-30038-3" class="wp-caption-text">Alan Thorpe has undertaken 11 major walks both interstate and across the state, as well as a series of shorter ones. Photo: Kelly Cassidy.</figcaption></figure>
+<p>&nbsp;</p>
+<p>&#8220;But I&#8217;m not shy about it know. By me speaking up, it helps so many people.</p>
+<p>&#8220;The messages I get from people telling me I have inspired them to change their lives, or helped save their lives, it totally blows me away.&#8221;</p>
+<p>That crusade has seen him undertake 11 major walks, including from Victoria to Adelaide twice, Victoria to Canberra, and Ballarat to Geelong, as well as a series of shorter ones.</p>
+<p>He will be at it again this Sunday, making the 11km trek from the Harcourt General Store to the top of Mount Alexander.</p>
+<p>By his own admission, the walk is a comparatively &#8216;small one&#8217; to those he has undertaken in the past.</p>
+<p>&#8220;I&#8217;m doing it with a bloke who grew up there called Nathan Holden, who&#8217;s a tattoo artist in Melbourne,&#8221; he said.</p>
+<p>&#8220;It&#8217;s all about awareness, trying to get blokes to talk up.</p>
+<p>&#8220;We lose one man every three hours in Australia (to suicide) – seven a day.</p>
+<p>&#8220;The ripple effect is just crazy, when it hits families and friends.&#8221;</p>
+<figure id="attachment_30038-4" aria-describedby="caption-attachment-30038-4" style="width: 600px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" class="wp-image-30038" src="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/AL44_58137.jpg" alt="" width="600" height="600" /><figcaption id="caption-attachment-30038-4" class="wp-caption-text">Alan Thorpe and his partner Kelly Cassidy. Photo: Ian Thorpe.</figcaption></figure>
+<p>&nbsp;</p>
+<p>A turning point in his own mental health battles for Thorpe, who was born in Tasmania, raised and educated largely in Melbourne&#8217;s western suburbs, before becoming a bakery owner for 10 years in Kyneton, came when his father took his own life followed by his house burning down.</p>
+<p>&#8220;Five years ago, after reaching a point where I was on suicide watch, I made the decision to turn my life around,&#8221; he said.</p>
+<p>&#8220;I started walking, not only to save my own life, but to give myself a purpose and help others who might be struggling in silence.</p>
+<p>&#8220;Since then, I&#8217;ve walked approximately 6500 kilometres and raised $80,000 for Beyond Blue.&#8221;</p>
+<p>When it came to settling on a means to deliver his message, Thorpe – often mistaken as a bikie and dubbed &#8216;The Walking Bogan&#8217; – knew his walking long distances would get people talking,</p>
+<p>&#8220;I&#8217;m six foot one, covered in tattoos, so I knew it would get attention,&#8221; he said.</p>
+<p>&#8220;The last four years I&#8217;ve been on the TV news about 16 times, been in about 70 newspapers.</p>
+<p>&#8220;You see a bloke like me walking up the highway, you think, what the hell? What&#8217;s this guy doing? Has his motorbike broken down?</p>
+<p>&#8220;It grabs the attention and certainly gets the awareness out there more.&#8221;</p>
+<p>Thorpe has taken his advocacy to another level in more recent times, establishing his own not-for-profit organisation, Big Al&#8217;s Walks for Mental Health.</p>
+<p>&#8220;Through these walks, I use my feet to raise awareness, encourage people to speak openly about mental health, and remind those doing it tough that they are not alone,&#8221; he said.</p>
+<p>&#8220;I want to show people that even when life gets incredibly dark, there can still be hope, purpose and a reason to keep moving forward.</p>
+<p>&#8220;When I started walking I was 155 kilos. The first one f***** me for three days, but I kept going back.</p>
+<p>&#8220;But within two months I was walking 30kms. I&#8217;ve virtually flipped my life around.</p>
+<p>&#8220;On top of mental health awareness, hopefully I am showing people you can turn your life around if you put your mind to it.</p>
+<p>I believe sharing these stories can make a real difference.</p>
+<p>&#8220;If my journey can help even one person feel heard, reach out for support, or realise they&#8217;re not alone, then every step is worth it.&#8221;</p>
+<p>Thorpe is proud to be report he&#8217;s now tipping the scales at 120kgs and walking several kilometres daily.</p>
+<p>His walk from the Harcourt General Store to Mount Alexander starts at 9pm.</p>
+<p>If you or someone you know needs mental health support, visit beyondblue.org.au or call their 24/7 hotline on 1300 22 4636. You can also visit lifeline.org.au or call them on 13 11 14 and help for young people is available at <a href="https://kidshelpline.com.au" target="_blank" rel="noopener">kidshelpline.com.au</a> or by calling them on <a href="tel://1800 55 1800" target="_blank" rel="noopener">1800 55 1800</a>.</p>
+<p>The post <a href="https://timesnewsgroup.com.au/bendigotimes/news/big-al-going-the-extra-mile-for-mens-mental-health/">Big Al going the extra mile for men&#8217;s mental health</a> appeared first on <a href="https://timesnewsgroup.com.au/bendigotimes">Bendigo Times</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>DUMAWUL bus to help cultural immersion</title>
+		<link>https://timesnewsgroup.com.au/bendigotimes/news/dumawul-bus-to-help-cultural-immersion/</link>
+		
+		<dc:creator><![CDATA[Gabriel Garcia]]></dc:creator>
+		<pubDate>Fri, 13 Nov 2026 17:00:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://timesnewsgroup.com.au/bendigotimes/?p=119086</guid>
+
+					<description><![CDATA[<img width="640" height="336" src="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-36-1024x538.jpg" class="webfeedsFeaturedVisual wp-post-image" alt="DUMAWUL Tour Bus" style="display: block; margin-bottom: 10px; clear: both; max-width: 100%;" decoding="async" loading="lazy" srcset="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-36-1024x538.jpg 1024w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-36-300x158.jpg 300w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-36-768x403.jpg 768w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-36.jpg 1200w" sizes="auto, (max-width: 640px) 100vw, 640px" /><p>Dja Dja Wurrung enterprise DUMAWUL has a new tour bus thanks to a $200,000 grant from the Bendigo Bank Community Foundation. Part of the Dja Dja Wurrung Clans Aboriginal Corporation (DJAARA), DUMAWUL runs cultural immersion experiences and cultural competency training courses for both tourists and locals. The new Toyota Coaster, equipped with wheelchair and mobility [...]</p>
+<p><a class="btn btn-secondary understrap-read-more-link" href="https://timesnewsgroup.com.au/bendigotimes/news/dumawul-bus-to-help-cultural-immersion/">Read More...</a></p>
+<p>The post <a href="https://timesnewsgroup.com.au/bendigotimes/news/dumawul-bus-to-help-cultural-immersion/">DUMAWUL bus to help cultural immersion</a> appeared first on <a href="https://timesnewsgroup.com.au/bendigotimes">Bendigo Times</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<img width="640" height="336" src="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-36-1024x538.jpg" class="webfeedsFeaturedVisual wp-post-image" alt="DUMAWUL Tour Bus" style="display: block; margin-bottom: 10px; clear: both; max-width: 100%;" decoding="async" loading="lazy" srcset="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-36-1024x538.jpg 1024w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-36-300x158.jpg 300w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-36-768x403.jpg 768w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-36.jpg 1200w" sizes="auto, (max-width: 640px) 100vw, 640px" /><p>Dja Dja Wurrung enterprise DUMAWUL has a new tour bus thanks to a $200,000 grant from the Bendigo Bank Community Foundation.</p>
+<p>Part of the Dja Dja Wurrung Clans Aboriginal Corporation (DJAARA), DUMAWUL runs cultural immersion experiences and cultural competency training courses for both tourists and locals.</p>
+<p>The new Toyota Coaster, equipped with wheelchair and mobility aid access, will offer a more accessible means of transport for both visitors to the region as well as for Dja Dja Wurrung Elders and community members.</p>
+<p>It is hoped the increased transport capability will lead to more visitor stays on Djaara Country.</p>
+<p>The new minibus stands out due to exterior artwork by Dja Dja Wurrung and Yorta Yorta artist and educator Troy Firebrace.</p>
+<p>The artwork represents movement and travel across Djaara Country.</p>
+<p>DJAARA Group CEO Cassandra Lewis said the new minibus will be crucial to supporting a growing range of community and educational initiatives.</p>
+<p>&#8220;A central priority for DJAARA is ensuring we have the operational capacity to share cultural knowledge and deliver programs across the region,&#8221; Lewis said.</p>
+<p>&#8220;This new accessible minibus will allow us to transport groups seamlessly across Country, while creating opportunities to expand our cultural offerings into the future.&#8221;</p>
+<p>&#8220;We sincerely thank Bendigo Bank for their generous investment and look forward to seeing this vehicle become a familiar sight across Dja Dja Wurrung Country and Central Victoria.&#8221;</p>
+<p>Bendigo Bank Community Foundation CEO David Impey said they were proud to support local initiatives.</p>
+<p>&#8220;Bendigo is our home and we deeply value our relationship with DJAARA and their leadership across the region,&#8221; he said.</p>
+<p>Djaara Country is the traditional lands of the Dja Dja Wurrung people in Central Victoria and encompasses areas including Bendigo, Castlemaine, Maryborough, Ararat, Stawell, Hepburn, and parts of the greater Ballarat region.</p>
+<p>The post <a href="https://timesnewsgroup.com.au/bendigotimes/news/dumawul-bus-to-help-cultural-immersion/">DUMAWUL bus to help cultural immersion</a> appeared first on <a href="https://timesnewsgroup.com.au/bendigotimes">Bendigo Times</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Agnico Eagle backs museum redevelopment; community fundraiser launches</title>
+		<link>https://timesnewsgroup.com.au/bendigotimes/news/agnico-eagle-backs-museum-redevelopment-community-fundraiser-launches/</link>
+		
+		<dc:creator><![CDATA[Kieran Iles]]></dc:creator>
+		<pubDate>Fri, 13 Nov 2026 17:00:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://timesnewsgroup.com.au/bendigotimes/?p=119090</guid>
+
+					<description><![CDATA[<img width="640" height="336" src="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-38-1024x538.jpg" class="webfeedsFeaturedVisual wp-post-image" alt="Bendigo Military Museum Redevelopment" style="display: block; margin-bottom: 10px; clear: both; max-width: 100%;" decoding="async" loading="lazy" srcset="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-38-1024x538.jpg 1024w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-38-300x158.jpg 300w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-38-768x403.jpg 768w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-38.jpg 1200w" sizes="auto, (max-width: 640px) 100vw, 640px" /><p>A redevelopment of the Bendigo Military Museum will shine a light on service personnel from the post-World War II era. The release of plans for the museum’s next permanent exhibition titled Expanding the Story come as the museum launched a community fundraising campaign on Remembrance Day (11 November) to raise $200,000 to complete the project [...]</p>
+<p><a class="btn btn-secondary understrap-read-more-link" href="https://timesnewsgroup.com.au/bendigotimes/news/agnico-eagle-backs-museum-redevelopment-community-fundraiser-launches/">Read More...</a></p>
+<p>The post <a href="https://timesnewsgroup.com.au/bendigotimes/news/agnico-eagle-backs-museum-redevelopment-community-fundraiser-launches/">Agnico Eagle backs museum redevelopment; community fundraiser launches</a> appeared first on <a href="https://timesnewsgroup.com.au/bendigotimes">Bendigo Times</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<img width="640" height="336" src="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-38-1024x538.jpg" class="webfeedsFeaturedVisual wp-post-image" alt="Bendigo Military Museum Redevelopment" style="display: block; margin-bottom: 10px; clear: both; max-width: 100%;" decoding="async" loading="lazy" srcset="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-38-1024x538.jpg 1024w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-38-300x158.jpg 300w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-38-768x403.jpg 768w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-38.jpg 1200w" sizes="auto, (max-width: 640px) 100vw, 640px" /><p>A redevelopment of the Bendigo Military Museum will shine a light on service personnel from the post-World War II era.</p>
+<p>The release of plans for the museum’s next permanent exhibition titled Expanding the Story come as the museum launched a community fundraising campaign on Remembrance Day (11 November) to raise $200,000 to complete the project</p>
+<p>That sum is on top of an already significant contribution from Agnico Eagle, operator of the Fosterville Gold Mine near Bendigo.</p>
+<p>The project will transform the museum’s historic billiards room into a permanent exhibition exploring the experiences of regional Victorian service personnel from the Korean War, Malaya and Borneo, Vietnam, Iraq and Afghanistan through to contemporary peacekeeping and operational service.</p>
+<p>Museum curator Lena Morrison-van Velsen said at its heart would be the people behind the uniforms &#8211; the neighbour who served in Vietnam, the colleague deployed to Iraq, the parent who helped keep the peace in Timor-Leste, or the local whose service took them from regional Victoria to Afghanistan.</p>
+<p>She said Agnico Eagle’s support would help bring these experiences to life for thousands of visitors, including the next generation of Bendigonians.</p>
+<p>“Agnico Eagle has entrusted us with an extraordinary investment in our region’s stories of service and sacrifice,” she said.</p>
+<p>“It gives us the backing to create a place where a veteran can bring their children or grandchildren and say, ‘This is part of my story’, and where a school student can discover that the person behind a moment in history came from their own town.”</p>
+<p>The new exhibition will include personal objects, photographs, veterans’ voices and hands-on interpretation, with the museum calling on veterans and their families to help shape the contents.</p>
+<p>It will highlight the many roles Australians have performed, including infantry, engineering, nursing, transport, signals and humanitarian work.</p>
+<p>Agnico Eagle Australia vice-president Australian Operations Ion Hann said the self-sacrifice of so many of our veterans over the years continues to inspire Agnico Eagle Mines to do more in our communities.</p>
+<p>“This project is about ensuring the stories of local veterans are remembered, understood and shared with future generations,” he said.</p>
+<p>“We are extremely proud to support the Bendigo Military Museum in creating an exhibition that recognises the service and sacrifice of regional Victorians and preserves their place in our community’s history.”</p>
+<p>Bendigo Military Museum chair Stephen Burke said Agnico Eagle’s contribution was a major commitment to the community and its future.</p>
+<p>“By backing this project, Agnico Eagle is helping ensure that the experiences of local service men and women become part of the history we pass on,” he said.</p>
+<p>“We are deeply grateful for their generosity and their confidence in our museum.</p>
+<p>“They have given this project tremendous momentum, and we’re inviting other local businesses and community members to help us carry it forward.”</p>
+<p>According to the Bendigo District RSL, nearly 4000 former Australian Defence Force personnel live and work in the Bendigo electorate.</p>
+<p>Community support through the fundraising campaign will help ensure their service is respectfully recognised and remembered.</p>
+<p>Businesses can contribute through sponsorship, financial support or relevant goods and services, helping preserve significant objects and create engaging displays for families, schools and visitors to Bendigo.</p>
+<p>“This is an opportunity to help build something your staff, customers and families can visit for years to come,” Burke said.</p>
+<p>“To the veterans in our community: this is your opportunity to help shape how your service is remembered.</p>
+<p>“We want the next generation to hear about it directly from you.”</p>
+<p>The post <a href="https://timesnewsgroup.com.au/bendigotimes/news/agnico-eagle-backs-museum-redevelopment-community-fundraiser-launches/">Agnico Eagle backs museum redevelopment; community fundraiser launches</a> appeared first on <a href="https://timesnewsgroup.com.au/bendigotimes">Bendigo Times</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Wehrung pauses career after announcing pregnancy</title>
+		<link>https://timesnewsgroup.com.au/bendigotimes/sport/wehrung-pauses-career-after-announcing-pregnancy/</link>
+		
+		<dc:creator><![CDATA[Kieran Iles]]></dc:creator>
+		<pubDate>Fri, 13 Nov 2026 17:00:00 +0000</pubDate>
+				<category><![CDATA[Sport]]></category>
+		<guid isPermaLink="false">https://timesnewsgroup.com.au/bendigotimes/?p=119097</guid>
+
+					<description><![CDATA[<img width="640" height="336" src="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-2-1-1024x538.jpg" class="webfeedsFeaturedVisual wp-post-image" alt="" style="display: block; margin-bottom: 10px; clear: both; max-width: 100%;" decoding="async" loading="lazy" srcset="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-2-1-1024x538.jpg 1024w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-2-1-300x158.jpg 300w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-2-1-768x403.jpg 768w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-2-1.jpg 1200w" sizes="auto, (max-width: 640px) 100vw, 640px" /><p>Bendigo Spirit guard Abbey Wehrung will miss the remainder of the 2026-27 WNBL season following confirmation from the club that she and fiancé Daniel are expecting their first child. A key member of the Spirit&#8217;s 2024-25 championship-winning team, winning the league sixth player of the year award that season, the 30-year-old played her last game [...]</p>
+<p><a class="btn btn-secondary understrap-read-more-link" href="https://timesnewsgroup.com.au/bendigotimes/sport/wehrung-pauses-career-after-announcing-pregnancy/">Read More...</a></p>
+<p>The post <a href="https://timesnewsgroup.com.au/bendigotimes/sport/wehrung-pauses-career-after-announcing-pregnancy/">Wehrung pauses career after announcing pregnancy</a> appeared first on <a href="https://timesnewsgroup.com.au/bendigotimes">Bendigo Times</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<img width="640" height="336" src="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-2-1-1024x538.jpg" class="webfeedsFeaturedVisual wp-post-image" alt="" style="display: block; margin-bottom: 10px; clear: both; max-width: 100%;" decoding="async" loading="lazy" srcset="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-2-1-1024x538.jpg 1024w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-2-1-300x158.jpg 300w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-2-1-768x403.jpg 768w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-2-1.jpg 1200w" sizes="auto, (max-width: 640px) 100vw, 640px" /><p>Bendigo Spirit guard Abbey Wehrung will miss the remainder of the 2026-27 WNBL season following confirmation from the club that she and fiancé Daniel are expecting their first child.</p>
+<p>A key member of the Spirit&#8217;s 2024-25 championship-winning team, winning the league sixth player of the year award that season, the 30-year-old played her last game of the season in the team&#8217;s 97-83 loss to UC Capitals at Red Energy Arena last Saturday night.</p>
+<p>She scored 12 points, taking her season average through the first four games to 9.2 points per game.</p>
+<p>Born and raised in Daylesford and a product of the strong Ballarat Miners junior basketball program, Wehrung &#8211; who grew up in the Ballarat junior basketball program &#8211; was thrilled to share the news with her teammates first and Spirit fans last Sunday.</p>
+<p>&#8220;We are over the moon and excited to be on this new journey,&#8221; Wehrung said.</p>
+<p>&#8220;This club and its people are such a big part of my life, and I&#8217;m really grateful for the love and support we&#8217;ve received from everyone at the club, not only in this chapter of our lives but for the past five years that I&#8217;ve been with the Spirit.</p>
+<p>&#8220;I cannot thank all the wonderful people at this club enough.&#8221;</p>
+<p>Wehrung, who represented Ballarat Miners during the 2026 NBL1 women&#8217;s season, has played seven of her 13 seasons in the WNBL with the Spirit in two stints from 2018-20 and 2022-26.</p>
+<p>Spirit general manager Dan Jackson said the entire club was delighted for Wehrung.</p>
+<p>&#8220;Abbey is such a valued member of our Spirit family, and we couldn&#8217;t be happier for her and Daniel,&#8221; he said.</p>
+<p>&#8220;Our priority is supporting Abbey as she prepares for this wonderful new chapter in her life, and we look forward to welcoming another little member to the Spirit family.&#8221;</p>
+<p>Jackson said the club would announce a replacement player in due course.</p>
+<p>Her absence will initially leave the team light on, with forward Kelsey Rees sidelined with an ankle injury and reigning league MVP having missed the early part of the season while involved in the WNBA finals series with Atlanta Dream.</p>
+<p>It&#8217;s not unfamiliar territory for the Spirit, who finished third last season after losing five-time championship star and co-captain Marianna Tolo early in their campaign.</p>
+<p>The post <a href="https://timesnewsgroup.com.au/bendigotimes/sport/wehrung-pauses-career-after-announcing-pregnancy/">Wehrung pauses career after announcing pregnancy</a> appeared first on <a href="https://timesnewsgroup.com.au/bendigotimes">Bendigo Times</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Ennis finds solace in big bike ride after bushfires</title>
+		<link>https://timesnewsgroup.com.au/bendigotimes/news/ennis-finds-solace-in-big-bike-ride-after-bushfires/</link>
+		
+		<dc:creator><![CDATA[Kieran Iles]]></dc:creator>
+		<pubDate>Thu, 12 Nov 2026 17:00:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://timesnewsgroup.com.au/bendigotimes/?p=119041</guid>
+
+					<description><![CDATA[<img width="640" height="336" src="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-12-1024x538.jpg" class="webfeedsFeaturedVisual wp-post-image" alt="Great Victorian Bike Ride" style="display: block; margin-bottom: 10px; clear: both; max-width: 100%;" decoding="async" loading="lazy" srcset="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-12-1024x538.jpg 1024w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-12-300x158.jpg 300w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-12-768x403.jpg 768w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-12.jpg 1200w" sizes="auto, (max-width: 640px) 100vw, 640px" /><p>Tackling the 343km TAC Great Victorian Bike Ride for the first time without much training is a challenge. But after what Susannah Ennis has endured this year, it’s miles off from the worst task the single mother of two has been confronted with. The ride will be a well-earned break from the many curveballs she&#8217;s [...]</p>
+<p><a class="btn btn-secondary understrap-read-more-link" href="https://timesnewsgroup.com.au/bendigotimes/news/ennis-finds-solace-in-big-bike-ride-after-bushfires/">Read More...</a></p>
+<p>The post <a href="https://timesnewsgroup.com.au/bendigotimes/news/ennis-finds-solace-in-big-bike-ride-after-bushfires/">Ennis finds solace in big bike ride after bushfires</a> appeared first on <a href="https://timesnewsgroup.com.au/bendigotimes">Bendigo Times</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<img width="640" height="336" src="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-12-1024x538.jpg" class="webfeedsFeaturedVisual wp-post-image" alt="Great Victorian Bike Ride" style="display: block; margin-bottom: 10px; clear: both; max-width: 100%;" decoding="async" loading="lazy" srcset="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-12-1024x538.jpg 1024w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-12-300x158.jpg 300w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-12-768x403.jpg 768w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-04-nov-12.jpg 1200w" sizes="auto, (max-width: 640px) 100vw, 640px" /><p>Tackling the 343km TAC Great Victorian Bike Ride for the first time without much training is a challenge.</p>
+<p>But after what Susannah Ennis has endured this year, it’s miles off from the worst task the single mother of two has been confronted with.</p>
+<p>The ride will be a well-earned break from the many curveballs she&#8217;s been thrown in 2026, a chance to get out of her routine and socialise.</p>
+<p>Ennis’ life, and that of her two children aged 17 and 15, was uprooted on 9 January when their home in Harcourt burned to the ground during the region&#8217;s bushfires.</p>
+<p>The family lost not only their home, but their pets and all their possessions.</p>
+<p>Now living in Quarry Hill, albeit not for much longer, Ennis has branded 2026 as undoubtedly the hardest, most upsetting and stressful year she&#8217;s had.</p>
+<p>“I have two teenage kids and I’m a single parent and had to get everything organised very quickly once we lost everything.</p>
+<p>“All the insurance and the practical things like getting the government to clear land, and things like computers and uniforms because the kids were starting back at school in a few weeks.</p>
+<p>“But I also had to continue working full-time.</p>
+<p>“I long thought about having a holiday or a break.”</p>
+<p>More a recreational cyclist, not affiliated with any club or group, Ennis turned her attention to a long ride, hatching a plan for a getaway.</p>
+<p>“I thought the idea of doing some physical, riding with other people, which is quite social would be really good for me,” the 57-year-old said.</p>
+<p>“Hopefully doing something that physically pushes me will be good for my body and mental health.</p>
+<p>“I didn’t know anyone else who wanted to do it and I’ve never been part of a bike riding club, or anything. I just ride for fun, sometimes with my kids and sometimes without them.</p>
+<p>“(The Great Vic Bike Ride) appealed because you pay a little bit extra and someone puts the tent up for you and three meals a day. There wasn’t a lot of preparation I had to do.&#8221;</p>
+<p>This year’s five-day Great Vic Bike Ride will take participants from Bendigo to Creswick, 20 minutes from Ballarat.</p>
+<p>For the first time this year, riders have a one-day option, taking on the scenic loop ride from Castlemaine on Tuesday 24 November without committing to the full event.</p>
+<p>Poignantly for Ennis, it will travel through some of the areas hardest hit by the fires in Harcourt and Castlemaine, perhaps even past the property where the family’s new home is currently being built and is due for completion in December.</p>
+<p>Along the way, riders will enjoy the rich history, gourmet food and wine and stunning scenery of the Goldfields area, all while soaking up the unique community-minded atmosphere of the Great Vic.</p>
+<p>The ride is a fully catered, tent-based holiday organised by Bicycle Network and featuring extensive on-route support, luggage transfers, entertainment, medical support, bicycle repair facilities, e-bike charging and more.</p>
+<p>For Ennis, who moved to Harcourt from Melbourne four-and-a-half years ago, the 23-27 November ride shapes as a victory lap of sorts on the way to settling back in Harcourt.</p>
+<p>“It’s an exciting phase, where the whole year has felt very stressful, but now we have some things to look forward to,” she said.</p>
+<p>“I am really looking forward to the ride and then I can’t wait until Christmas time when we get the house.”</p>
+<p>The ride will be as equally cathartic as it will be fun for Ennis, a psychotherapist and mental health clinician, who specialises in intergenerational trauma and family/individual counselling.</p>
+<p>“I am looking forward to socialising with people, although I’m sure I’ll have some early nights,” she said.</p>
+<p>“It has been such a hectic year – overwhelming.</p>
+<p>“Coming out of that, it’s beautiful thinking I will be out and about in the fresh air, in the beautiful countryside.</p>
+<p>“Knowing the ride is coming up has really kept me going the last few months.</p>
+<p>“It’s lifted my spirits.</p>
+<p>“I’m really looking forward to that natural exhaustion at the end of the day to be honest.”</p>
+<p>While she concedes she has not done a lot of training, Ennis is undoubtedly fit, having previously cycled as far as 60km in a day, and has stayed active going on long rides on Sundays with family and friends.</p>
+<p>She is already planning to up her riding time when the ride is over.</p>
+<p>“We lost our bikes too in the fire, so I hadn’t done a lot for a while and only started again recently and have felt good,” she said.</p>
+<p>“I’ve only got a basic bike, but the beauty of this ride is it doesn’t take a lot of preparation.”</p>
+<p>The post <a href="https://timesnewsgroup.com.au/bendigotimes/news/ennis-finds-solace-in-big-bike-ride-after-bushfires/">Ennis finds solace in big bike ride after bushfires</a> appeared first on <a href="https://timesnewsgroup.com.au/bendigotimes">Bendigo Times</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+	</channel>
+</rss>

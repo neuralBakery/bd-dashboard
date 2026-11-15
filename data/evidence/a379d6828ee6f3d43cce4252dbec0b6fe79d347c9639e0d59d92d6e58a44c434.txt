@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>The Shepparton Adviser</title>
+	<atom:link href="https://www.sheppadviser.com.au/feed/" rel="self" type="application/rss+xml" />
+	<link>https://www.sheppadviser.com.au/</link>
+	<description>The best source of news in the Goulburn and Murray Valleys</description>
+	<lastBuildDate>Wed, 11 Nov 2026 00:59:21 +0000</lastBuildDate>
+	<language>en-AU</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=7.1.4</generator>
+
+<image>
+	<url>https://www.sheppadviser.com.au/wp-content/uploads/2021/02/Adviser.png</url>
+	<title>The Shepparton Adviser</title>
+	<link>https://www.sheppadviser.com.au/</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>Simonds Homes&#8217; tips for making the most of your home this summer</title>
+		<link>https://www.sheppadviser.com.au/simonds-homes-tips-for-making-the-most-of-your-home-this-summer/</link>
+		
+		<dc:creator><![CDATA[Editor]]></dc:creator>
+		<pubDate>Wed, 11 Nov 2026 00:59:15 +0000</pubDate>
+				<category><![CDATA[Business News]]></category>
+		<category><![CDATA[House & Land Summer 2026]]></category>
+		<category><![CDATA[Display Homes]]></category>
+		<category><![CDATA[Home buyers]]></category>
+		<category><![CDATA[Simonds Homes]]></category>
+		<guid isPermaLink="false">https://www.sheppadviser.com.au/?p=72134</guid>
+
+					<description><![CDATA[<p>From long lunches with family and friends to slow mornings in the sunshine, summer is a season made for enjoying the little things. When your home is designed to embrace both indoor and outdoor living, there&#8217;s even more opportunity to make the most of every moment this summer. We&#8217;ve partnered with Simonds Homes to get [&#8230;]</p>
+<p>The post <a href="https://www.sheppadviser.com.au/simonds-homes-tips-for-making-the-most-of-your-home-this-summer/">Simonds Homes&#8217; tips for making the most of your home this summer</a> appeared first on <a href="https://www.sheppadviser.com.au">The Shepparton Adviser</a>.</p>
+]]></description>
+		
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">72134</post-id>	</item>
+	</channel>
+</rss>
