@@ -1,0 +1,467 @@
+	<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Bendigo Times</title>
+	<atom:link href="https://timesnewsgroup.com.au/bendigotimes/feed/" rel="self" type="application/rss+xml" />
+	<link>https://timesnewsgroup.com.au/bendigotimes/</link>
+	<description></description>
+	<lastBuildDate>Fri, 20 Nov 2026 17:00:00 +0000</lastBuildDate>
+	<language>en-AU</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+
+<image>
+	<url>https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2021/02/favicon.png</url>
+	<title>Bendigo Times</title>
+	<link>https://timesnewsgroup.com.au/bendigotimes/</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>Borlase gets back to business with Spirit after Dream first WNBA season</title>
+		<link>https://timesnewsgroup.com.au/bendigotimes/sport/borlase-gets-back-to-business-with-spirit-after-dream-first-wnba-season/</link>
+		
+		<dc:creator><![CDATA[Kieran Iles]]></dc:creator>
+		<pubDate>Sun, 22 Nov 2026 17:00:00 +0000</pubDate>
+				<category><![CDATA[Sport]]></category>
+		<guid isPermaLink="false">https://timesnewsgroup.com.au/bendigotimes/?p=119248</guid>
+
+					<description><![CDATA[<img width="640" height="336" src="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-18-nov-57-1024x538.jpg" class="webfeedsFeaturedVisual wp-post-image" alt="Isobel Borlase Bendigo Spirit" style="display: block; margin-bottom: 10px; clear: both; max-width: 100%;" decoding="async" fetchpriority="high" srcset="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-18-nov-57-1024x538.jpg 1024w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-18-nov-57-300x158.jpg 300w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-18-nov-57-768x403.jpg 768w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-18-nov-57.jpg 1200w" sizes="(max-width: 640px) 100vw, 640px" /><p>BASKETBALL An exhilarating first season in the Women&#8217;s National Basketball Association (WNBA) was everything Bendigo Spirit star Isobel Borlase had hoped for and more. Back in Bendigo, and importantly for the Spirit, back in the line-up for the first time this WNBL season in a win against Sydney Flames for last Saturday night&#8217;s clash at [...]</p>
+<p><a class="btn btn-secondary understrap-read-more-link" href="https://timesnewsgroup.com.au/bendigotimes/sport/borlase-gets-back-to-business-with-spirit-after-dream-first-wnba-season/">Read More...</a></p>
+<p>The post <a href="https://timesnewsgroup.com.au/bendigotimes/sport/borlase-gets-back-to-business-with-spirit-after-dream-first-wnba-season/">Borlase gets back to business with Spirit after Dream first WNBA season</a> appeared first on <a href="https://timesnewsgroup.com.au/bendigotimes">Bendigo Times</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<img width="640" height="336" src="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-18-nov-57-1024x538.jpg" class="webfeedsFeaturedVisual wp-post-image" alt="Isobel Borlase Bendigo Spirit" style="display: block; margin-bottom: 10px; clear: both; max-width: 100%;" decoding="async" srcset="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-18-nov-57-1024x538.jpg 1024w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-18-nov-57-300x158.jpg 300w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-18-nov-57-768x403.jpg 768w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-18-nov-57.jpg 1200w" sizes="(max-width: 640px) 100vw, 640px" /><p>BASKETBALL</p>
+<p><span style="font-size: 1rem;">An exhilarating first season in the Women&#8217;s National Basketball Association (WNBA) was everything Bendigo Spirit star Isobel Borlase had hoped for and more.</span></p>
+<p>Back in Bendigo, and importantly for the Spirit, back in the line-up for the first time this WNBL season in a win against Sydney Flames for last Saturday night&#8217;s clash at Red Energy, the league&#8217;s reigning MVP has returned all of grateful and better for the experience, and with purpose.</p>
+<p>While Borlase and her Atlanta Dream finished up on the wrong side of the ledger in a 4-3 championship triumph for the Golden State Valkyries, the final series rated as one of the best ever in the league&#8217;s 30-year history, possibly even the best.</p>
+<p>Borlase said the time between game seven of the WNBA finals and her return to training with the Spirit late last week had given her an opportunity to fully reflect on her first season in the world&#8217;s best women&#8217;s basketball competition.</p>
+<p>&#8220;The things I learnt and what a real cool experience that was. And I&#8217;m really grateful about it,&#8221; she said.</p>
+<p>&#8220;The fact that is the standard for women&#8217;s basketball now with those crowds and the level that was being played, to be a part of that was something special.</p>
+<p>&#8220;For Atlanta and the city, it was an organisation people probably didn&#8217;t want to come to, but now it&#8217;s a franchise that is playing in WNBA finals consistently.</p>
+<p>&#8220;That was a win in itself.</p>
+<p>&#8220;I had a really amazing experience over in America and I learnt a lot, but now my focus turns to Bendigo and wanting to help them get back on the winner&#8217;s list.&#8221;</p>
+<p>This year&#8217;s finals were the most watched since 1999, with an average of 1.88 million people viewing the series.</p>
+<p>Game 7, won by the Valkyries 68-63, averaged 3.3 million viewers, making it the most-watched WNBA post-season game ever.</p>
+<p>All seven games were sold out, drawing 123,000 fans at an average of 17,600 per game.</p>
+<p>Those numbers represent the biggest crowds Borlase has &#8216;consistently&#8217; played in front of.</p>
+<p>&#8220;In the Olympics, the crowds were pretty big in Paris,&#8221; she said.</p>
+<p>&#8220;When we played France in Paris, it was 28,000 people. That was big.</p>
+<p>&#8220;But consistently playing in front of 17,000 people, that was an adjustment I had to make, but it was really cool once you start to embrace it.&#8221;</p>
+<p>Originally drafted by the Dream with pick 8 in the 2024 WNBA draft, Borlase deferred her entry until the 2026 season, coming off the back of her stirring WNBL most valuable player award win in 2025-26.</p>
+<p>With the ability of hindsight, the 22-year-old felt the timing of her WNBA debut was perfect.</p>
+<p>&#8220;Absolutely. You never feel 100 per cent ready, but if I was comparing myself to what I was last year to where I am now, I was defintely more ready,&#8221; she said.</p>
+<p>&#8220;For a new challenge, there was so many things to learn. You get exposed to wanting to get better because the basketball is so good and the girls are so talented.</p>
+<p>&#8220;I went at the right time. I was happy with it (the season); it was a year of growth, that&#8217;s how I&#8217;d describe it.</p>
+<p>&#8220;It was getting better with each game. Being a rookie, you don&#8217;t know what your role is going to be on the team, but you eventually work out what you need to work on to try and stay on the court.</p>
+<p>&#8220;I was happy with my first season and hope to get better next year.&#8221;</p>
+<p>While on a ride of a lifetime in the United States, Borlase had one eye on the Spirit back home.</p>
+<p>She admitted it was a hard watch seeing the Spirit slip to 0-5 ahead of her return against the Flames.</p>
+<p>&#8220;It was not the most ideal start that everyone was looking for, but that happens,&#8221; she said.</p>
+<figure id="attachment_30038" aria-describedby="caption-attachment-30038" style="width: 600px" class="wp-caption aligncenter"><img decoding="async" class="wp-image-30038" src="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/Izzy1_33215.jpg" alt="" width="600" height="450" /><figcaption id="caption-attachment-30038" class="wp-caption-text">Izzy Borlase has turned her focus to lifting Bendigo Spirit following an amazing first season in the WNBA with Atlanta Dream. Photo: Kieran Iles.</figcaption></figure>
+<p>&nbsp;</p>
+<p>&#8220;That&#8217;s sport, but we have some really experienced players in our team to help steady us and say it&#8217;s actually okay.</p>
+<p>&#8220;This is just growing pains. It&#8217;s a new group. I haven&#8217;t been here, we&#8217;ve added Kate (new import Kate Martin), we&#8217;ve lost Abbey (Wehrung to pregnancy) – there&#8217;s been some real turbulence in our team.</p>
+<p>&#8220;That&#8217;s okay, it will only make us stronger down the stretch.</p>
+<p>&#8220;I have no doubt we will get some wins on the board and start rolling.&#8221;</p>
+<p>On that front, Borlase is embracing the challenge.</p>
+<p>The Spirit got the ball rolling with a lively win over the Flames, who went into the clash as ladder leaders at 5-1.</p>
+<p>Borlase was quick to find form, pacing the Spirit with 22 points, including 13 in the first-half.</p>
+<p>She rounded out an impressive return match with four rebounds, five assists and two steals.</p>
+<p>The club&#8217;s boom recruit last season, Borlase is especially looking forward to playing more alongside this year&#8217;s gun newcomer Jade Melbourne, who has led the team through the first part of the season in scoring, assists and free throws, including a game-high 25 points against the Flames.</p>
+<p>&#8220;Jade and I have played a little bit together with the Opals and at the AIS, but I&#8217;m hoping to grow our connection and see what we can do,&#8221; Borlase said.</p>
+<p>&#8220;It&#8217;s just exciting for us. Jade and I will hopefully be in the Opals squad for years to come and I hope we can build a connection here and we&#8217;ll be under some really great guidance in KG (Kelsey Griffin) and (Marianna) Tolo, girls who have won together.</p>
+<p>&#8220;I&#8217;m excited to learn and not have as much pressure as say an Olympics or World Cup, where mistakes aren&#8217;t as forgiving.</p>
+<p>&#8220;It will take time; it&#8217;s not just going to happen. It will be ever-growing over the season.</p>
+<p>&#8220;Don&#8217;t look for it to be perfect right away, but we&#8217;ll get better every game.&#8221;</p>
+<p>Borlase insisted she was feeling no pressure of having to carry the load in the wake of the Spirit&#8217;s indifferent start to the season.</p>
+<p>&#8220;It would only be internal that I would put that pressure on myself – it&#8217;s not from the team,&#8221; she said.</p>
+<p>&#8220;They are very understanding of what&#8217;s happened the past few weeks. There&#8217;s no expectation I am going to come in and save the day and that&#8217;s not the reality.</p>
+<p>&#8220;We&#8217;ve got some very talented players on our team – it&#8217;s going to take a full team effort.&#8221;</p>
+<p>The Spirit will make the trek to Townsville this weekend for a Sunday afternoon clash against the defending champion Fire.</p>
+<p>The post <a href="https://timesnewsgroup.com.au/bendigotimes/sport/borlase-gets-back-to-business-with-spirit-after-dream-first-wnba-season/">Borlase gets back to business with Spirit after Dream first WNBA season</a> appeared first on <a href="https://timesnewsgroup.com.au/bendigotimes">Bendigo Times</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Dance and circus studio to celebrate the journey</title>
+		<link>https://timesnewsgroup.com.au/bendigotimes/living/dance-and-circus-studio-to-celebrate-the-journey/</link>
+		
+		<dc:creator><![CDATA[Adam Carswell]]></dc:creator>
+		<pubDate>Sun, 22 Nov 2026 17:00:00 +0000</pubDate>
+				<category><![CDATA[Living]]></category>
+		<guid isPermaLink="false">https://timesnewsgroup.com.au/bendigotimes/?p=119257</guid>
+
+					<description><![CDATA[<img width="640" height="336" src="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-18-nov-59-1024x538.jpg" class="webfeedsFeaturedVisual wp-post-image" alt="Stage 29 Studios Bendigo" style="display: block; margin-bottom: 10px; clear: both; max-width: 100%;" decoding="async" loading="lazy" srcset="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-18-nov-59-1024x538.jpg 1024w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-18-nov-59-300x158.jpg 300w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-18-nov-59-768x403.jpg 768w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-18-nov-59.jpg 1200w" sizes="auto, (max-width: 640px) 100vw, 640px" /><p>East Bendigo dance, fitness and aerial circus arts academy Stage 29 Studios presents its annual spectacular at Ulumbarra Theatre next Saturday over two performances &#8211; one in the early afternoon (dance) and the other early evening (aerial and pole spectacular). Studio director and owner Jennifer Turner said Continuum, a &#8220;celebration of where we&#8217;ve come from, [...]</p>
+<p><a class="btn btn-secondary understrap-read-more-link" href="https://timesnewsgroup.com.au/bendigotimes/living/dance-and-circus-studio-to-celebrate-the-journey/">Read More...</a></p>
+<p>The post <a href="https://timesnewsgroup.com.au/bendigotimes/living/dance-and-circus-studio-to-celebrate-the-journey/">Dance and circus studio to celebrate the journey</a> appeared first on <a href="https://timesnewsgroup.com.au/bendigotimes">Bendigo Times</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<img width="640" height="336" src="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-18-nov-59-1024x538.jpg" class="webfeedsFeaturedVisual wp-post-image" alt="Stage 29 Studios Bendigo" style="display: block; margin-bottom: 10px; clear: both; max-width: 100%;" decoding="async" loading="lazy" srcset="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-18-nov-59-1024x538.jpg 1024w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-18-nov-59-300x158.jpg 300w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-18-nov-59-768x403.jpg 768w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-18-nov-59.jpg 1200w" sizes="auto, (max-width: 640px) 100vw, 640px" /><p>East Bendigo dance, fitness and aerial circus arts academy Stage 29 Studios presents its annual spectacular at Ulumbarra Theatre next Saturday over two performances &#8211; one in the early afternoon (dance) and the other early evening (aerial and pole spectacular).</p>
+<p>Studio director and owner Jennifer Turner said Continuum, a &#8220;celebration of where we&#8217;ve come from, where we are now and where we&#8217;re going next,&#8221; is being staged across two shows to feature all students.</p>
+<p>&#8220;We have 200 in the dance show and 195 in the aerial show, so if we put them together you&#8217;d have an eight hour concert,&#8221; she said.</p>
+<p>&#8220;There&#8217;s 60 routines across the two and our performers range from from 15 months to 75.&#8221;</p>
+<p>According to Turner a large portion of the performers will be adults, closely reflecting the membership demographic of the studio itself.</p>
+<p>&#8220;We have a very strong community here and we have a massive adult base,&#8221; she said.</p>
+<p>&#8220;People that have danced as a child and want to come back to their dancing, it&#8217;s their space.</p>
+<p>&#8220;They come here to unwind, they come here to reset, they come back to it and realise what a passion it is.&#8221;</p>
+<p>Both performances will also feature local drag performer and entertainer Miss Polly Filla, who Turner described as a long-time friend.</p>
+<figure id="attachment_30038-2" aria-describedby="caption-attachment-30038-2" style="width: 600px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" class="wp-image-30038" src="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/CONT2_68296.jpg" alt="" width="600" height="424" /><figcaption id="caption-attachment-30038-2" class="wp-caption-text">A large portion of the performers will be adults, closely reflecting the membership demographic of the studio. Photo: Jennifer Turner/supplied.</figcaption></figure>
+<p>&nbsp;</p>
+<p>&#8220;We&#8217;re an all-inclusive studio and Polly&#8217;s a big part of that,&#8221; she said.</p>
+<p>&#8220;We welcome everyone here.</p>
+<p>&#8220;Everyone&#8217;s accepted, shapes and sizes or whatever they identify as, whatever they are, they&#8217;re welcome.</p>
+<p>&#8220;This is a safe space for everybody.&#8221;</p>
+<p>Turner encouraged interested parties to come along on Saturday to be amazed by the performers.</p>
+<p>&#8220;It&#8217;s such a costly exercise, it&#8217;s going to cost us a fortune,&#8221; she said.</p>
+<p>&#8220;But, Bendigo&#8217;s never seen anything like what we&#8217;re taking to the theatre.</p>
+<p>&#8220;We&#8217;re not professionals, but the show is presented professionally for sure.</p>
+<p>&#8220;It&#8217;s quite exciting for Bendigo to see what we are, who we are and what we do.&#8221;</p>
+<p>Continuum takes place at Ulumbarra Theatre next Saturday 28 November, from 1pm and 6pm.</p>
+<p>Tickets can be purchased at <a href="http://boxoffice.gotix.com.au" target="_blank" rel="noopener">boxoffice.gotix.com.au</a></p>
+<p>The post <a href="https://timesnewsgroup.com.au/bendigotimes/living/dance-and-circus-studio-to-celebrate-the-journey/">Dance and circus studio to celebrate the journey</a> appeared first on <a href="https://timesnewsgroup.com.au/bendigotimes">Bendigo Times</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>&#8216;I&#8217;ve heard great things&#8217;: Spirit import touches down</title>
+		<link>https://timesnewsgroup.com.au/bendigotimes/sport/ive-heard-great-things-spirit-import-touches-down/</link>
+		
+		<dc:creator><![CDATA[Kieran Iles]]></dc:creator>
+		<pubDate>Sun, 22 Nov 2026 17:00:00 +0000</pubDate>
+				<category><![CDATA[Sport]]></category>
+		<guid isPermaLink="false">https://timesnewsgroup.com.au/bendigotimes/?p=119263</guid>
+
+					<description><![CDATA[<img width="640" height="336" src="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-18-nov-61-1024x538.jpg" class="webfeedsFeaturedVisual wp-post-image" alt="Kate Martin Bendigo Spirit" style="display: block; margin-bottom: 10px; clear: both; max-width: 100%;" decoding="async" loading="lazy" srcset="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-18-nov-61-1024x538.jpg 1024w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-18-nov-61-300x158.jpg 300w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-18-nov-61-768x403.jpg 768w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-18-nov-61.jpg 1200w" sizes="auto, (max-width: 640px) 100vw, 640px" /><p>BASKETBALL Bendigo Spirit have been quick to settle on a replacement for pregnant championship guard Abbey Wehrung, unveiling American import Kate Martin as the newest member of their roster. Martin arrives in Bendigo following three seasons in the Women&#8217;s National Basketball Association (WNBA), most recently representing Chicago Sky. She previously represented Golden State Valkyries, Los [...]</p>
+<p><a class="btn btn-secondary understrap-read-more-link" href="https://timesnewsgroup.com.au/bendigotimes/sport/ive-heard-great-things-spirit-import-touches-down/">Read More...</a></p>
+<p>The post <a href="https://timesnewsgroup.com.au/bendigotimes/sport/ive-heard-great-things-spirit-import-touches-down/">&#8216;I&#8217;ve heard great things&#8217;: Spirit import touches down</a> appeared first on <a href="https://timesnewsgroup.com.au/bendigotimes">Bendigo Times</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<img width="640" height="336" src="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-18-nov-61-1024x538.jpg" class="webfeedsFeaturedVisual wp-post-image" alt="Kate Martin Bendigo Spirit" style="display: block; margin-bottom: 10px; clear: both; max-width: 100%;" decoding="async" loading="lazy" srcset="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-18-nov-61-1024x538.jpg 1024w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-18-nov-61-300x158.jpg 300w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-18-nov-61-768x403.jpg 768w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-18-nov-61.jpg 1200w" sizes="auto, (max-width: 640px) 100vw, 640px" /><p>BASKETBALL</p>
+<p>Bendigo Spirit have been quick to settle on a replacement for pregnant championship guard Abbey Wehrung, unveiling American import Kate Martin as the newest member of their roster.</p>
+<p>Martin arrives in Bendigo following three seasons in the Women&#8217;s National Basketball Association (WNBA), most recently representing Chicago Sky.</p>
+<p>She previously represented Golden State Valkyries, Los Angeles Sparks and Las Vegas Aces.</p>
+<p>The 26-year-old has joined the Spirit as a replacement player for Wehrung, who will miss the remainder of the season following the exciting news that she is expecting her first child.</p>
+<p>Martin debuted in the Spirit&#8217;s thumping 97-70 victory over Sydney Flames at Red Energy Arena last Saturday afternoon.</p>
+<p>Coming off the bench, Martin finished with five points, three rebounds and two steals.</p>
+<p>It was a solid first outing, having only landed in Melbourne on Friday morning, before being whisked to her first training session at Bendigo early Friday afternoon.</p>
+<p>Originally selected by the Aces with the 18th overall pick in the 2024 WNBA Draft, Martin spent her rookie season in Las Vegas before joining Golden State for its inaugural WNBA campaign in 2025.</p>
+<p>The 183cm guard is arguably best known for her highly successful college career at the University of Iowa, where she played alongside global basketball superstar Caitlin Clark.</p>
+<p>A key member of the Hawkeyes&#8217; starting line-up, Martin helped Iowa reach back-to-back NCAA Championship games in 2023 and 2024, establishing herself as a respected leader and a versatile, hard-working player.</p>
+<p>Martin has also competed in Unrivaled, the high-profile American three-on-three basketball league featuring some of the biggest names in women&#8217;s basketball.</p>
+<p>She appeared in 19 games for the Sky this season, after joining the team on a developmental contract.</p>
+<p>Martin, who hails from Illinois, is looking forward to the opportunity to join the Spirit and experience Australian basketball.</p>
+<p>&#8220;I&#8217;m really excited to be joining the Bendigo Spirit and becoming part of such a successful program,&#8221; Martin said.</p>
+<p>&#8220;I&#8217;ve heard great things about the WNBL and the standard of basketball in Australia, so I&#8217;m looking forward to challenging myself in a new environment.</p>
+<p>&#8220;Bendigo has a really talented group and a strong team culture, and I&#8217;m excited to get to work, meet my teammates and hopefully contribute to another successful season.&#8221;</p>
+<p>Spirit general manager Dan Jackson believed Martin would be an exciting addition to the Spirit roster, which</p>
+<p>has faced some early challenges through the absence of reigning league MVP Izzy Borlase due to WNBA commitments and an injury to Kelsey Rees.</p>
+<p>&#8220;Kate is a fantastic signing for our club and brings a wealth of experience from some of the best basketball environments in the world,&#8221; he said.</p>
+<p>&#8220;She&#8217;s a tough competitor, a strong defender and a very capable outside shooter, but what really stands out is her basketball IQ, leadership and willingness to do whatever the team needs.</p>
+<p>&#8220;She&#8217;s played alongside some of the biggest names in the game and has built a reputation as an outstanding teammate, which is something we really value here at Bendigo.</p>
+<p>&#8220;While we&#8217;re obviously disappointed not to have Abbey on court for the remainder of the season, we&#8217;re absolutely thrilled for her and Daniel, and we&#8217;re excited about what Kate will bring to our group.&#8221;</p>
+<p>Spirit coach Kennedy Kereama was full of praise for Martin&#8217;s impact in her WNBL debut, especially having not even trained with the team beforehand.</p>
+<p>&#8220;I think Kate produced great numbers and great energy for us,&#8221; he said.</p>
+<p>&#8220;She was plus 26 in plus-minus; some of the little things she did for us were huge, Playing defence, contesting rebounds, being able to space the floor for us.</p>
+<p>&#8220;Like any player, it always takes time to acclimatise to the level of play.</p>
+<p>&#8220;We certainly have a talented team here, with a lot of experience that will help her acclimatise very quickly to the styler of play.</p>
+<p>&#8220;She&#8217;s incredibly smart and has an incredibly high IQ. She knows a lot about this league and a lot about the players that play in it. Not just the most experienced players and the players in the WNBA, but she knows a lot of the collegiate players.</p>
+<p>&#8220;She&#8217;s going to be an incredible asset this team and I&#8217;m really looking forward to watching her continually evolve.&#8221;</p>
+<p>A tough initiation for Martin will continue this weekend, with the Spirit set for a showdown against the defending WNBL champions Townsville Fire in Queensland this Sunday.</p>
+<p>Her WNBL debut and first win in Spirit colours came against a Flames team which went into last weekend&#8217;s clash on top of the ladder with an impressive 5-1 record.</p>
+<p>The post <a href="https://timesnewsgroup.com.au/bendigotimes/sport/ive-heard-great-things-spirit-import-touches-down/">&#8216;I&#8217;ve heard great things&#8217;: Spirit import touches down</a> appeared first on <a href="https://timesnewsgroup.com.au/bendigotimes">Bendigo Times</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Gender-based violence targeted over 16 days</title>
+		<link>https://timesnewsgroup.com.au/bendigotimes/news/gender-based-violence-targeted-over-16-days/</link>
+		
+		<dc:creator><![CDATA[Adam Carswell]]></dc:creator>
+		<pubDate>Sun, 22 Nov 2026 17:00:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://timesnewsgroup.com.au/bendigotimes/?p=119272</guid>
+
+					<description><![CDATA[<img width="640" height="336" src="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-18-nov-63-1024x538.jpg" class="webfeedsFeaturedVisual wp-post-image" alt="16 Days of Activism" style="display: block; margin-bottom: 10px; clear: both; max-width: 100%;" decoding="async" loading="lazy" srcset="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-18-nov-63-1024x538.jpg 1024w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-18-nov-63-300x158.jpg 300w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-18-nov-63-768x403.jpg 768w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-18-nov-63.jpg 1200w" sizes="auto, (max-width: 640px) 100vw, 640px" /><p>A service at St Paul&#8217;s Anglican Cathedral in Myers Street encouraging quiet contemplation will be held next Wednesday to mark the opening of this year&#8217;s local 16 Days of Activism Against Gender-based Violence campaign. The program runs through to Thursday 10 December, International Human Rights Day, which commemorates the adoption of the Universal Declaration of [...]</p>
+<p><a class="btn btn-secondary understrap-read-more-link" href="https://timesnewsgroup.com.au/bendigotimes/news/gender-based-violence-targeted-over-16-days/">Read More...</a></p>
+<p>The post <a href="https://timesnewsgroup.com.au/bendigotimes/news/gender-based-violence-targeted-over-16-days/">Gender-based violence targeted over 16 days</a> appeared first on <a href="https://timesnewsgroup.com.au/bendigotimes">Bendigo Times</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<img width="640" height="336" src="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-18-nov-63-1024x538.jpg" class="webfeedsFeaturedVisual wp-post-image" alt="16 Days of Activism" style="display: block; margin-bottom: 10px; clear: both; max-width: 100%;" decoding="async" loading="lazy" srcset="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-18-nov-63-1024x538.jpg 1024w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-18-nov-63-300x158.jpg 300w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-18-nov-63-768x403.jpg 768w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/tng-18-nov-63.jpg 1200w" sizes="auto, (max-width: 640px) 100vw, 640px" /><p>A service at St Paul&#8217;s Anglican Cathedral in Myers Street encouraging quiet contemplation will be held next Wednesday to mark the opening of this year&#8217;s local 16 Days of Activism Against Gender-based Violence campaign.</p>
+<p>The program runs through to Thursday 10 December, International Human Rights Day, which commemorates the adoption of the Universal Declaration of Human Rights on that date in 1948.</p>
+<p>Greater Bendigo Against Family Violence Committee chair Margaret Singe said with the local constabulary responding to six or seven incidents a day, the principal aim of the initiative is to encourage victims to get help.</p>
+<p>Singe said it&#8217;s also important to educate people that family violence is not always purely physical.</p>
+<p>&#8220;It extends out to all those other forms of abuse &#8211; emotional, psychological, financial,&#8221; she said.</p>
+<p>&#8220;If they&#8217;re in a relationship, it might be their first relationship and it&#8217;s been that way since day one, then it becomes a normal part of their life.&#8221;</p>
+<p>The former police officer urged the community to attend a 16 Days event, such as the Walk and Run Against Family Violence in the Canterbury Park precinct, Eaglehawk on Saturday 28 November.</p>
+<p>There are also a range of other happenings including cricket matches, art exhibitions, workshops, coffees with a cop, pop-ups, family days, webinars, films and conversations to get involved in.</p>
+<p>&#8220;Whether it&#8217;s attending an event, learning where to get help, or supporting someone you know &#8211; every step matters,&#8221; she said.</p>
+<p>&#8220;Gender-based violence is preventable and something seen or heard at one of our events could be a step towards prevention.&#8221;</p>
+<p>Diocesan president of Anglican women&#8217;s organisation the Mothers Union Jennifer Devlin said the Wednesday evening vigil at St Paul&#8217;s will be an opportunity to remember those who have been affected.</p>
+<p>&#8220;It&#8217;s a safe space that people can come and just be,&#8221; she said.</p>
+<p>&#8220;Nothing&#8217;s required of them, just&#8230; be comforted by others or by being in their presence.</p>
+<p>&#8220;It&#8217;s respecting those mostly women that have lost their lives throughout Australia in the last year.</p>
+<p>&#8220;It&#8217;s a precious individual that lost their life in fear and in distress.&#8221;</p>
+<p>Visit <a href="http://bendigo.vic.gov.au/events/16-days-activism-against-gender-based-violence" target="_blank" rel="noopener">bendigo.vic.gov.au/events/16-days-activism-against-gender-based-violence</a></p>
+<p>If you or someone you know is dealing with issues resulting from sexual or physical abuse, help is available from CASA on 1800 806 292 or <a href="http://casacv.org.au" target="_blank" rel="noopener">casacv.org.au</a>, Lifeline on 13 11 14 or <a href="http://lifeline.org.au" target="_blank" rel="noopener">lifeline.org.au</a>, and 1800 Respect on 1800 737 732.</p>
+<p>The post <a href="https://timesnewsgroup.com.au/bendigotimes/news/gender-based-violence-targeted-over-16-days/">Gender-based violence targeted over 16 days</a> appeared first on <a href="https://timesnewsgroup.com.au/bendigotimes">Bendigo Times</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Local artist profile: Avery Reid</title>
+		<link>https://timesnewsgroup.com.au/bendigotimes/living/local-artist-profile-avery-reid/</link>
+		
+		<dc:creator><![CDATA[Adam Carswell]]></dc:creator>
+		<pubDate>Sat, 21 Nov 2026 17:00:00 +0000</pubDate>
+				<category><![CDATA[Living]]></category>
+		<guid isPermaLink="false">https://timesnewsgroup.com.au/bendigotimes/?p=119267</guid>
+
+					<description><![CDATA[<img width="640" height="336" src="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/18nov-tng-39-1024x538.jpg" class="webfeedsFeaturedVisual wp-post-image" alt="Avery Reid sculptor" style="display: block; margin-bottom: 10px; clear: both; max-width: 100%;" decoding="async" loading="lazy" srcset="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/18nov-tng-39-1024x538.jpg 1024w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/18nov-tng-39-300x158.jpg 300w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/18nov-tng-39-768x403.jpg 768w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/18nov-tng-39.jpg 1200w" sizes="auto, (max-width: 640px) 100vw, 640px" /><p>This week we chat with local sculptor Avery Reid, who said their style was developed through a lived experience of chaos that words could not convey. What motivated you to take up sculpting? My whole life has been surrounded by sculpture. As a kid I spent lots of time in my father&#8217;s workshop playing and [...]</p>
+<p><a class="btn btn-secondary understrap-read-more-link" href="https://timesnewsgroup.com.au/bendigotimes/living/local-artist-profile-avery-reid/">Read More...</a></p>
+<p>The post <a href="https://timesnewsgroup.com.au/bendigotimes/living/local-artist-profile-avery-reid/">Local artist profile: Avery Reid</a> appeared first on <a href="https://timesnewsgroup.com.au/bendigotimes">Bendigo Times</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<img width="640" height="336" src="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/18nov-tng-39-1024x538.jpg" class="webfeedsFeaturedVisual wp-post-image" alt="Avery Reid sculptor" style="display: block; margin-bottom: 10px; clear: both; max-width: 100%;" decoding="async" loading="lazy" srcset="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/18nov-tng-39-1024x538.jpg 1024w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/18nov-tng-39-300x158.jpg 300w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/18nov-tng-39-768x403.jpg 768w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/18nov-tng-39.jpg 1200w" sizes="auto, (max-width: 640px) 100vw, 640px" /><p>This week we chat with local sculptor Avery Reid, who said their style was developed through a lived experience of chaos that words could not convey.</p>
+<p>What motivated you to take up sculpting?</p>
+<p>My whole life has been surrounded by sculpture.</p>
+<p>As a kid I spent lots of time in my father&#8217;s workshop playing and creating with the offcuts from his own work.</p>
+<p>I developed an eye for form with his guidance and my ravenous curiosity.</p>
+<p>How would you describe your style?</p>
+<p>&#8220;Biomorphic wabi sabi&#8221;, using natural abstract shapes to evoke a human response.</p>
+<p>This was developed through a lived experience of chaos that words could not convey.</p>
+<p>I&#8217;ve been obsessed with the harmony of discord, entropy and imperfection.</p>
+<p>This rationalisation of the absurd world we live in has (driven) my aesthetic development.</p>
+<p>Which other artists inspire you?</p>
+<p>Outside of my father, Isamu Noguchi for his ability to transcend above the barriers of the traditional art world.</p>
+<p>Another favourite of mine is Egon Schiele.</p>
+<p>His understanding of form and flow was groundbreaking for his time.</p>
+<p>To have achieved so much in such a short period is inspiring to me.</p>
+<p>Have you had any mentors over your career so far?</p>
+<p>The world is my mentor, it has given me the ammunition to create and will continue as long as I choose to appreciate its subtlety and strength.</p>
+<p>Nuance is also an important mentor.</p>
+<p>The idea that we all see the same world around us yet it all means something different to each drives me to create art that people can see parts of themselves through.</p>
+<p>What are some highlights you have from your time following your pursuits so far?</p>
+<p>Definitely the first exhibition I got to be a part of, it was about the seven deadly sins.</p>
+<p>I chose the sin of sloth as I always thought it a misunderstood sin.</p>
+<p>Instead of it being an intrinsic part of living, it&#8217;s what happens when the weights of expectations asphyxiates your ability to live.</p>
+<p>How can people check out your work online?</p>
+<p>My art page on instagram is @studioaveryreid.</p>
+<p>What are you working on at the moment?</p>
+<p>I will be a part of an upcoming local artists market at Let&#8217;s Chat Park on (Sunday) 22 November where I will be selling my hand-forged metal bracelets.</p>
+<p>Where do you see yourself with your pursuits in a couple of years? What about in 10 years?</p>
+<p>I have great dreams to be able to create all day forever, but I&#8217;m still young and it&#8217;s hard to know what the world will look like in the years to come.</p>
+<p>I do have plans for a big group exhibit titled Wonder, so I hope that will come to fruition in the near future.</p>
+<p>What would you say to young regional aspiring artists who are thinking of making a go of the creative life?</p>
+<p>Believe in yourself and put yourself in a space for success.</p>
+<p>I moved back to Australia when I was 19 to pursue art.</p>
+<p>After not making much for nearly a decade I ended up in the last place I would&#8217;ve expected it to work.</p>
+<p>I had no connections when I came to Bendigo, but through putting myself out there and finding who is doing cool stuff you will be surprised.</p>
+<p>I didn&#8217;t think it would work but now I&#8217;ve exhibited and have commissions and places to sell my work, so if I can do it anyone reading this could too.</p>
+<p>The post <a href="https://timesnewsgroup.com.au/bendigotimes/living/local-artist-profile-avery-reid/">Local artist profile: Avery Reid</a> appeared first on <a href="https://timesnewsgroup.com.au/bendigotimes">Bendigo Times</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Old Church embraces cutting edge of creative discourse</title>
+		<link>https://timesnewsgroup.com.au/bendigotimes/living/old-church-embraces-cutting-edge-of-creative-discourse/</link>
+		
+		<dc:creator><![CDATA[Adam Carswell]]></dc:creator>
+		<pubDate>Sat, 21 Nov 2026 17:00:00 +0000</pubDate>
+				<category><![CDATA[Living]]></category>
+		<guid isPermaLink="false">https://timesnewsgroup.com.au/bendigotimes/?p=119274</guid>
+
+					<description><![CDATA[<img width="640" height="427" src="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/RV1_99107-1-1024x683.jpg" class="webfeedsFeaturedVisual wp-post-image" alt="Bendigo Writers Residence" style="display: block; margin-bottom: 10px; clear: both; max-width: 100%;" decoding="async" loading="lazy" srcset="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/RV1_99107-1-1024x683.jpg 1024w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/RV1_99107-1-300x200.jpg 300w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/RV1_99107-1-768x512.jpg 768w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/RV1_99107-1-272x182.jpg 272w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/RV1_99107-1.jpg 1200w" sizes="auto, (max-width: 640px) 100vw, 640px" /><p>The Old Church on the Hill has been selected as a host site for the Melbourne UNESCO City of Literature&#8217;s 2026 Writers Residence Program, a first for any organisation in Bendigo. The program connects writers across UNESCO&#8217;s global network of Creative Cities, of which Bendigo is of course a Creative City of Gastronomy. As part [...]</p>
+<p><a class="btn btn-secondary understrap-read-more-link" href="https://timesnewsgroup.com.au/bendigotimes/living/old-church-embraces-cutting-edge-of-creative-discourse/">Read More...</a></p>
+<p>The post <a href="https://timesnewsgroup.com.au/bendigotimes/living/old-church-embraces-cutting-edge-of-creative-discourse/">Old Church embraces cutting edge of creative discourse</a> appeared first on <a href="https://timesnewsgroup.com.au/bendigotimes">Bendigo Times</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<img width="640" height="427" src="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/RV1_99107-1-1024x683.jpg" class="webfeedsFeaturedVisual wp-post-image" alt="Bendigo Writers Residence" style="display: block; margin-bottom: 10px; clear: both; max-width: 100%;" decoding="async" loading="lazy" srcset="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/RV1_99107-1-1024x683.jpg 1024w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/RV1_99107-1-300x200.jpg 300w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/RV1_99107-1-768x512.jpg 768w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/RV1_99107-1-272x182.jpg 272w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/RV1_99107-1.jpg 1200w" sizes="auto, (max-width: 640px) 100vw, 640px" /><p>The Old Church on the Hill has been selected as a host site for the Melbourne UNESCO City of Literature&#8217;s 2026 Writers Residence Program, a first for any organisation in Bendigo.</p>
+<p>The program connects writers across UNESCO&#8217;s global network of Creative Cities, of which Bendigo is of course a Creative City of Gastronomy.</p>
+<p>As part of the initiative the community-lead venue will run a two-part digital workshop &#8211; Feast of Folk-Tales: Stories from Bendigo &#8211; with award-winning UK-based writer Fiona Williams joining as the virtual writer in residence.</p>
+<p>Of particular relevance to Feast of Folk-Tales, Williams has formerly researched and written about reimagining traditional English folk tales with ethnically diverse characters living in rural England.</p>
+<p>&#8220;(This) is an opportunity to celebrate the many voices, cultures and experiences that make up our community and to discover the stories that might otherwise remain untold,&#8221; Rose Vincent, co-founder of The Old Church on the Hill and chief executive of Neighbourhood Collective Australia said.</p>
+<p>&#8220;Although Fiona is joining us virtually, we want the experience to feel very much like a shared community activity rather than people simply sitting at home in front of a computer.</p>
+<p>&#8220;The Old Church on the Hill provides a wonderful setting for people to come together, share ideas, learn from one another and participate in the workshops, with Fiona joining us online to guide the creative process.</p>
+<p>&#8220;You don&#8217;t have to be a writer, and you certainly don&#8217;t have to be an expert storyteller, you just have to be willing to share a little of your story.&#8221;</p>
+<p>Vincent said the venue was still exploring how the stories might be eventually presented.</p>
+<p>&#8220;One of the exciting possibilities is creating a collection of stories that reflects the richness and diversity of Bendigo,&#8221; she said.</p>
+<p>&#8220;We would love to see the stories become something that can be shared more widely, whether through a digital collection, online storytelling or another creative format.</p>
+<p>&#8220;We (ultimately) want to give people the opportunity to have their voices heard and to create something that captures a little of who we are as a community at this particular moment in time.&#8221;</p>
+<p>The post <a href="https://timesnewsgroup.com.au/bendigotimes/living/old-church-embraces-cutting-edge-of-creative-discourse/">Old Church embraces cutting edge of creative discourse</a> appeared first on <a href="https://timesnewsgroup.com.au/bendigotimes">Bendigo Times</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Stoic team strike a pose to earn historic Elysium victory</title>
+		<link>https://timesnewsgroup.com.au/bendigotimes/sport/stoic-team-strike-a-pose-to-earn-historic-elysium-victory/</link>
+		
+		<dc:creator><![CDATA[Edwina Williams]]></dc:creator>
+		<pubDate>Sat, 21 Nov 2026 17:00:00 +0000</pubDate>
+				<category><![CDATA[Sport]]></category>
+		<guid isPermaLink="false">https://timesnewsgroup.com.au/bendigotimes/?p=119281</guid>
+
+					<description><![CDATA[<img width="640" height="336" src="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/18nov-tng-40-1024x538.jpg" class="webfeedsFeaturedVisual wp-post-image" alt="Stoic Posing Team" style="display: block; margin-bottom: 10px; clear: both; max-width: 100%;" decoding="async" loading="lazy" srcset="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/18nov-tng-40-1024x538.jpg 1024w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/18nov-tng-40-300x158.jpg 300w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/18nov-tng-40-768x403.jpg 768w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/18nov-tng-40.jpg 1200w" sizes="auto, (max-width: 640px) 100vw, 640px" /><p>Flexing under the glare of the lights at the Canberra-based Elysium bodybuilding and bodysculpting show earnt Stoic Posing Team from Bendigo an historic victory. The squad of Alexandra Duck, James Hume, Cooper Holmes and Ryan Henke joined forces to claim the teams award and a cluster of other trophies at the Natural Bodysport League posedown. [...]</p>
+<p><a class="btn btn-secondary understrap-read-more-link" href="https://timesnewsgroup.com.au/bendigotimes/sport/stoic-team-strike-a-pose-to-earn-historic-elysium-victory/">Read More...</a></p>
+<p>The post <a href="https://timesnewsgroup.com.au/bendigotimes/sport/stoic-team-strike-a-pose-to-earn-historic-elysium-victory/">Stoic team strike a pose to earn historic Elysium victory</a> appeared first on <a href="https://timesnewsgroup.com.au/bendigotimes">Bendigo Times</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<img width="640" height="336" src="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/18nov-tng-40-1024x538.jpg" class="webfeedsFeaturedVisual wp-post-image" alt="Stoic Posing Team" style="display: block; margin-bottom: 10px; clear: both; max-width: 100%;" decoding="async" loading="lazy" srcset="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/18nov-tng-40-1024x538.jpg 1024w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/18nov-tng-40-300x158.jpg 300w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/18nov-tng-40-768x403.jpg 768w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/18nov-tng-40.jpg 1200w" sizes="auto, (max-width: 640px) 100vw, 640px" /><p>Flexing under the glare of the lights at the Canberra-based Elysium bodybuilding and bodysculpting show earnt Stoic Posing Team from Bendigo an historic victory.</p>
+<p>The squad of Alexandra Duck, James Hume, Cooper Holmes and Ryan Henke joined forces to claim the teams award and a cluster of other trophies at the Natural Bodysport League posedown.</p>
+<p>There have been many shows and titles across Hume&#8217;s career, but he rates the Elysium teams award as one of the most memorable.</p>
+<p>&#8220;It&#8217;s the first time Bendigo had a team in this show,&#8221; said Hume who also coaches his three team-mates at Silverback Gym.</p>
+<p>Hume was adjudged best in the Pro League category.</p>
+<figure id="attachment_30038-3" aria-describedby="caption-attachment-30038-3" style="width: 600px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" class="wp-image-30038 " src="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/pairs-win_14859.jpg" alt="" width="600" height="518" /><figcaption id="caption-attachment-30038-3" class="wp-caption-text">Alexandra Duck and James Hume teamed up to win the Best Posing Routine by a pair, with Duck also earning the Best Posing Routine trophy. Photo: AJ Taylor</figcaption></figure>
+<p>&nbsp;</p>
+<p>A highlight was teaming with Duck to win Best Posing in the pairs category.</p>
+<p>&#8220;We put plenty of work into the routine,&#8221; said Hume.</p>
+<p>It&#8217;s not just a partnership on stage, but also off-stage through Stoic Posing Society of which Alexandra is director.</p>
+<p>Duck&#8217;s campaign included Best Posing Routine across all categories.</p>
+<p>&#8220;It was the first time I had competed in the women&#8217;s posing routine,&#8221; she said.</p>
+<p>&#8220;Our routine in the pairs was dedicated to the challenges of mental health.</p>
+<p>&#8220;To do this with my partner meant so much to both of us, no matter the result.&#8221;</p>
+<figure id="attachment_30038-4" aria-describedby="caption-attachment-30038-4" style="width: 600px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" class="wp-image-30038 " src="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/ryan-henke_14912.jpg" alt="" width="600" height="476" /><figcaption id="caption-attachment-30038-4" class="wp-caption-text">Ryan Henke capped his second show with multiple award categories which included Best Transformation. Photo: AJ Taylor</figcaption></figure>
+<p>&nbsp;</p>
+<p>As competitors and coaches, both were rapt with the success Henke and Holmes achieved.</p>
+<p>Awards for Henke at Elysium included second placing in the Intermediate and under-23 categories, and fourth for overall posing.</p>
+<p>Another highlight was the Best Transformation award for the 20-year-old.</p>
+<p>Across a five-year stint of training, Henke has dropped 41 ½ kilograms.</p>
+<p>&#8220;Weight loss and improving my fitness was why I first started going to the gym,&#8221; Henke said.</p>
+<p>It was his second show after his debut at Ballarat in September.</p>
+<figure id="attachment_30038-5" aria-describedby="caption-attachment-30038-5" style="width: 600px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" class="wp-image-30038 " src="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/cooper-holmes_12895.jpg" alt="" width="600" height="482" /><figcaption id="caption-attachment-30038-5" class="wp-caption-text">Cooper Holmes gained a pro card and was third in Pro League class. Photo: AJ Taylor</figcaption></figure>
+<p>&nbsp;</p>
+<p>&#8220;A goal for next year is the Bendigo Classic.&#8221;</p>
+<p>Away from the gym, Echuca-based Henke is a second-year student in Bachelor of Sport and Exercise Science at La Trobe University Bendigo.</p>
+<p>Holmes is a first-year student in the same course at La Trobe Bendigo.</p>
+<p>At his third show, Holmes earned his Pro Card and was third in the duel for the Pro League trophy.</p>
+<figure id="attachment_30038-6" aria-describedby="caption-attachment-30038-6" style="width: 600px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" class="wp-image-30038 " src="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/james-curl_12930.jpg" alt="" width="600" height="825" /><figcaption id="caption-attachment-30038-6" class="wp-caption-text">James Hume won Pro League category. Photo: AJ Taylor</figcaption></figure>
+<p>&nbsp;</p>
+<p>The 18-year-old had been in a &#8220;growing phase&#8221; at the gym after earlier shows in Brisbane and Melbourne, but then decided to compete in the nation&#8217;s capital.</p>
+<p>&#8220;To gain my pro card and to compete alongside James (Hume) was amazing,&#8221; said Holmes who is among a &#8220;new wave&#8221; of bodybuilding talent in Bendigo.</p>
+<p>For Hume it&#8217;s a change from regularly competing to focus more on coaching in &#8217;27, although there will be some guest posing at some shows.</p>
+<p>&#8220;Eight athletes from Silverback Gym Bendigo competed this year and the tally is likely to keep building.&#8221;</p>
+<p>The post <a href="https://timesnewsgroup.com.au/bendigotimes/sport/stoic-team-strike-a-pose-to-earn-historic-elysium-victory/">Stoic team strike a pose to earn historic Elysium victory</a> appeared first on <a href="https://timesnewsgroup.com.au/bendigotimes">Bendigo Times</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>from the office of ROLAND ROCCHICCIOLI</title>
+		<link>https://timesnewsgroup.com.au/bendigotimes/living/from-the-office-of-roland-rocchiccioli-37/</link>
+		
+		<dc:creator><![CDATA[Roland Rocchiccioli]]></dc:creator>
+		<pubDate>Sat, 21 Nov 2026 17:00:00 +0000</pubDate>
+				<category><![CDATA[Living]]></category>
+		<guid isPermaLink="false">https://timesnewsgroup.com.au/bendigotimes/?p=119289</guid>
+
+					<description><![CDATA[<img width="640" height="336" src="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/TNG-63-1024x538.jpg" class="webfeedsFeaturedVisual wp-post-image" alt="Roland Rocchiccioli opinion" style="display: block; margin-bottom: 10px; clear: both; max-width: 100%;" decoding="async" loading="lazy" srcset="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/TNG-63-1024x538.jpg 1024w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/TNG-63-300x158.jpg 300w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/TNG-63-768x403.jpg 768w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/TNG-63.jpg 1200w" sizes="auto, (max-width: 640px) 100vw, 640px" /><p>The testimonies emerging from Victoria’s Big Build Royal Commission are cause for serious reflection. While the veracity of those claims is still to be established, it is already apparent Victorians need to seriously contemplate before casting their vote at this election. Labor has governed Victoria for 23 of the past 27 years. Incontrovertibly, the state [...]</p>
+<p><a class="btn btn-secondary understrap-read-more-link" href="https://timesnewsgroup.com.au/bendigotimes/living/from-the-office-of-roland-rocchiccioli-37/">Read More...</a></p>
+<p>The post <a href="https://timesnewsgroup.com.au/bendigotimes/living/from-the-office-of-roland-rocchiccioli-37/">from the office of ROLAND ROCCHICCIOLI</a> appeared first on <a href="https://timesnewsgroup.com.au/bendigotimes">Bendigo Times</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<img width="640" height="336" src="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/TNG-63-1024x538.jpg" class="webfeedsFeaturedVisual wp-post-image" alt="Roland Rocchiccioli opinion" style="display: block; margin-bottom: 10px; clear: both; max-width: 100%;" decoding="async" loading="lazy" srcset="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/TNG-63-1024x538.jpg 1024w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/TNG-63-300x158.jpg 300w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/TNG-63-768x403.jpg 768w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/TNG-63.jpg 1200w" sizes="auto, (max-width: 640px) 100vw, 640px" /><p><strong>The testimonies emerging from Victoria’s Big Build Royal Commission are cause for serious reflection. While the veracity of those claims is still to be established, it is already apparent Victorians need to seriously contemplate before casting their vote at this election.</strong></p>
+<p>Labor has governed Victoria for 23 of the past 27 years. Incontrovertibly, the state is in dire circumstances. The crippling debt will take decades to repay.</p>
+<p>Interest on a mounting debt is accruing at $24 million a day—projected to climb toward $33 million by 2030.</p>
+<p>Meanwhile, our roads are unsafe, our health system is straining under the pressure, school literacy and numeracy rates are plummeting, mental health services are in crisis, crime is a continuing challenge, regional Victoria has been snubbed, and V/Line is a monumental disgrace. These problems did not fall from the sky—they did not happen overnight. They are, emphatically, the direct consequence of 12-years of Andrews/Allan Labor incompetence and negligence.</p>
+<p>Yet, as voters look for change—a promise of solutions to the state’s predicament—we must be careful in the gifting of our vote. Modern state governance—managing substantial budgets, complex infrastructure contracts, energy grids, and healthcare and education systems—requires deep analytical capacity, fiscal capability, and policy literacy. Treating politics as a simplistic extension of hands-on trade, or relying on imprecise job titles and naïve slogans, risks leaving state lawmakers ill-equipped to scrutinise legislation or challenge bureaucratic advice.</p>
+<p>Defenders of blue-collar and non-academic candidates posit parliaments are already crowded with university-educated lawyers, economists, and political staffers—and those credentials have not prevented major budget blowouts or policy failures. In their view, Parliament should be a representative cross-section of the community, where practical common sense and lived experience carry equal weight alongside academic training, while technical minutia is left to the public service.</p>
+<p>Populist movements deliberately push back against the political establishment, arguing that decades of rule by career politicians and bureaucrats have produced the prevailing debt and cost-of-living pressures fuelling voter disenchantment—and that everyday citizens are needed to overhaul a failing system.</p>
+<p>The argument negates a critical reality: state parliaments are more than debating chambers. They are legislative boards overseeing massive balance sheets, credit ratings, energy transitions, and complex regulatory frameworks. Without lawmakers capable of interrogating economic modelling, legal nuance, and long-term trade-offs, policy is driven by mantras rather than research based, academic evidence.</p>
+<p>Politics demands a rigorous linguistic standard, yet we indulge a looseness of language. In an increasingly litigious and legally vexatious society, imprecision in words predictably leads to fraught and costly outcomes. Analytical thinking is an imperative; ideological blindness, linguistic ignorance, and economic illiteracy are not badges of honour.</p>
+<p>Governance requires an intellectual capacity to prosecute an argument and to unambiguously articulate complex notions. Words have power—they are the instruments through which laws are drafted and policy executed. We have allowed a pernicious erosion of literacy and numeracy to seep into public life—to corrode our mores and our convictions. It is time to reset the pendulum.</p>
+<p>Humanity is nuanced and complex. Australia is not isolated from outside influences; we are part of a global community; simplistic fixes will not relieve Victoria’s challenges. We need men and women of intellectual vision and acumen in government. We must be sure those candidates we support are academically fit and proper persons to occupy the office.</p>
+<p>Politics is critical business. We need to listen, to question, to balance the policies, and to make the correct decision. This is one of the most important elections in Victoria’s history. Our future hangs in the balance—and we must get it right at the ballot box.</p>
+<p>Contact: <a href="mailto:roland@rolandroc.com" target="_blank" rel="noopener">roland@rolandroc.com</a></p>
+<p>The post <a href="https://timesnewsgroup.com.au/bendigotimes/living/from-the-office-of-roland-rocchiccioli-37/">from the office of ROLAND ROCCHICCIOLI</a> appeared first on <a href="https://timesnewsgroup.com.au/bendigotimes">Bendigo Times</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>$6m boost for new Huntly school</title>
+		<link>https://timesnewsgroup.com.au/bendigotimes/news/6m-boost-for-new-huntly-school-2/</link>
+		
+		<dc:creator><![CDATA[Kieran Iles]]></dc:creator>
+		<pubDate>Fri, 20 Nov 2026 17:00:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://timesnewsgroup.com.au/bendigotimes/?p=119221</guid>
+
+					<description><![CDATA[<p>St Thomas Aquinas School in Huntly will receive $6 million as construction of the new Catholic school takes shape. The funding from the state government&#8217;s Building Fund for Non-government Schools program will support the construction of five general learning areas, a flexible learning space, student intervention and staff meeting space, amenities, external playground, shade sail [...]</p>
+<p><a class="btn btn-secondary understrap-read-more-link" href="https://timesnewsgroup.com.au/bendigotimes/news/6m-boost-for-new-huntly-school-2/">Read More...</a></p>
+<p>The post <a href="https://timesnewsgroup.com.au/bendigotimes/news/6m-boost-for-new-huntly-school-2/">$6m boost for new Huntly school</a> appeared first on <a href="https://timesnewsgroup.com.au/bendigotimes">Bendigo Times</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p><p>St Thomas Aquinas School in Huntly will receive $6 million as construction of the new Catholic school takes shape.</p>
+<p><p>The funding from the state government&#8217;s Building Fund for Non-government Schools program will support the construction of five general learning areas, a flexible learning space, student intervention and staff meeting space, amenities, external playground, shade sail and associated landscaping at the new school.</p>
+<p><p>Due to open next January, St Thomas Aquinas School is one of eight low-fee Catholic schools sharing in the newly announced funding.</p>
+<p><p>The Fund supports school projects in metropolitan and regional Victoria, upgrading key learning infrastructure and specialist facilities for students and staff.</p>
+<p><p>Projects include new campuses, additional classrooms and learning spaces and upgraded specialist facilities.</p>
+<p><p>Outgoing Bendigo East MP Jacinta Allan said the funding would help St Thomas Aquinas respond to enrolment growth and provide students and teachers with modern, safe and fit-for-purpose facilities.</p>
+<p><p>&#8220;Every Victorian student deserves access to high-quality learning facilities, regardless of where they live or the type of school they attend,&#8221; Ms Allan said.</p>
+<p><p>&#8220;That&#8217;s why the Victorian Labor government is upgrading more low-fee Catholic schools across the state.</p>
+<p><p>&#8220;Labor is investing in our local schools so that every student, no matter what school they attend, gets the best education.</p>
+<p><p>&#8220;We&#8217;re supporting Huntly families with more options when it comes to choosing a great local school.&#8221;</p>
+<p><p>St Thomas Aquinas will initially open for foundation to year 2 students, with an onsite kinder for three-year-olds and a pre-prep for four-year-olds also to be delivered by Sandhurst Catholic Early Childhood Education and Care.</p>
+<p><p>The first sod at the school was turned in April this year.</p>
+<p><p>With more than 30 years in Catholic education including over two decades as a principal, and 11 years serving the community of Holy Rosary Primary School in White Hills, Paul Wilkinson will serve as the school&#8217;s first principal.</p>
+<p><p>The state government has allocated an overall total of $450 million to the Building Fund for Non-Government Schools program.</p>
+<p>The post <a href="https://timesnewsgroup.com.au/bendigotimes/news/6m-boost-for-new-huntly-school-2/">$6m boost for new Huntly school</a> appeared first on <a href="https://timesnewsgroup.com.au/bendigotimes">Bendigo Times</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>King heads key appointments as BFNL returns to self-management</title>
+		<link>https://timesnewsgroup.com.au/bendigotimes/sport/king-heads-key-appointments-as-bfnl-returns-to-self-management/</link>
+		
+		<dc:creator><![CDATA[Kieran Iles]]></dc:creator>
+		<pubDate>Fri, 20 Nov 2026 17:00:00 +0000</pubDate>
+				<category><![CDATA[Sport]]></category>
+		<guid isPermaLink="false">https://timesnewsgroup.com.au/bendigotimes/?p=119230</guid>
+
+					<description><![CDATA[<img width="640" height="336" src="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/TNG-50-1024x538.jpg" class="webfeedsFeaturedVisual wp-post-image" alt="BFNL self-management Tom King" style="display: block; margin-bottom: 10px; clear: both; max-width: 100%;" decoding="async" loading="lazy" srcset="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/TNG-50-1024x538.jpg 1024w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/TNG-50-300x158.jpg 300w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/TNG-50-768x403.jpg 768w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/TNG-50.jpg 1200w" sizes="auto, (max-width: 640px) 100vw, 640px" /><p>The Bendigo Football Netball League&#8217;s return to self-management has come with some stability in personnel at the top, with some slight tinkering. Following the completion of AFL Victoria&#8217;s RAC (Regional Administration Centre) Strategy Project, the BFNL earlier this month transitioned away from AFL Central Victoria as its operations provider and has entered a new era [...]</p>
+<p><a class="btn btn-secondary understrap-read-more-link" href="https://timesnewsgroup.com.au/bendigotimes/sport/king-heads-key-appointments-as-bfnl-returns-to-self-management/">Read More...</a></p>
+<p>The post <a href="https://timesnewsgroup.com.au/bendigotimes/sport/king-heads-key-appointments-as-bfnl-returns-to-self-management/">King heads key appointments as BFNL returns to self-management</a> appeared first on <a href="https://timesnewsgroup.com.au/bendigotimes">Bendigo Times</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<img width="640" height="336" src="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/TNG-50-1024x538.jpg" class="webfeedsFeaturedVisual wp-post-image" alt="BFNL self-management Tom King" style="display: block; margin-bottom: 10px; clear: both; max-width: 100%;" decoding="async" loading="lazy" srcset="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/TNG-50-1024x538.jpg 1024w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/TNG-50-300x158.jpg 300w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/TNG-50-768x403.jpg 768w, https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/TNG-50.jpg 1200w" sizes="auto, (max-width: 640px) 100vw, 640px" /><p>The Bendigo Football Netball League&#8217;s return to self-management has come with some stability in personnel at the top, with some slight tinkering.</p>
+<p>Following the completion of AFL Victoria&#8217;s RAC (Regional Administration Centre) Strategy Project, the BFNL earlier this month transitioned away from AFL Central Victoria as its operations provider and has entered a new era of independence.</p>
+<p>It&#8217;s the first time in nearly 15 years the BFNL has come under self-management.</p>
+<p>The change gives the BFNL direct responsibility for its governance, employment, administration, commercial assets, and operations.</p>
+<p>Under the changes, from next season, the BFNL will assume responsibility for the management and administration of the current Central Victorian Football League (CVFL), incorporating the existing under-18 girls and open women&#8217;s competitions as grades of competition within the BFNL.</p>
+<figure id="attachment_30038-7" aria-describedby="caption-attachment-30038-7" style="width: 600px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" class="wp-image-30038" src="https://static.timesnewsgroup.com.au/prod/uploads/sites/24/2026/11/Karen-Pascoe-2-768x9_12917.jpg" alt="" width="600" height="600" /><figcaption id="caption-attachment-30038-7" class="wp-caption-text">Karen Pascoe will serve as the BFNL&#8217;s netball operations officer following the a restructure of the league&#8217;s management structure. Photo: AFL Central Victoria.</figcaption></figure>
+<p>&nbsp;</p>
+<p>The BFNL has also entered into a service agreement to provide administration services to the Bendigo Junior Football League (BJFL), which will retain its independent governance.</p>
+<p>The new structure will be led by former BFNL league manager Tom King, who has been retained and elevated to the role of BFNL general manager.</p>
+<p>King will be charged with leading the league&#8217;s governance, finances, commercial assets, media and events.</p>
+<p>He was initially appointed as league manager in July of 2024, having previously served as AFL Central Victoria&#8217;s commercial media and operations manager, taking over the role from Cam Tomlins, who became AFL Central Victoria&#8217;s region manager.</p>
+<p>Former AFL Central Victoria operations, media and commercial manager Jay Cathrine has been redeployed into the newly created role of BFNL senior operations manager, responsible for all senior football operations, including fixturing, rules and by-laws and match review panel (MRP) and tribunal operations.</p>
+<p>The BFNL&#8217;s expanded responsibilities for the BJFL will be supported by two familiar faces, with Paul Colbert continuing as BJFL operations manager and James Mannix remaining as BJFL operations coordinator.</p>
+<p>In the netball sphere, former AFL Central Victoria netball administration officer Karen Pascoe will continue to aid league clubs on a part-time basis as netball operations coordinator.</p>
+<p>BFNL board chair Brett Fitzpatrick hailed the return to self-management as an exciting new chapter for the BFNL.</p>
+<p>&#8220;Self-management gives us the ability to make decisions locally, for our clubs and our community, and to grow football and netball across the region,&#8221; he said.</p>
+<p>&#8220;The BFNL thanks AFL Central Victoria region manager Cam Tomlins for his support of football and netball in the region and for his assistance during the transition.&#8221;</p>
+<p>The new chapter of the BFNL officially began on 2 November with clubs across the BFNL, CVFL and BJFL to receive further information regarding day-to-day arrangements in the coming weeks.</p>
+<p>The post <a href="https://timesnewsgroup.com.au/bendigotimes/sport/king-heads-key-appointments-as-bfnl-returns-to-self-management/">King heads key appointments as BFNL returns to self-management</a> appeared first on <a href="https://timesnewsgroup.com.au/bendigotimes">Bendigo Times</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+	</channel>
+</rss>

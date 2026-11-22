@@ -1859,6 +1859,79 @@
       "status": "incomplete",
       "partialAdded": 2,
       "partialUpdated": 0
+    },
+    {
+      "startedAt": "2026-11-22T20:35:30.945187+00:00",
+      "finishedAt": "2026-11-22T20:38:25.698336+00:00",
+      "sources": [
+        {
+          "name": "Regional Development Victoria",
+          "url": "https://www.rdv.vic.gov.au/news",
+          "status": "failed",
+          "error": "Robots access failed (403); collection stopped"
+        },
+        {
+          "name": "City of Greater Bendigo",
+          "url": "https://www.bendigo.vic.gov.au/about-us/news-and-media",
+          "status": "success",
+          "coverage": {
+            "discoveredLinks": 14,
+            "checkedPages": 14,
+            "windowLimit": 12,
+            "boundedCoverage": true
+          }
+        },
+        {
+          "name": "Greater Shepparton Council",
+          "url": "https://greatershepparton.vic.gov.au/whats-happening/news",
+          "status": "failed",
+          "error": "Network/proxy connection failed: timed out"
+        },
+        {
+          "name": "Mildura Rural City Council",
+          "url": "https://www.mildura.vic.gov.au/Contact-us/News-and-media/Media-Releases",
+          "status": "failed",
+          "error": "Discovery returned no article links; not evidence of no developments"
+        },
+        {
+          "name": "The Shepparton Adviser",
+          "url": "https://www.sheppadviser.com.au/feed/",
+          "status": "success",
+          "coverage": {
+            "discoveredLinks": 1,
+            "checkedPages": 3,
+            "windowLimit": 12,
+            "boundedCoverage": false
+          }
+        },
+        {
+          "name": "Bendigo Times",
+          "url": "https://timesnewsgroup.com.au/bendigotimes/feed/",
+          "status": "success",
+          "coverage": {
+            "discoveredLinks": 10,
+            "checkedPages": 11,
+            "windowLimit": 12,
+            "boundedCoverage": false
+          }
+        },
+        {
+          "name": "Foodmach Careers",
+          "url": "https://foodmach.com.au/jobs/",
+          "status": "success",
+          "coverage": {
+            "discoveredLinks": 0,
+            "checkedPages": 2,
+            "windowLimit": 12,
+            "boundedCoverage": false
+          }
+        }
+      ],
+      "added": 0,
+      "updated": 0,
+      "status": "incomplete",
+      "partialAdded": 1,
+      "partialUpdated": 0
     }
   ],
   "partialRecords": [
@@ -2353,7 +2426,7 @@
       "verification": "source checked",
       "confidence": "Source text checked; commercial relevance is inference",
       "firstDiscovered": "2026-11-05T03:31:40.257994+00:00",
-      "lastChecked": "2026-11-15T20:29:12.220584+00:00",
+      "lastChecked": "2026-11-22T20:36:01.998772+00:00",
       "change": "Unchanged",
       "history": [
         {
@@ -2614,7 +2687,7 @@
       "verification": "source checked",
       "confidence": "Source text checked; commercial relevance is inference",
       "firstDiscovered": "2026-11-05T03:32:58.334451+00:00",
-      "lastChecked": "2026-11-15T20:31:03.698023+00:00",
+      "lastChecked": "2026-11-22T20:37:53.414486+00:00",
       "change": "Unchanged",
       "history": [
         {
@@ -2739,7 +2812,7 @@
       "verification": "source checked",
       "confidence": "Source text checked; commercial relevance is inference",
       "firstDiscovered": "2026-11-05T03:33:18.434311+00:00",
-      "lastChecked": "2026-11-15T20:31:03.699990+00:00",
+      "lastChecked": "2026-11-22T20:37:53.418031+00:00",
       "change": "Unchanged",
       "history": [],
       "evidence": [
@@ -2812,7 +2885,7 @@
       "verification": "source checked",
       "confidence": "Source text checked; commercial relevance is inference",
       "firstDiscovered": "2026-11-05T03:33:18.434311+00:00",
-      "lastChecked": "2026-11-15T20:31:03.700145+00:00",
+      "lastChecked": "2026-11-22T20:37:53.418308+00:00",
       "change": "Unchanged",
       "history": [
         {
@@ -3018,7 +3091,7 @@
       "verification": "source checked",
       "confidence": "Source text checked; commercial relevance is inference",
       "firstDiscovered": "2026-11-05T03:33:42.627491+00:00",
-      "lastChecked": "2026-11-15T20:31:28.248402+00:00",
+      "lastChecked": "2026-11-22T20:38:18.170047+00:00",
       "change": "Unchanged",
       "history": [
         {
@@ -3218,7 +3291,7 @@
       "verification": "source checked",
       "confidence": "Source text checked; commercial relevance is inference",
       "firstDiscovered": "2026-11-05T03:34:10.312128+00:00",
-      "lastChecked": "2026-11-15T20:31:35.531256+00:00",
+      "lastChecked": "2026-11-22T20:38:25.685039+00:00",
       "change": "Unchanged",
       "history": [
         {
@@ -3606,9 +3679,81 @@
       "priority": "Monitor",
       "changedAt": "2026-11-15T20:31:35.538948+00:00",
       "coverageStatus": "Partial coverage — completed source only"
+    },
+    {
+      "id": "Afba65cffa40193b3003d",
+      "company": "Organisation unverified",
+      "region": "Shepparton",
+      "town": "Shepparton",
+      "geographicMatches": [
+        {
+          "branch": "Shepparton",
+          "town": "Shepparton"
+        }
+      ],
+      "sector": "Industry unverified",
+      "type": "Expansion & investment",
+      "date": "2026-11-18",
+      "headline": "Letters to the Editor - The Shepparton Adviser",
+      "summary": "Arguments around which candidate can ‘get money for the region’ ignore the fact that if there is no sustainable and responsible management of the Victorian budget, then there is less money for anyone. Good governments provide the conditions for economic growth – the proceeds of growth can be spent on infrastructure. You get a bad government, and the resultant conditions push business out of the state or out of business leaving less to be invested.\n\nAn example is rail. My colleague Michael McCormack MP was Deputy Prime Minister, Leader of the Nationals and Minister for Infrastructure and Regional Development when he delivered 80 per cent of the funding ($331 million) to upgrade the Shepparton rail line and deliver nine return services a day. You don’t get a clearer example of the Nationals delivering for our region than that.\n\nThe fact is that the Victorian Labor government was able to fund early infrastructure projects through the lease of the Port of Melbourne (which I supported) and after that just decided to put everything on the credit card. Where has that left us? Looking down the barrel of $200 billion debt.\n\nShane Sali is the candidate in the Shepparton contest who can be a big contributor to that. He has the experience, determination and energy to be part of a government that ensures Victoria can grow into the future. With the coalition’s 25 per cent fair share guarantee, we will see more investment in regional Victoria, and Shane has already made impressive commitments in road, health and sports infrastructure that is badly needed.",
+      "source": "The Shepparton Adviser",
+      "url": "https://www.sheppadviser.com.au/letters-to-the-editor-88",
+      "state": "New",
+      "note": "",
+      "contact": "Operations / HR / procurement role — name unverified",
+      "contactUrl": "",
+      "relationship": "Unverified",
+      "primarySource": false,
+      "verification": "source checked",
+      "confidence": "Source text checked; commercial relevance is inference",
+      "firstDiscovered": "2026-11-22T20:37:53.431366+00:00",
+      "lastChecked": "2026-11-22T20:37:53.431372+00:00",
+      "change": "New",
+      "history": [],
+      "evidence": [
+        {
+          "url": "https://www.sheppadviser.com.au/letters-to-the-editor-88",
+          "publisher": "The Shepparton Adviser",
+          "publicationDate": "2026-11-18",
+          "retrievedAt": "2026-11-22T20:37:53.431375+00:00",
+          "sha256": "669276a1553b97b7b1758f2472f87c238c516bb92488dff960ecd607d298f29e",
+          "snapshot": "data/evidence/669276a1553b97b7b1758f2472f87c238c516bb92488dff960ecd607d298f29e.txt",
+          "quotes": [
+            "Arguments around which candidate can ‘get money for the region’ ignore the fact that if there is no sustainable and responsible management of the Victorian budget, then there is less money for anyone. Good governments provide the conditions for economic growth – the proceeds of growth can be spent on infrastructure. You get a bad government, and the resultant conditions push business out of the state or out of business leaving less to be invested.",
+            "An example is rail. My colleague Michael McCormack MP was Deputy Prime Minister, Leader of the Nationals and Minister for Infrastructure and Regional Development when he delivered 80 per cent of the funding ($331 million) to upgrade the Shepparton rail line and deliver nine return services a day. You don’t get a clearer example of the Nationals delivering for our region than that.",
+            "The fact is that the Victorian Labor government was able to fund early infrastructure projects through the lease of the Port of Melbourne (which I supported) and after that just decided to put everything on the credit card. Where has that left us? Looking down the barrel of $200 billion debt.",
+            "Shane Sali is the candidate in the Shepparton contest who can be a big contributor to that. He has the experience, determination and energy to be part of a government that ensures Victoria can grow into the future. With the coalition’s 25 per cent fair share guarantee, we will see more investment in regional Victoria, and Shane has already made impressive commitments in road, health and sports infrastructure that is badly needed."
+          ]
+        }
+      ],
+      "angle": "Inference: investigate site timing, workforce plans and existing supplier arrangements. External recruitment demand is unconfirmed.",
+      "assessment": {
+        "score": 6,
+        "maximum": 14,
+        "criteria": {
+          "workforceDemand": 2,
+          "serviceRelevance": 0,
+          "timing": 2,
+          "commercialPotential": 0,
+          "evidenceStrength": 2
+        },
+        "priority": "Monitor",
+        "reasons": [
+          "workforceDemand: 2",
+          "serviceRelevance: 0",
+          "timing: 2",
+          "commercialPotential: 0",
+          "evidenceStrength: 2",
+          "Published direct recruitment does not confirm external provider demand."
+        ],
+        "ageDays": 5
+      },
+      "priority": "Monitor",
+      "changedAt": "2026-11-22T20:38:25.695864+00:00",
+      "coverageStatus": "Partial coverage — completed source only"
     }
   ],
-  "lastPartialUpdate": "2026-11-15T20:31:35.539132+00:00",
+  "lastPartialUpdate": "2026-11-22T20:38:25.696238+00:00",
   "lastReprocessing": {
     "at": "2026-11-05T03:36:46.463966+00:00",
     "reason": "Corrected content scope, company attribution and publication metadata using original source snapshots",

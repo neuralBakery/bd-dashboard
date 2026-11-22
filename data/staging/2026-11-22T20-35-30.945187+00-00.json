@@ -1,0 +1,865 @@
+{
+  "candidates": [
+    {
+      "id": "A74ba8f5734f93e1a7299",
+      "company": "Bendigo Regional Employment Precinct",
+      "region": "Bendigo",
+      "town": "Bendigo",
+      "geographicMatches": [
+        {
+          "branch": "Bendigo",
+          "town": "Bendigo"
+        },
+        {
+          "branch": "Bendigo",
+          "town": "Marong"
+        }
+      ],
+      "sector": "Industrial property & logistics",
+      "type": "Expansion & investment",
+      "date": "2026-10-06",
+      "headline": "BREP site reaches important rezoning milestone",
+      "summary": "Bendigo Regional Employment Precinct – the City of Greater Bendigo’s highest priority advocacy project – has been rezoned as industrial land.",
+      "source": "City of Greater Bendigo",
+      "url": "https://www.bendigo.vic.gov.au/about-us/news-and-media/brep-site-reaches-important-rezoning-milestone",
+      "state": "New",
+      "note": "",
+      "contact": "Operations / HR / procurement role — name unverified",
+      "contactUrl": "",
+      "relationship": "Unverified",
+      "primarySource": true,
+      "verification": "source checked",
+      "confidence": "Source text checked; commercial relevance is inference",
+      "firstDiscovered": "2026-11-22T20:36:01.998763+00:00",
+      "lastChecked": "2026-11-22T20:36:01.998772+00:00",
+      "change": "New",
+      "history": [],
+      "evidence": [
+        {
+          "url": "https://www.bendigo.vic.gov.au/about-us/news-and-media/brep-site-reaches-important-rezoning-milestone",
+          "publisher": "City of Greater Bendigo",
+          "publicationDate": "2026-10-06",
+          "retrievedAt": "2026-11-22T20:36:01.998775+00:00",
+          "sha256": "ed810c7062930bbb2f442835e6f14f5bcf9cfe40f9d61ac5b88d8875e8cfce35",
+          "snapshot": "data/evidence/ed810c7062930bbb2f442835e6f14f5bcf9cfe40f9d61ac5b88d8875e8cfce35.txt",
+          "quotes": [
+            "Bendigo Regional Employment Precinct – the City of Greater Bendigo’s highest priority advocacy project – has been rezoned as industrial land."
+          ]
+        }
+      ],
+      "angle": "Inference: investigate site timing, workforce plans and existing supplier arrangements. External recruitment demand is unconfirmed.",
+      "assessment": {
+        "score": 6,
+        "maximum": 14,
+        "criteria": {
+          "workforceDemand": 2,
+          "serviceRelevance": 3,
+          "timing": 0,
+          "commercialPotential": 0,
+          "evidenceStrength": 1
+        },
+        "priority": "Monitor",
+        "reasons": [
+          "workforceDemand: 2",
+          "serviceRelevance: 3",
+          "timing: 0",
+          "commercialPotential: 0",
+          "evidenceStrength: 1",
+          "Published direct recruitment does not confirm external provider demand.",
+          "Older than 45 days: current demand requires rechecking."
+        ],
+        "ageDays": 48
+      },
+      "priority": "Monitor"
+    },
+    {
+      "id": "A373f0552e080481d304b",
+      "company": "GV Link Enterprise Park",
+      "region": "Shepparton",
+      "town": "Shepparton",
+      "geographicMatches": [
+        {
+          "branch": "Shepparton",
+          "town": "Shepparton"
+        }
+      ],
+      "sector": "Logistics & industrial property",
+      "type": "Infrastructure & construction",
+      "date": "2026-10-28",
+      "headline": "$2M boost to unlock next stage of GV Link Enterprise Park - The Shepparton Adviser",
+      "summary": "GREATER Shepparton’s push to attract new businesses and jobs has received a $2 million boost, with the Victorian Government funding set to help progress the next stage of GV Link Enterprise Park. Greater Shepparton City Council welcomed the investment, which will fund critical infrastructure needed to prepare additional industrial lots for development and attract future business investment. Mayor Geoff Akers said the funding was a major vote of confidence in the region’s economic future, with demand for industrial land continuing to grow. Council will now progress detailed design work for Stage 2 and seek expressions of interest for the remaining lots to better understand industry demand. The expansion is expected to create opportunities for business growth, freight and logistics investment, and employment across Shepparton and the wider Goulburn Valley.",
+      "source": "The Shepparton Adviser",
+      "url": "https://www.sheppadviser.com.au/2m-boost-to-unlock-next-stage-of-gv-link-enterprise-park",
+      "state": "New",
+      "note": "",
+      "contact": "Operations / HR / procurement role — name unverified",
+      "contactUrl": "",
+      "relationship": "Unverified",
+      "primarySource": false,
+      "verification": "source checked",
+      "confidence": "Source text checked; commercial relevance is inference",
+      "firstDiscovered": "2026-11-22T20:37:53.414479+00:00",
+      "lastChecked": "2026-11-22T20:37:53.414486+00:00",
+      "change": "New",
+      "history": [],
+      "evidence": [
+        {
+          "url": "https://www.sheppadviser.com.au/2m-boost-to-unlock-next-stage-of-gv-link-enterprise-park",
+          "publisher": "The Shepparton Adviser",
+          "publicationDate": "2026-10-28",
+          "retrievedAt": "2026-11-22T20:37:53.414490+00:00",
+          "sha256": "ff070d6c70ae40dfc6dc2d214a46cef3bc88dc8de4dcb5bf54b7e2ea650bd1a5",
+          "snapshot": "data/evidence/ff070d6c70ae40dfc6dc2d214a46cef3bc88dc8de4dcb5bf54b7e2ea650bd1a5.txt",
+          "quotes": [
+            "GREATER Shepparton’s push to attract new businesses and jobs has received a $2 million boost, with the Victorian Government funding set to help progress the next stage of GV Link Enterprise Park. Greater Shepparton City Council welcomed the investment, which will fund critical infrastructure needed to prepare additional industrial lots for development and attract future business investment. Mayor Geoff Akers said the funding was a major vote of confidence in the region’s economic future, with demand for industrial land continuing to grow. Council will now progress detailed design work for Stage 2 and seek expressions of interest for the remaining lots to better understand industry demand. The expansion is expected to create opportunities for business growth, freight and logistics investment, and employment across Shepparton and the wider Goulburn Valley."
+          ]
+        }
+      ],
+      "angle": "Inference: investigate site timing, workforce plans and existing supplier arrangements. External recruitment demand is unconfirmed.",
+      "assessment": {
+        "score": 11,
+        "maximum": 14,
+        "criteria": {
+          "workforceDemand": 4,
+          "serviceRelevance": 3,
+          "timing": 2,
+          "commercialPotential": 0,
+          "evidenceStrength": 2
+        },
+        "priority": "High",
+        "reasons": [
+          "workforceDemand: 4",
+          "serviceRelevance: 3",
+          "timing: 2",
+          "commercialPotential: 0",
+          "evidenceStrength: 2",
+          "Published direct recruitment does not confirm external provider demand."
+        ],
+        "ageDays": 26
+      },
+      "priority": "High"
+    },
+    {
+      "id": "Aae3c2abc0a6f1b8d4c13",
+      "company": "GV Link Enterprise Park",
+      "region": "Shepparton",
+      "town": "Shepparton",
+      "geographicMatches": [
+        {
+          "branch": "Shepparton",
+          "town": "Shepparton"
+        },
+        {
+          "branch": "Shepparton",
+          "town": "Mooroopna"
+        }
+      ],
+      "sector": "Logistics & industrial property",
+      "type": "Infrastructure & construction",
+      "date": "2026-09-02",
+      "headline": "More than 20 years in the making, GV Link Enterprise Park is open - The Shepparton Adviser",
+      "summary": "AFTER more than two decades of planning, the vision for GV Link Enterprise Park has finally become reality, with the $24M Stage 1 project officially opened on Friday.",
+      "source": "The Shepparton Adviser",
+      "url": "https://www.sheppadviser.com.au/more-than-20-years-in-the-making-gv-link-enterprise-park-is-open",
+      "state": "New",
+      "note": "",
+      "contact": "Operations / HR / procurement role — name unverified",
+      "contactUrl": "",
+      "relationship": "Unverified",
+      "primarySource": false,
+      "verification": "source checked",
+      "confidence": "Source text checked; commercial relevance is inference",
+      "firstDiscovered": "2026-11-22T20:37:53.418026+00:00",
+      "lastChecked": "2026-11-22T20:37:53.418031+00:00",
+      "change": "New",
+      "history": [],
+      "evidence": [
+        {
+          "url": "https://www.sheppadviser.com.au/more-than-20-years-in-the-making-gv-link-enterprise-park-is-open",
+          "publisher": "The Shepparton Adviser",
+          "publicationDate": "2026-09-02",
+          "retrievedAt": "2026-11-22T20:37:53.418035+00:00",
+          "sha256": "4b8e70b0566a9ff9fdd7902a1feb4bab85b6dae42f4ebe805240b673f0dc38d1",
+          "snapshot": "data/evidence/4b8e70b0566a9ff9fdd7902a1feb4bab85b6dae42f4ebe805240b673f0dc38d1.txt",
+          "quotes": [
+            "AFTER more than two decades of planning, the vision for GV Link Enterprise Park has finally become reality, with the $24M Stage 1 project officially opened on Friday."
+          ]
+        }
+      ],
+      "angle": "Inference: investigate site timing, workforce plans and existing supplier arrangements. External recruitment demand is unconfirmed.",
+      "assessment": {
+        "score": 4,
+        "maximum": 14,
+        "criteria": {
+          "workforceDemand": 0,
+          "serviceRelevance": 3,
+          "timing": 0,
+          "commercialPotential": 0,
+          "evidenceStrength": 1
+        },
+        "priority": "Monitor",
+        "reasons": [
+          "workforceDemand: 0",
+          "serviceRelevance: 3",
+          "timing: 0",
+          "commercialPotential: 0",
+          "evidenceStrength: 1",
+          "Published direct recruitment does not confirm external provider demand.",
+          "Older than 45 days: current demand requires rechecking."
+        ],
+        "ageDays": 82
+      },
+      "priority": "Monitor"
+    },
+    {
+      "id": "A284fbe484fbff76ad79d",
+      "company": "Flavour Makers",
+      "region": "Shepparton",
+      "town": "Shepparton",
+      "geographicMatches": [
+        {
+          "branch": "Shepparton",
+          "town": "Shepparton"
+        },
+        {
+          "branch": "Shepparton",
+          "town": "Mooroopna"
+        }
+      ],
+      "sector": "Food manufacturing",
+      "type": "Infrastructure & construction",
+      "date": "2026-09-02",
+      "headline": "More than 20 years in the making, GV Link Enterprise Park is open - The Shepparton Adviser",
+      "summary": "Another major investment at GV Link will come from food manufacturer Flavour Makers, which is set to establish a warehouse across two sites.",
+      "source": "The Shepparton Adviser",
+      "url": "https://www.sheppadviser.com.au/more-than-20-years-in-the-making-gv-link-enterprise-park-is-open",
+      "state": "New",
+      "note": "",
+      "contact": "Operations / HR / procurement role — name unverified",
+      "contactUrl": "",
+      "relationship": "Unverified",
+      "primarySource": false,
+      "verification": "source checked",
+      "confidence": "Source text checked; commercial relevance is inference",
+      "firstDiscovered": "2026-11-22T20:37:53.418303+00:00",
+      "lastChecked": "2026-11-22T20:37:53.418308+00:00",
+      "change": "New",
+      "history": [],
+      "evidence": [
+        {
+          "url": "https://www.sheppadviser.com.au/more-than-20-years-in-the-making-gv-link-enterprise-park-is-open",
+          "publisher": "The Shepparton Adviser",
+          "publicationDate": "2026-09-02",
+          "retrievedAt": "2026-11-22T20:37:53.418310+00:00",
+          "sha256": "4b8e70b0566a9ff9fdd7902a1feb4bab85b6dae42f4ebe805240b673f0dc38d1",
+          "snapshot": "data/evidence/4b8e70b0566a9ff9fdd7902a1feb4bab85b6dae42f4ebe805240b673f0dc38d1.txt",
+          "quotes": [
+            "Another major investment at GV Link will come from food manufacturer Flavour Makers, which is set to establish a warehouse across two sites."
+          ]
+        }
+      ],
+      "angle": "Inference: investigate site timing, workforce plans and existing supplier arrangements. External recruitment demand is unconfirmed.",
+      "assessment": {
+        "score": 4,
+        "maximum": 14,
+        "criteria": {
+          "workforceDemand": 0,
+          "serviceRelevance": 3,
+          "timing": 0,
+          "commercialPotential": 0,
+          "evidenceStrength": 1
+        },
+        "priority": "Monitor",
+        "reasons": [
+          "workforceDemand: 0",
+          "serviceRelevance: 3",
+          "timing: 0",
+          "commercialPotential: 0",
+          "evidenceStrength: 1",
+          "Published direct recruitment does not confirm external provider demand.",
+          "Older than 45 days: current demand requires rechecking."
+        ],
+        "ageDays": 82
+      },
+      "priority": "Monitor"
+    },
+    {
+      "id": "Afba65cffa40193b3003d",
+      "company": "Organisation unverified",
+      "region": "Shepparton",
+      "town": "Shepparton",
+      "geographicMatches": [
+        {
+          "branch": "Shepparton",
+          "town": "Shepparton"
+        }
+      ],
+      "sector": "Industry unverified",
+      "type": "Expansion & investment",
+      "date": "2026-11-18",
+      "headline": "Letters to the Editor - The Shepparton Adviser",
+      "summary": "Arguments around which candidate can ‘get money for the region’ ignore the fact that if there is no sustainable and responsible management of the Victorian budget, then there is less money for anyone. Good governments provide the conditions for economic growth – the proceeds of growth can be spent on infrastructure. You get a bad government, and the resultant conditions push business out of the state or out of business leaving less to be invested.\n\nAn example is rail. My colleague Michael McCormack MP was Deputy Prime Minister, Leader of the Nationals and Minister for Infrastructure and Regional Development when he delivered 80 per cent of the funding ($331 million) to upgrade the Shepparton rail line and deliver nine return services a day. You don’t get a clearer example of the Nationals delivering for our region than that.\n\nThe fact is that the Victorian Labor government was able to fund early infrastructure projects through the lease of the Port of Melbourne (which I supported) and after that just decided to put everything on the credit card. Where has that left us? Looking down the barrel of $200 billion debt.\n\nShane Sali is the candidate in the Shepparton contest who can be a big contributor to that. He has the experience, determination and energy to be part of a government that ensures Victoria can grow into the future. With the coalition’s 25 per cent fair share guarantee, we will see more investment in regional Victoria, and Shane has already made impressive commitments in road, health and sports infrastructure that is badly needed.",
+      "source": "The Shepparton Adviser",
+      "url": "https://www.sheppadviser.com.au/letters-to-the-editor-88",
+      "state": "New",
+      "note": "",
+      "contact": "Operations / HR / procurement role — name unverified",
+      "contactUrl": "",
+      "relationship": "Unverified",
+      "primarySource": false,
+      "verification": "source checked",
+      "confidence": "Source text checked; commercial relevance is inference",
+      "firstDiscovered": "2026-11-22T20:37:53.431366+00:00",
+      "lastChecked": "2026-11-22T20:37:53.431372+00:00",
+      "change": "New",
+      "history": [],
+      "evidence": [
+        {
+          "url": "https://www.sheppadviser.com.au/letters-to-the-editor-88",
+          "publisher": "The Shepparton Adviser",
+          "publicationDate": "2026-11-18",
+          "retrievedAt": "2026-11-22T20:37:53.431375+00:00",
+          "sha256": "669276a1553b97b7b1758f2472f87c238c516bb92488dff960ecd607d298f29e",
+          "snapshot": "data/evidence/669276a1553b97b7b1758f2472f87c238c516bb92488dff960ecd607d298f29e.txt",
+          "quotes": [
+            "Arguments around which candidate can ‘get money for the region’ ignore the fact that if there is no sustainable and responsible management of the Victorian budget, then there is less money for anyone. Good governments provide the conditions for economic growth – the proceeds of growth can be spent on infrastructure. You get a bad government, and the resultant conditions push business out of the state or out of business leaving less to be invested.",
+            "An example is rail. My colleague Michael McCormack MP was Deputy Prime Minister, Leader of the Nationals and Minister for Infrastructure and Regional Development when he delivered 80 per cent of the funding ($331 million) to upgrade the Shepparton rail line and deliver nine return services a day. You don’t get a clearer example of the Nationals delivering for our region than that.",
+            "The fact is that the Victorian Labor government was able to fund early infrastructure projects through the lease of the Port of Melbourne (which I supported) and after that just decided to put everything on the credit card. Where has that left us? Looking down the barrel of $200 billion debt.",
+            "Shane Sali is the candidate in the Shepparton contest who can be a big contributor to that. He has the experience, determination and energy to be part of a government that ensures Victoria can grow into the future. With the coalition’s 25 per cent fair share guarantee, we will see more investment in regional Victoria, and Shane has already made impressive commitments in road, health and sports infrastructure that is badly needed."
+          ]
+        }
+      ],
+      "angle": "Inference: investigate site timing, workforce plans and existing supplier arrangements. External recruitment demand is unconfirmed.",
+      "assessment": {
+        "score": 6,
+        "maximum": 14,
+        "criteria": {
+          "workforceDemand": 2,
+          "serviceRelevance": 0,
+          "timing": 2,
+          "commercialPotential": 0,
+          "evidenceStrength": 2
+        },
+        "priority": "Monitor",
+        "reasons": [
+          "workforceDemand: 2",
+          "serviceRelevance: 0",
+          "timing: 2",
+          "commercialPotential: 0",
+          "evidenceStrength: 2",
+          "Published direct recruitment does not confirm external provider demand."
+        ],
+        "ageDays": 5
+      },
+      "priority": "Monitor"
+    },
+    {
+      "id": "Af144ef95d563c7288a44",
+      "company": "Aston Dynamics",
+      "region": "Bendigo",
+      "town": "Golden Square",
+      "geographicMatches": [
+        {
+          "branch": "Bendigo",
+          "town": "Bendigo"
+        },
+        {
+          "branch": "Bendigo",
+          "town": "Golden Square"
+        }
+      ],
+      "sector": "Advanced manufacturing",
+      "type": "Expansion & investment",
+      "date": "2026-04-24",
+      "headline": "Funding supports new facility for manufacturer",
+      "summary": "GOLDEN Square advanced vehicle braking system manufacturer Aston Dynamics will benefit from $1.5 million in funding from the latest round of the federal government’s Industry Growth Program (IGP).\n\n“Aston Dynamics acknowledges and appreciates the government’s support in advancing the development of its next generation of high-performance braking systems and strengthening Australia’s position in advanced manufacturing,” founder, CEO and head of design Dr Dale Hynd said.",
+      "source": "Bendigo Times",
+      "url": "https://timesnewsgroup.com.au/bendigotimes/news/funding-supports-new-facility-for-manufacturer",
+      "state": "New",
+      "note": "",
+      "contact": "Operations / HR / procurement role — name unverified",
+      "contactUrl": "",
+      "relationship": "Unverified",
+      "primarySource": false,
+      "verification": "source checked",
+      "confidence": "Source text checked; commercial relevance is inference",
+      "firstDiscovered": "2026-11-22T20:38:18.170040+00:00",
+      "lastChecked": "2026-11-22T20:38:18.170047+00:00",
+      "change": "New",
+      "history": [],
+      "evidence": [
+        {
+          "url": "https://timesnewsgroup.com.au/bendigotimes/news/funding-supports-new-facility-for-manufacturer",
+          "publisher": "Bendigo Times",
+          "publicationDate": "2026-04-24",
+          "retrievedAt": "2026-11-22T20:38:18.170050+00:00",
+          "sha256": "9c4b0a61b478503cd51e0e78d076b25aee6307372f0b0d449b76b0be04700db9",
+          "snapshot": "data/evidence/9c4b0a61b478503cd51e0e78d076b25aee6307372f0b0d449b76b0be04700db9.txt",
+          "quotes": [
+            "GOLDEN Square advanced vehicle braking system manufacturer Aston Dynamics will benefit from $1.5 million in funding from the latest round of the federal government’s Industry Growth Program (IGP).",
+            "“Aston Dynamics acknowledges and appreciates the government’s support in advancing the development of its next generation of high-performance braking systems and strengthening Australia’s position in advanced manufacturing,” founder, CEO and head of design Dr Dale Hynd said."
+          ]
+        }
+      ],
+      "angle": "Inference: investigate site timing, workforce plans and existing supplier arrangements. External recruitment demand is unconfirmed.",
+      "assessment": {
+        "score": 6,
+        "maximum": 14,
+        "criteria": {
+          "workforceDemand": 2,
+          "serviceRelevance": 3,
+          "timing": 0,
+          "commercialPotential": 0,
+          "evidenceStrength": 1
+        },
+        "priority": "Monitor",
+        "reasons": [
+          "workforceDemand: 2",
+          "serviceRelevance: 3",
+          "timing: 0",
+          "commercialPotential: 0",
+          "evidenceStrength: 1",
+          "Published direct recruitment does not confirm external provider demand.",
+          "Older than 45 days: current demand requires rechecking."
+        ],
+        "ageDays": 213
+      },
+      "priority": "Monitor"
+    },
+    {
+      "id": "A1b7cf01758d145b65f45",
+      "company": "Foodmach",
+      "region": "Shepparton",
+      "town": "Echuca",
+      "geographicMatches": [
+        {
+          "branch": "Shepparton",
+          "town": "Shepparton"
+        },
+        {
+          "branch": "Shepparton",
+          "town": "Echuca"
+        }
+      ],
+      "sector": "Packaging automation",
+      "type": "Hiring & workforce",
+      "date": "",
+      "headline": "JobsPositions vacant at Foodmach",
+      "summary": "Foodmach is one of Australasia's largest privately-owned and operated packaging machinery manufacturers and integrators.\n\nFoodmach's 7,100m2 manufacturing facilities are in Echuca, Victoria, with engineering sales offices in Melbourne, Sydney, Adelaide and Brisbane.\n\nFoodmach is an Equal Opportunity Employer that values diversity of all kinds in the workplace.Join us and be part of a winning team!\n\nFoodmach is seeking an experienced Industrial Electrician to join our growing manufacturing team in Echuca. Working from our workshop, you will be involved in the electrical assembly, wiring, testing, fault finding and commissioning of advanced packaging, materials handling and automation systems for some of Australia's leading food, beverage and manufacturing businesses. This is an excellent opportunity for a tradesperson looking to work on complex automation projects rather than repetitive maintenance work. You'll work closely with our engineering, manufacturing and project teams to build state-of-the-art equipment that is deployed across Australia and New Zealand. Occasional travel to customer sites across Australia and overseas is required, including some time away from home.",
+      "source": "Foodmach Careers",
+      "url": "https://foodmach.com.au/jobs",
+      "state": "New",
+      "note": "",
+      "contact": "Operations / HR / procurement role — name unverified",
+      "contactUrl": "",
+      "relationship": "Unverified",
+      "primarySource": true,
+      "verification": "source checked",
+      "confidence": "Source text checked; commercial relevance is inference",
+      "firstDiscovered": "2026-11-22T20:38:25.673326+00:00",
+      "lastChecked": "2026-11-22T20:38:25.673334+00:00",
+      "change": "New",
+      "history": [],
+      "evidence": [
+        {
+          "url": "https://foodmach.com.au/jobs",
+          "publisher": "Foodmach Careers",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-22T20:38:25.673337+00:00",
+          "sha256": "73583f22d591ea28eefb27f504fef54a3dfee49f00e3b312a4964f4b351270d9",
+          "snapshot": "data/evidence/73583f22d591ea28eefb27f504fef54a3dfee49f00e3b312a4964f4b351270d9.txt",
+          "quotes": [
+            "Foodmach is one of Australasia's largest privately-owned and operated packaging machinery manufacturers and integrators.",
+            "Foodmach's 7,100m2 manufacturing facilities are in Echuca, Victoria, with engineering sales offices in Melbourne, Sydney, Adelaide and Brisbane.",
+            "Foodmach is an Equal Opportunity Employer that values diversity of all kinds in the workplace.Join us and be part of a winning team!",
+            "Foodmach is seeking an experienced Industrial Electrician to join our growing manufacturing team in Echuca. Working from our workshop, you will be involved in the electrical assembly, wiring, testing, fault finding and commissioning of advanced packaging, materials handling and automation systems for some of Australia's leading food, beverage and manufacturing businesses. This is an excellent opportunity for a tradesperson looking to work on complex automation projects rather than repetitive maintenance work. You'll work closely with our engineering, manufacturing and project teams to build state-of-the-art equipment that is deployed across Australia and New Zealand. Occasional travel to customer sites across Australia and overseas is required, including some time away from home."
+          ]
+        }
+      ],
+      "angle": "Inference: investigate site timing, workforce plans and existing supplier arrangements. External recruitment demand is unconfirmed.",
+      "assessment": {
+        "score": 4,
+        "maximum": 14,
+        "criteria": {
+          "workforceDemand": 0,
+          "serviceRelevance": 3,
+          "timing": 0,
+          "commercialPotential": 0,
+          "evidenceStrength": 1
+        },
+        "priority": "Monitor",
+        "reasons": [
+          "workforceDemand: 0",
+          "serviceRelevance: 3",
+          "timing: 0",
+          "commercialPotential: 0",
+          "evidenceStrength: 1",
+          "Published direct recruitment does not confirm external provider demand.",
+          "Publication date unknown; freshness cannot be established."
+        ],
+        "ageDays": null
+      },
+      "priority": "Monitor"
+    },
+    {
+      "id": "A1b7cf01758d145b65f45",
+      "company": "Foodmach",
+      "region": "Shepparton",
+      "town": "Echuca",
+      "geographicMatches": [
+        {
+          "branch": "Shepparton",
+          "town": "Shepparton"
+        },
+        {
+          "branch": "Shepparton",
+          "town": "Echuca"
+        }
+      ],
+      "sector": "Packaging automation",
+      "type": "Hiring & workforce",
+      "date": "",
+      "headline": "JobsPositions vacant at Foodmach",
+      "summary": "Foodmach is one of Australasia's largest privately-owned and operated packaging machinery manufacturers and integrators.\n\nFoodmach's 7,100m2 manufacturing facilities are in Echuca, Victoria, with engineering sales offices in Melbourne, Sydney, Adelaide and Brisbane.\n\nFoodmach is an Equal Opportunity Employer that values diversity of all kinds in the workplace.Join us and be part of a winning team!\n\nFoodmach is seeking an experienced Industrial Electrician to join our growing manufacturing team in Echuca. Working from our workshop, you will be involved in the electrical assembly, wiring, testing, fault finding and commissioning of advanced packaging, materials handling and automation systems for some of Australia's leading food, beverage and manufacturing businesses. This is an excellent opportunity for a tradesperson looking to work on complex automation projects rather than repetitive maintenance work. You'll work closely with our engineering, manufacturing and project teams to build state-of-the-art equipment that is deployed across Australia and New Zealand. Occasional travel to customer sites across Australia and overseas is required, including some time away from home.",
+      "source": "Foodmach Careers",
+      "url": "https://foodmach.com.au/jobs",
+      "state": "New",
+      "note": "",
+      "contact": "Operations / HR / procurement role — name unverified",
+      "contactUrl": "",
+      "relationship": "Unverified",
+      "primarySource": true,
+      "verification": "source checked",
+      "confidence": "Source text checked; commercial relevance is inference",
+      "firstDiscovered": "2026-11-22T20:38:25.685033+00:00",
+      "lastChecked": "2026-11-22T20:38:25.685039+00:00",
+      "change": "New",
+      "history": [],
+      "evidence": [
+        {
+          "url": "https://foodmach.com.au/jobs",
+          "publisher": "Foodmach Careers",
+          "publicationDate": null,
+          "retrievedAt": "2026-11-22T20:38:25.685042+00:00",
+          "sha256": "eff19c1e58f6ec6d217de7b195a4baa1e2672060cd4df02a5b4dbc8718240493",
+          "snapshot": "data/evidence/eff19c1e58f6ec6d217de7b195a4baa1e2672060cd4df02a5b4dbc8718240493.txt",
+          "quotes": [
+            "Foodmach is one of Australasia's largest privately-owned and operated packaging machinery manufacturers and integrators.",
+            "Foodmach's 7,100m2 manufacturing facilities are in Echuca, Victoria, with engineering sales offices in Melbourne, Sydney, Adelaide and Brisbane.",
+            "Foodmach is an Equal Opportunity Employer that values diversity of all kinds in the workplace.Join us and be part of a winning team!",
+            "Foodmach is seeking an experienced Industrial Electrician to join our growing manufacturing team in Echuca. Working from our workshop, you will be involved in the electrical assembly, wiring, testing, fault finding and commissioning of advanced packaging, materials handling and automation systems for some of Australia's leading food, beverage and manufacturing businesses. This is an excellent opportunity for a tradesperson looking to work on complex automation projects rather than repetitive maintenance work. You'll work closely with our engineering, manufacturing and project teams to build state-of-the-art equipment that is deployed across Australia and New Zealand. Occasional travel to customer sites across Australia and overseas is required, including some time away from home."
+          ]
+        }
+      ],
+      "angle": "Inference: investigate site timing, workforce plans and existing supplier arrangements. External recruitment demand is unconfirmed.",
+      "assessment": {
+        "score": 4,
+        "maximum": 14,
+        "criteria": {
+          "workforceDemand": 0,
+          "serviceRelevance": 3,
+          "timing": 0,
+          "commercialPotential": 0,
+          "evidenceStrength": 1
+        },
+        "priority": "Monitor",
+        "reasons": [
+          "workforceDemand: 0",
+          "serviceRelevance: 3",
+          "timing: 0",
+          "commercialPotential: 0",
+          "evidenceStrength: 1",
+          "Published direct recruitment does not confirm external provider demand.",
+          "Publication date unknown; freshness cannot be established."
+        ],
+        "ageDays": null
+      },
+      "priority": "Monitor"
+    }
+  ],
+  "audit": [
+    {
+      "url": "https://www.bendigo.vic.gov.au/about-us/news-and-media",
+      "retrievedAt": "2026-11-22T20:35:34.426860+00:00",
+      "sha256": "64755f327f5147630291509ee46884714cfaf858b608cf18db8995d51678b8b3",
+      "snapshot": "data/evidence/64755f327f5147630291509ee46884714cfaf858b608cf18db8995d51678b8b3.txt"
+    },
+    {
+      "url": "https://www.bendigo.vic.gov.au/about-us/news-and-media/brep-site-reaches-important-rezoning-milestone",
+      "retrievedAt": "2026-11-22T20:35:35.959775+00:00",
+      "sha256": "ed810c7062930bbb2f442835e6f14f5bcf9cfe40f9d61ac5b88d8875e8cfce35",
+      "snapshot": "data/evidence/ed810c7062930bbb2f442835e6f14f5bcf9cfe40f9d61ac5b88d8875e8cfce35.txt"
+    },
+    {
+      "url": "https://www.bendigo.vic.gov.au/building-and-business/doing-business-us/contracts-awarded",
+      "retrievedAt": "2026-11-22T20:35:37.955657+00:00",
+      "sha256": "b34bef7223900704ce2653732b13e7af082188d5e8174bf53689b143a7f2ace3",
+      "snapshot": "data/evidence/b34bef7223900704ce2653732b13e7af082188d5e8174bf53689b143a7f2ace3.txt"
+    },
+    {
+      "url": "https://www.bendigo.vic.gov.au/about-us/news-and-media/outage-advice-friday-november-20-2026",
+      "retrievedAt": "2026-11-22T20:35:40.752043+00:00",
+      "sha256": "245cec4f9910dfc52534f7feffc676c17dbf0bc8dd9ff22697621ab24a327c36",
+      "snapshot": "data/evidence/245cec4f9910dfc52534f7feffc676c17dbf0bc8dd9ff22697621ab24a327c36.txt"
+    },
+    {
+      "url": "https://www.bendigo.vic.gov.au/about-us/news-and-media/gb-news-and-magazine",
+      "retrievedAt": "2026-11-22T20:35:41.986138+00:00",
+      "sha256": "6e0a32c80c9e11978ef3ad12738a95015c7a7b6af3d4b0789a187a04a2942c02",
+      "snapshot": "data/evidence/6e0a32c80c9e11978ef3ad12738a95015c7a7b6af3d4b0789a187a04a2942c02.txt"
+    },
+    {
+      "url": "https://www.bendigo.vic.gov.au/about-us/news-and-media/follow-us-social-media",
+      "retrievedAt": "2026-11-22T20:35:44.371290+00:00",
+      "sha256": "19b38152ece76bb7c045bda872c55b1c8d7cf6cb049070b0d898041733d46d5d",
+      "snapshot": "data/evidence/19b38152ece76bb7c045bda872c55b1c8d7cf6cb049070b0d898041733d46d5d.txt"
+    },
+    {
+      "url": "https://www.bendigo.vic.gov.au/about-us/news-and-media/media-enquiries",
+      "retrievedAt": "2026-11-22T20:35:45.953711+00:00",
+      "sha256": "10d3126afa0ed5528dec65f8d71ec2a57a08b4c84f9614d8661a31728f15c835",
+      "snapshot": "data/evidence/10d3126afa0ed5528dec65f8d71ec2a57a08b4c84f9614d8661a31728f15c835.txt"
+    },
+    {
+      "url": "https://www.bendigo.vic.gov.au/about-us/news-and-media/newsletters",
+      "retrievedAt": "2026-11-22T20:35:47.957344+00:00",
+      "sha256": "ae39aba5f0d66d9781216f9d874941de70303dc3043885dfd15a329ed3ad17fc",
+      "snapshot": "data/evidence/ae39aba5f0d66d9781216f9d874941de70303dc3043885dfd15a329ed3ad17fc.txt"
+    },
+    {
+      "url": "https://www.bendigo.vic.gov.au/about-us/news-and-media/christmas-tree-light-mark-start-summer-parks",
+      "retrievedAt": "2026-11-22T20:35:49.953818+00:00",
+      "sha256": "ce0224856b9dc8aa8da2adb0203bb5ffc98927f4a1cf5d29185909ea76598bbb",
+      "snapshot": "data/evidence/ce0224856b9dc8aa8da2adb0203bb5ffc98927f4a1cf5d29185909ea76598bbb.txt"
+    },
+    {
+      "url": "https://www.bendigo.vic.gov.au/about-us/news-and-media/council-supports-direction-plan-albert-roy-reserve",
+      "retrievedAt": "2026-11-22T20:35:51.951254+00:00",
+      "sha256": "ea43b9d993b689a7908f7e0625e9943c7494c72b936dbebf33ee03b48fa5197d",
+      "snapshot": "data/evidence/ea43b9d993b689a7908f7e0625e9943c7494c72b936dbebf33ee03b48fa5197d.txt"
+    },
+    {
+      "url": "https://www.bendigo.vic.gov.au/about-us/news-and-media/council-adopts-lawn-bowls-facilities-and-participation-plan",
+      "retrievedAt": "2026-11-22T20:35:53.971975+00:00",
+      "sha256": "acf547cb00468c2d6d862f82138f54a4ad6900b56b1cc300e901717ac90937e3",
+      "snapshot": "data/evidence/acf547cb00468c2d6d862f82138f54a4ad6900b56b1cc300e901717ac90937e3.txt"
+    },
+    {
+      "url": "https://www.bendigo.vic.gov.au/about-us/news-and-media/greater-bendigo-gets-festive",
+      "retrievedAt": "2026-11-22T20:35:55.988763+00:00",
+      "sha256": "2cdb3b59c53c800d5363b382fb08c5a91d983aea90fba60f6fa743711951d633",
+      "snapshot": "data/evidence/2cdb3b59c53c800d5363b382fb08c5a91d983aea90fba60f6fa743711951d633.txt"
+    },
+    {
+      "url": "https://www.bendigo.vic.gov.au/about-us/news-and-media/city-seeks-feedback-urban-tree-management-policy",
+      "retrievedAt": "2026-11-22T20:35:58.019869+00:00",
+      "sha256": "04fad9fc53f4c973fbaca14529b9fcce0a1744ab894ccce3b7697ebb75b7b738",
+      "snapshot": "data/evidence/04fad9fc53f4c973fbaca14529b9fcce0a1744ab894ccce3b7697ebb75b7b738.txt"
+    },
+    {
+      "url": "https://www.bendigo.vic.gov.au/about-us/news-and-media/beat-goes-view-street-amplified-returns-2027",
+      "retrievedAt": "2026-11-22T20:35:59.937843+00:00",
+      "sha256": "368548d4e20f5ebbd3cbaef5c7d8f01657cbd15cf3641056ad1d4a2bbe67a321",
+      "snapshot": "data/evidence/368548d4e20f5ebbd3cbaef5c7d8f01657cbd15cf3641056ad1d4a2bbe67a321.txt"
+    },
+    {
+      "url": "https://www.bendigo.vic.gov.au/about-us/news-and-media/roam-region-new-goldfields-discovery-trails",
+      "retrievedAt": "2026-11-22T20:36:01.985214+00:00",
+      "sha256": "e87453323ef439a4b4f18eeaa77a258e6a749c0bff7393a4e9b189da15696fee",
+      "snapshot": "data/evidence/e87453323ef439a4b4f18eeaa77a258e6a749c0bff7393a4e9b189da15696fee.txt"
+    },
+    {
+      "url": "https://www.mildura.vic.gov.au/Contact-us/News-and-media/Media-Releases",
+      "retrievedAt": "2026-11-22T20:36:31.530747+00:00",
+      "sha256": "423d789fd316a887ead3ecf3b57b356a4af53e5fc20593c3dbccd1bde75e0e75",
+      "snapshot": "data/evidence/423d789fd316a887ead3ecf3b57b356a4af53e5fc20593c3dbccd1bde75e0e75.txt"
+    },
+    {
+      "url": "https://www.sheppadviser.com.au/feed",
+      "retrievedAt": "2026-11-22T20:36:52.835820+00:00",
+      "sha256": "109a476fa76e303a4d5bedb1cd4baf1dd4a75298e73056926100ba087da2a22e",
+      "snapshot": "data/evidence/109a476fa76e303a4d5bedb1cd4baf1dd4a75298e73056926100ba087da2a22e.txt"
+    },
+    {
+      "url": "https://www.sheppadviser.com.au/2m-boost-to-unlock-next-stage-of-gv-link-enterprise-park",
+      "retrievedAt": "2026-11-22T20:37:13.479026+00:00",
+      "sha256": "ff070d6c70ae40dfc6dc2d214a46cef3bc88dc8de4dcb5bf54b7e2ea650bd1a5",
+      "snapshot": "data/evidence/ff070d6c70ae40dfc6dc2d214a46cef3bc88dc8de4dcb5bf54b7e2ea650bd1a5.txt"
+    },
+    {
+      "url": "https://www.sheppadviser.com.au/more-than-20-years-in-the-making-gv-link-enterprise-park-is-open",
+      "retrievedAt": "2026-11-22T20:37:33.368531+00:00",
+      "sha256": "4b8e70b0566a9ff9fdd7902a1feb4bab85b6dae42f4ebe805240b673f0dc38d1",
+      "snapshot": "data/evidence/4b8e70b0566a9ff9fdd7902a1feb4bab85b6dae42f4ebe805240b673f0dc38d1.txt"
+    },
+    {
+      "url": "https://www.sheppadviser.com.au/letters-to-the-editor-88",
+      "retrievedAt": "2026-11-22T20:37:53.395745+00:00",
+      "sha256": "669276a1553b97b7b1758f2472f87c238c516bb92488dff960ecd607d298f29e",
+      "snapshot": "data/evidence/669276a1553b97b7b1758f2472f87c238c516bb92488dff960ecd607d298f29e.txt"
+    },
+    {
+      "url": "https://timesnewsgroup.com.au/bendigotimes/feed",
+      "retrievedAt": "2026-11-22T20:37:56.289726+00:00",
+      "sha256": "69040ded40b01798b26e14e423a36ae98de1d52e821b16758e927324e069b2f6",
+      "snapshot": "data/evidence/69040ded40b01798b26e14e423a36ae98de1d52e821b16758e927324e069b2f6.txt"
+    },
+    {
+      "url": "https://timesnewsgroup.com.au/bendigotimes/news/funding-supports-new-facility-for-manufacturer",
+      "retrievedAt": "2026-11-22T20:37:58.181693+00:00",
+      "sha256": "9c4b0a61b478503cd51e0e78d076b25aee6307372f0b0d449b76b0be04700db9",
+      "snapshot": "data/evidence/9c4b0a61b478503cd51e0e78d076b25aee6307372f0b0d449b76b0be04700db9.txt"
+    },
+    {
+      "url": "https://timesnewsgroup.com.au/bendigotimes/sport/borlase-gets-back-to-business-with-spirit-after-dream-first-wnba-season",
+      "retrievedAt": "2026-11-22T20:38:00.120863+00:00",
+      "sha256": "e7966df18b2e986a7fd419a621c6a1864434f1f612da95d90419f046303315ca",
+      "snapshot": "data/evidence/e7966df18b2e986a7fd419a621c6a1864434f1f612da95d90419f046303315ca.txt"
+    },
+    {
+      "url": "https://timesnewsgroup.com.au/bendigotimes/living/dance-and-circus-studio-to-celebrate-the-journey",
+      "retrievedAt": "2026-11-22T20:38:02.106240+00:00",
+      "sha256": "e6ed0ed995b65025db6064ed0dead106ccd04603f76c161d94b7e5e59f502979",
+      "snapshot": "data/evidence/e6ed0ed995b65025db6064ed0dead106ccd04603f76c161d94b7e5e59f502979.txt"
+    },
+    {
+      "url": "https://timesnewsgroup.com.au/bendigotimes/sport/ive-heard-great-things-spirit-import-touches-down",
+      "retrievedAt": "2026-11-22T20:38:03.559063+00:00",
+      "sha256": "b797e1292921c7c17039bc4f00bf6a60a0c0e257d9e800553889a6f3a860c55a",
+      "snapshot": "data/evidence/b797e1292921c7c17039bc4f00bf6a60a0c0e257d9e800553889a6f3a860c55a.txt"
+    },
+    {
+      "url": "https://timesnewsgroup.com.au/bendigotimes/news/gender-based-violence-targeted-over-16-days",
+      "retrievedAt": "2026-11-22T20:38:06.091856+00:00",
+      "sha256": "2d44acaedeee6f798340f8de20799264298b6785d6ee1b9644f9a527f3c8de1e",
+      "snapshot": "data/evidence/2d44acaedeee6f798340f8de20799264298b6785d6ee1b9644f9a527f3c8de1e.txt"
+    },
+    {
+      "url": "https://timesnewsgroup.com.au/bendigotimes/living/local-artist-profile-avery-reid",
+      "retrievedAt": "2026-11-22T20:38:08.161181+00:00",
+      "sha256": "58ac804f04de30bf7d623b9aec3b569348f271a00788c9c5c2163132af948cf8",
+      "snapshot": "data/evidence/58ac804f04de30bf7d623b9aec3b569348f271a00788c9c5c2163132af948cf8.txt"
+    },
+    {
+      "url": "https://timesnewsgroup.com.au/bendigotimes/living/old-church-embraces-cutting-edge-of-creative-discourse",
+      "retrievedAt": "2026-11-22T20:38:10.157227+00:00",
+      "sha256": "73db91b2f357cf50700430dfdc3dc600195f543e73d3e30c15713c2b1215f650",
+      "snapshot": "data/evidence/73db91b2f357cf50700430dfdc3dc600195f543e73d3e30c15713c2b1215f650.txt"
+    },
+    {
+      "url": "https://timesnewsgroup.com.au/bendigotimes/sport/stoic-team-strike-a-pose-to-earn-historic-elysium-victory",
+      "retrievedAt": "2026-11-22T20:38:12.375766+00:00",
+      "sha256": "3fa6117748b216045dc2f9e2bef969911758c627dd7db14c9812739a9776b714",
+      "snapshot": "data/evidence/3fa6117748b216045dc2f9e2bef969911758c627dd7db14c9812739a9776b714.txt"
+    },
+    {
+      "url": "https://timesnewsgroup.com.au/bendigotimes/living/from-the-office-of-roland-rocchiccioli-37",
+      "retrievedAt": "2026-11-22T20:38:13.876419+00:00",
+      "sha256": "68a8321286ad38e0a472201394231ea0306c5e09b2325d7e5edd90ec73f110a5",
+      "snapshot": "data/evidence/68a8321286ad38e0a472201394231ea0306c5e09b2325d7e5edd90ec73f110a5.txt"
+    },
+    {
+      "url": "https://timesnewsgroup.com.au/bendigotimes/news/6m-boost-for-new-huntly-school-2",
+      "retrievedAt": "2026-11-22T20:38:16.297224+00:00",
+      "sha256": "ed425a6c084bf7c8101833dcda36bfb06cf29e8d68fc562d9bf8c4b239646a90",
+      "snapshot": "data/evidence/ed425a6c084bf7c8101833dcda36bfb06cf29e8d68fc562d9bf8c4b239646a90.txt"
+    },
+    {
+      "url": "https://timesnewsgroup.com.au/bendigotimes/sport/king-heads-key-appointments-as-bfnl-returns-to-self-management",
+      "retrievedAt": "2026-11-22T20:38:18.158383+00:00",
+      "sha256": "51c7e1c50d658ba72b169845a38e24ffa627afcde7c52204832d01f2a76a3394",
+      "snapshot": "data/evidence/51c7e1c50d658ba72b169845a38e24ffa627afcde7c52204832d01f2a76a3394.txt"
+    },
+    {
+      "url": "https://foodmach.com.au/jobs",
+      "retrievedAt": "2026-11-22T20:38:21.824063+00:00",
+      "sha256": "3da71fa01a1c4adadc3de9fb2eba9773d4007cff915aa665cc096825d0f3ad8a",
+      "snapshot": "data/evidence/3da71fa01a1c4adadc3de9fb2eba9773d4007cff915aa665cc096825d0f3ad8a.txt"
+    },
+    {
+      "url": "https://foodmach.com.au/jobs",
+      "retrievedAt": "2026-11-22T20:38:23.410715+00:00",
+      "sha256": "73583f22d591ea28eefb27f504fef54a3dfee49f00e3b312a4964f4b351270d9",
+      "snapshot": "data/evidence/73583f22d591ea28eefb27f504fef54a3dfee49f00e3b312a4964f4b351270d9.txt"
+    },
+    {
+      "url": "https://foodmach.com.au/jobs",
+      "retrievedAt": "2026-11-22T20:38:25.650311+00:00",
+      "sha256": "eff19c1e58f6ec6d217de7b195a4baa1e2672060cd4df02a5b4dbc8718240493",
+      "snapshot": "data/evidence/eff19c1e58f6ec6d217de7b195a4baa1e2672060cd4df02a5b4dbc8718240493.txt"
+    }
+  ],
+  "report": {
+    "startedAt": "2026-11-22T20:35:30.945187+00:00",
+    "finishedAt": null,
+    "sources": [
+      {
+        "name": "Regional Development Victoria",
+        "url": "https://www.rdv.vic.gov.au/news",
+        "status": "failed",
+        "error": "Robots access failed (403); collection stopped"
+      },
+      {
+        "name": "City of Greater Bendigo",
+        "url": "https://www.bendigo.vic.gov.au/about-us/news-and-media",
+        "status": "success",
+        "coverage": {
+          "discoveredLinks": 14,
+          "checkedPages": 14,
+          "windowLimit": 12,
+          "boundedCoverage": true
+        }
+      },
+      {
+        "name": "Greater Shepparton Council",
+        "url": "https://greatershepparton.vic.gov.au/whats-happening/news",
+        "status": "failed",
+        "error": "Network/proxy connection failed: timed out"
+      },
+      {
+        "name": "Mildura Rural City Council",
+        "url": "https://www.mildura.vic.gov.au/Contact-us/News-and-media/Media-Releases",
+        "status": "failed",
+        "error": "Discovery returned no article links; not evidence of no developments"
+      },
+      {
+        "name": "The Shepparton Adviser",
+        "url": "https://www.sheppadviser.com.au/feed/",
+        "status": "success",
+        "coverage": {
+          "discoveredLinks": 1,
+          "checkedPages": 3,
+          "windowLimit": 12,
+          "boundedCoverage": false
+        }
+      },
+      {
+        "name": "Bendigo Times",
+        "url": "https://timesnewsgroup.com.au/bendigotimes/feed/",
+        "status": "success",
+        "coverage": {
+          "discoveredLinks": 10,
+          "checkedPages": 11,
+          "windowLimit": 12,
+          "boundedCoverage": false
+        }
+      },
+      {
+        "name": "Foodmach Careers",
+        "url": "https://foodmach.com.au/jobs/",
+        "status": "success",
+        "coverage": {
+          "discoveredLinks": 0,
+          "checkedPages": 2,
+          "windowLimit": 12,
+          "boundedCoverage": false
+        }
+      }
+    ],
+    "added": 0,
+    "updated": 0,
+    "status": "incomplete",
+    "partialAdded": 1,
+    "partialUpdated": 0
+  }
+}
