@@ -1,0 +1,279 @@
+{
+  "startedAt": "2026-11-29T20:39:40.061512+00:00",
+  "finishedAt": "2026-11-29T20:42:30.129965+00:00",
+  "sources": [
+    {
+      "name": "Regional Development Victoria",
+      "url": "https://www.rdv.vic.gov.au/news",
+      "status": "failed",
+      "error": "Robots access failed (403); collection stopped"
+    },
+    {
+      "name": "City of Greater Bendigo",
+      "url": "https://www.bendigo.vic.gov.au/about-us/news-and-media",
+      "status": "success",
+      "coverage": {
+        "discoveredLinks": 14,
+        "checkedPages": 14,
+        "windowLimit": 12,
+        "boundedCoverage": true
+      }
+    },
+    {
+      "name": "Greater Shepparton Council",
+      "url": "https://greatershepparton.vic.gov.au/whats-happening/news",
+      "status": "failed",
+      "error": "Network/proxy connection failed: timed out"
+    },
+    {
+      "name": "Mildura Rural City Council",
+      "url": "https://www.mildura.vic.gov.au/Contact-us/News-and-media/Media-Releases",
+      "status": "failed",
+      "error": "Robots access failed (403); collection stopped"
+    },
+    {
+      "name": "The Shepparton Adviser",
+      "url": "https://www.sheppadviser.com.au/feed/",
+      "status": "success",
+      "coverage": {
+        "discoveredLinks": 1,
+        "checkedPages": 3,
+        "windowLimit": 12,
+        "boundedCoverage": false
+      }
+    },
+    {
+      "name": "Bendigo Times",
+      "url": "https://timesnewsgroup.com.au/bendigotimes/feed/",
+      "status": "success",
+      "coverage": {
+        "discoveredLinks": 10,
+        "checkedPages": 11,
+        "windowLimit": 12,
+        "boundedCoverage": false
+      }
+    },
+    {
+      "name": "Foodmach Careers",
+      "url": "https://foodmach.com.au/jobs/",
+      "status": "success",
+      "coverage": {
+        "discoveredLinks": 0,
+        "checkedPages": 2,
+        "windowLimit": 12,
+        "boundedCoverage": false
+      }
+    }
+  ],
+  "added": 0,
+  "updated": 0,
+  "status": "incomplete",
+  "partialAdded": 1,
+  "partialUpdated": 0,
+  "audit": [
+    {
+      "url": "https://www.bendigo.vic.gov.au/about-us/news-and-media",
+      "retrievedAt": "2026-11-29T20:39:42.723261+00:00",
+      "sha256": "38d94161417dc6a73712429083de339b304ec90998e4c11bbc54220895404d69",
+      "snapshot": "data/evidence/38d94161417dc6a73712429083de339b304ec90998e4c11bbc54220895404d69.txt"
+    },
+    {
+      "url": "https://www.bendigo.vic.gov.au/about-us/news-and-media/brep-site-reaches-important-rezoning-milestone",
+      "retrievedAt": "2026-11-29T20:39:44.707002+00:00",
+      "sha256": "aa72c973fb0647e04c3098a5eddc26726e731d833e91bcb9f188446a19f5e046",
+      "snapshot": "data/evidence/aa72c973fb0647e04c3098a5eddc26726e731d833e91bcb9f188446a19f5e046.txt"
+    },
+    {
+      "url": "https://www.bendigo.vic.gov.au/building-and-business/doing-business-us/contracts-awarded",
+      "retrievedAt": "2026-11-29T20:39:46.721235+00:00",
+      "sha256": "29275145a704d00fcbd08bbbf90a3dedabf3e960bcb0c2a3ad43b645e4c6d931",
+      "snapshot": "data/evidence/29275145a704d00fcbd08bbbf90a3dedabf3e960bcb0c2a3ad43b645e4c6d931.txt"
+    },
+    {
+      "url": "https://www.bendigo.vic.gov.au/about-us/news-and-media/gb-news-and-magazine",
+      "retrievedAt": "2026-11-29T20:39:48.717267+00:00",
+      "sha256": "61a970e48321e656c401141c8045e917cc10dccc4f7e1d0cb2e7efaf7cca146a",
+      "snapshot": "data/evidence/61a970e48321e656c401141c8045e917cc10dccc4f7e1d0cb2e7efaf7cca146a.txt"
+    },
+    {
+      "url": "https://www.bendigo.vic.gov.au/about-us/news-and-media/follow-us-social-media",
+      "retrievedAt": "2026-11-29T20:39:50.723981+00:00",
+      "sha256": "eab378f0e9a58043c23f05cae0cd90a33f059ecd06caba282d8abfa179a6a256",
+      "snapshot": "data/evidence/eab378f0e9a58043c23f05cae0cd90a33f059ecd06caba282d8abfa179a6a256.txt"
+    },
+    {
+      "url": "https://www.bendigo.vic.gov.au/about-us/news-and-media/media-enquiries",
+      "retrievedAt": "2026-11-29T20:39:52.705545+00:00",
+      "sha256": "f69c0a5065c2cd51cb864a9d65340a346b762fdb256da2e90c570cc5ee977a37",
+      "snapshot": "data/evidence/f69c0a5065c2cd51cb864a9d65340a346b762fdb256da2e90c570cc5ee977a37.txt"
+    },
+    {
+      "url": "https://www.bendigo.vic.gov.au/about-us/news-and-media/newsletters",
+      "retrievedAt": "2026-11-29T20:39:54.726709+00:00",
+      "sha256": "320c3de83b688456dd0db03acbb16f54c38c3f724e8d2ff78853d9f93320fa6c",
+      "snapshot": "data/evidence/320c3de83b688456dd0db03acbb16f54c38c3f724e8d2ff78853d9f93320fa6c.txt"
+    },
+    {
+      "url": "https://www.bendigo.vic.gov.au/about-us/news-and-media/expressions-interest-open-elmore-mural",
+      "retrievedAt": "2026-11-29T20:39:56.713612+00:00",
+      "sha256": "2363a429a3e340732aa6dc7943a68bc203485de5d1ab1d6211b46e0bc9f86f1c",
+      "snapshot": "data/evidence/2363a429a3e340732aa6dc7943a68bc203485de5d1ab1d6211b46e0bc9f86f1c.txt"
+    },
+    {
+      "url": "https://www.bendigo.vic.gov.au/about-us/news-and-media/city-apologises-dr-randa-abdel-fattah",
+      "retrievedAt": "2026-11-29T20:39:58.719106+00:00",
+      "sha256": "1158b528e38a56b94176de4c6f6535ee6d2677e1ce2a4f2fa0324e0c91782ccf",
+      "snapshot": "data/evidence/1158b528e38a56b94176de4c6f6535ee6d2677e1ce2a4f2fa0324e0c91782ccf.txt"
+    },
+    {
+      "url": "https://www.bendigo.vic.gov.au/about-us/news-and-media/christmas-tree-lighting-postponed-due-weather-forecast",
+      "retrievedAt": "2026-11-29T20:40:00.716399+00:00",
+      "sha256": "7297aa2ca238922f0a6d74cb2984d1da5be497061649102c3121b6a8414cb868",
+      "snapshot": "data/evidence/7297aa2ca238922f0a6d74cb2984d1da5be497061649102c3121b6a8414cb868.txt"
+    },
+    {
+      "url": "https://www.bendigo.vic.gov.au/about-us/news-and-media/plan-getaway-discounted-flights-bendigo-sydney",
+      "retrievedAt": "2026-11-29T20:40:02.702208+00:00",
+      "sha256": "e62d20becadbb2aae29e1d05985f7fef302ce7a8aa24f6fb8d289b8615a648dc",
+      "snapshot": "data/evidence/e62d20becadbb2aae29e1d05985f7fef302ce7a8aa24f6fb8d289b8615a648dc.txt"
+    },
+    {
+      "url": "https://www.bendigo.vic.gov.au/about-us/news-and-media/city-improve-netball-facilities-huntlys-strauch-reserve",
+      "retrievedAt": "2026-11-29T20:40:04.709413+00:00",
+      "sha256": "41fb223b935a39ba3df973548f4178e3f41abc64397872a829f3ac3abbb99919",
+      "snapshot": "data/evidence/41fb223b935a39ba3df973548f4178e3f41abc64397872a829f3ac3abbb99919.txt"
+    },
+    {
+      "url": "https://www.bendigo.vic.gov.au/about-us/news-and-media/2026-greater-bendigo-youth-award-winners-announced",
+      "retrievedAt": "2026-11-29T20:40:06.728148+00:00",
+      "sha256": "d657c4bb428ff8ccb91fba130cb4b3526b963ee9193fcd08c3e08c8fbbefd4d9",
+      "snapshot": "data/evidence/d657c4bb428ff8ccb91fba130cb4b3526b963ee9193fcd08c3e08c8fbbefd4d9.txt"
+    },
+    {
+      "url": "https://www.bendigo.vic.gov.au/about-us/news-and-media/city-calls-feedback-reviewed-residential-parking-policy",
+      "retrievedAt": "2026-11-29T20:40:08.710141+00:00",
+      "sha256": "e1177259dd346d3e2e9dfef317e65e68e361219425c38ff0675534c09676be30",
+      "snapshot": "data/evidence/e1177259dd346d3e2e9dfef317e65e68e361219425c38ff0675534c09676be30.txt"
+    },
+    {
+      "url": "https://www.bendigo.vic.gov.au/about-us/news-and-media/council-supports-direction-plan-albert-roy-reserve",
+      "retrievedAt": "2026-11-29T20:40:10.709910+00:00",
+      "sha256": "311473bf26aa11a6fa44254514bcce3186e227e6bbb91713e5694200bc5bff23",
+      "snapshot": "data/evidence/311473bf26aa11a6fa44254514bcce3186e227e6bbb91713e5694200bc5bff23.txt"
+    },
+    {
+      "url": "https://www.sheppadviser.com.au/feed",
+      "retrievedAt": "2026-11-29T20:40:58.107666+00:00",
+      "sha256": "56d8537f2b7754b2d5e754bbc314cdcf99654ae58a3ac5885d7917e3140f568c",
+      "snapshot": "data/evidence/56d8537f2b7754b2d5e754bbc314cdcf99654ae58a3ac5885d7917e3140f568c.txt"
+    },
+    {
+      "url": "https://www.sheppadviser.com.au/2m-boost-to-unlock-next-stage-of-gv-link-enterprise-park",
+      "retrievedAt": "2026-11-29T20:41:18.949576+00:00",
+      "sha256": "46984b9aebac369a9e76de96d6a716fc2a402505f92bb4465080c3f85a82bbe6",
+      "snapshot": "data/evidence/46984b9aebac369a9e76de96d6a716fc2a402505f92bb4465080c3f85a82bbe6.txt"
+    },
+    {
+      "url": "https://www.sheppadviser.com.au/more-than-20-years-in-the-making-gv-link-enterprise-park-is-open",
+      "retrievedAt": "2026-11-29T20:41:38.643356+00:00",
+      "sha256": "3454ac169dae1d5bb4fb6f6732cf9be25b352875d012a1cfa420d34586b8bb93",
+      "snapshot": "data/evidence/3454ac169dae1d5bb4fb6f6732cf9be25b352875d012a1cfa420d34586b8bb93.txt"
+    },
+    {
+      "url": "https://www.sheppadviser.com.au/breaking-news-active-parvovirus-outbreak-confirmed",
+      "retrievedAt": "2026-11-29T20:41:58.553884+00:00",
+      "sha256": "2ff6bc12ea0a59b33fb8913fbde6f79b2924562114901400715a06ff423a2100",
+      "snapshot": "data/evidence/2ff6bc12ea0a59b33fb8913fbde6f79b2924562114901400715a06ff423a2100.txt"
+    },
+    {
+      "url": "https://timesnewsgroup.com.au/bendigotimes/feed",
+      "retrievedAt": "2026-11-29T20:42:02.081825+00:00",
+      "sha256": "b4d0a040eaad54e4bce47c1ab6d1bc18cdf6aeec507730708ff92d6af18aaaa7",
+      "snapshot": "data/evidence/b4d0a040eaad54e4bce47c1ab6d1bc18cdf6aeec507730708ff92d6af18aaaa7.txt"
+    },
+    {
+      "url": "https://timesnewsgroup.com.au/bendigotimes/news/funding-supports-new-facility-for-manufacturer",
+      "retrievedAt": "2026-11-29T20:42:03.137348+00:00",
+      "sha256": "6f29473e5f9efa4d398ed5645962868bec3b7214c409d362ca136091c5dd45b7",
+      "snapshot": "data/evidence/6f29473e5f9efa4d398ed5645962868bec3b7214c409d362ca136091c5dd45b7.txt"
+    },
+    {
+      "url": "https://timesnewsgroup.com.au/bendigotimes/news/call-to-weigh-in-on-evolving-eaglehawk",
+      "retrievedAt": "2026-11-29T20:42:05.111156+00:00",
+      "sha256": "e15dbfb7d1e70d371774b5d4c255087d05768ad1f8bddb0dbe964c8491d729a2",
+      "snapshot": "data/evidence/e15dbfb7d1e70d371774b5d4c255087d05768ad1f8bddb0dbe964c8491d729a2.txt"
+    },
+    {
+      "url": "https://timesnewsgroup.com.au/bendigotimes/news/face-to-face-complaints-embraced-by-dispute-resolution-bodies",
+      "retrievedAt": "2026-11-29T20:42:07.102914+00:00",
+      "sha256": "8ddf08646a5ad002d27e562a1859d49cd8037ba459fa5a2fbdc80b1d64a5602a",
+      "snapshot": "data/evidence/8ddf08646a5ad002d27e562a1859d49cd8037ba459fa5a2fbdc80b1d64a5602a.txt"
+    },
+    {
+      "url": "https://timesnewsgroup.com.au/bendigotimes/sport/lawns-bowls-participation-and-facilities-plan",
+      "retrievedAt": "2026-11-29T20:42:09.106148+00:00",
+      "sha256": "007fe7a80eafedd1a8ad9c101ddb9ade037ea4c93ac827817d1fe3cd054d0564",
+      "snapshot": "data/evidence/007fe7a80eafedd1a8ad9c101ddb9ade037ea4c93ac827817d1fe3cd054d0564.txt"
+    },
+    {
+      "url": "https://timesnewsgroup.com.au/bendigotimes/sport/anderson-eager-for-first-taste-of-action-in-aussie-green-and-gold",
+      "retrievedAt": "2026-11-29T20:42:10.973974+00:00",
+      "sha256": "83c7a89a2f0ea751333ad2fe3b65e896246ccb01fb98c691b0216356a4ed107e",
+      "snapshot": "data/evidence/83c7a89a2f0ea751333ad2fe3b65e896246ccb01fb98c691b0216356a4ed107e.txt"
+    },
+    {
+      "url": "https://timesnewsgroup.com.au/bendigotimes/living/from-the-office-of-roland-rocchiccioli-38",
+      "retrievedAt": "2026-11-29T20:42:13.154538+00:00",
+      "sha256": "851d359f7021243a64940177bb2d57db772c5d1e47277b43be7e88e4ddea72a6",
+      "snapshot": "data/evidence/851d359f7021243a64940177bb2d57db772c5d1e47277b43be7e88e4ddea72a6.txt"
+    },
+    {
+      "url": "https://timesnewsgroup.com.au/bendigotimes/sport/bendigo-to-host-2030-state-short-course-champs",
+      "retrievedAt": "2026-11-29T20:42:14.976566+00:00",
+      "sha256": "b3f1e650f43abe2a98c78f050d4e821f4f427804a7d1a6d349b37766ce990de3",
+      "snapshot": "data/evidence/b3f1e650f43abe2a98c78f050d4e821f4f427804a7d1a6d349b37766ce990de3.txt"
+    },
+    {
+      "url": "https://timesnewsgroup.com.au/bendigotimes/living/market-makes-merry-for-families-in-need",
+      "retrievedAt": "2026-11-29T20:42:17.084283+00:00",
+      "sha256": "e57cb23dad315c9b5ee5b6649f2e3396f07b6ab26d397e2c467ab04fac4a3ae5",
+      "snapshot": "data/evidence/e57cb23dad315c9b5ee5b6649f2e3396f07b6ab26d397e2c467ab04fac4a3ae5.txt"
+    },
+    {
+      "url": "https://timesnewsgroup.com.au/bendigotimes/living/ballet-studio-to-stage-the-nutcracker",
+      "retrievedAt": "2026-11-29T20:42:19.095417+00:00",
+      "sha256": "c456430e238581ebd349dbd60765dcd56bad7f1a29591555ccab6cbf4ab171eb",
+      "snapshot": "data/evidence/c456430e238581ebd349dbd60765dcd56bad7f1a29591555ccab6cbf4ab171eb.txt"
+    },
+    {
+      "url": "https://timesnewsgroup.com.au/bendigotimes/news/bridge-players-strike-it-lucky-in-bendigo",
+      "retrievedAt": "2026-11-29T20:42:21.111410+00:00",
+      "sha256": "2865622d26bb396134204223f78971309fab1f931609ed110943bd37079218ca",
+      "snapshot": "data/evidence/2865622d26bb396134204223f78971309fab1f931609ed110943bd37079218ca.txt"
+    },
+    {
+      "url": "https://timesnewsgroup.com.au/bendigotimes/shop-local/the-great-stupa-of-universal-compassions-gift-shop-experience",
+      "retrievedAt": "2026-11-29T20:42:23.194566+00:00",
+      "sha256": "ca8243d384e1d5d4996a423c320fb1a2f421aa44dab200280b68ac7cbcaad02c",
+      "snapshot": "data/evidence/ca8243d384e1d5d4996a423c320fb1a2f421aa44dab200280b68ac7cbcaad02c.txt"
+    },
+    {
+      "url": "https://foodmach.com.au/jobs",
+      "retrievedAt": "2026-11-29T20:42:26.459054+00:00",
+      "sha256": "de3b69f44d67054933adfaff2e2b90c2fb9b1b9a17dd98cccc0fc264448e1ee7",
+      "snapshot": "data/evidence/de3b69f44d67054933adfaff2e2b90c2fb9b1b9a17dd98cccc0fc264448e1ee7.txt"
+    },
+    {
+      "url": "https://foodmach.com.au/jobs",
+      "retrievedAt": "2026-11-29T20:42:28.098238+00:00",
+      "sha256": "cf9eeb848364f5d777da6e652a5489b48626e563e6ef695d05c163bc5fcaa998",
+      "snapshot": "data/evidence/cf9eeb848364f5d777da6e652a5489b48626e563e6ef695d05c163bc5fcaa998.txt"
+    },
+    {
+      "url": "https://foodmach.com.au/jobs",
+      "retrievedAt": "2026-11-29T20:42:30.100252+00:00",
+      "sha256": "c50eac0f3e1f7ab37f2a3c313cddec4c50c050cfa7af6cbc5405155ab7ca8d33",
+      "snapshot": "data/evidence/c50eac0f3e1f7ab37f2a3c313cddec4c50c050cfa7af6cbc5405155ab7ca8d33.txt"
+    }
+  ]
+}

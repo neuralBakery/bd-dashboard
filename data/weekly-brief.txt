@@ -1,5 +1,5 @@
 REGIONAL VICTORIA — WEEKLY INTELLIGENCE
-Generated: 2026-11-23
+Generated: 2026-11-30
 Last successful bounded research run: None
 Latest run: incomplete
 Direct employer hiring does not confirm external provider demand.
@@ -25,6 +25,16 @@ Why it matters / next step (inference): Inference: investigate site timing, work
 Source: https://www.rdv.vic.gov.au/news/investing-in-fast-growing-businesses-to-keep-succeeding
 Assessment: workforceDemand: 4; serviceRelevance: 3; timing: 2; commercialPotential: 0; evidenceStrength: 3; Published direct recruitment does not confirm external provider demand.
 
+Organisation unverified — City to improve netball facilities at Huntly's Strauch Reserve [Monitor; New]
+The City of Greater Bendigo will begin construction this month on the renewal and upgrade of the netball and tennis facilities at Huntly’s Strauch Recreation Reserve, delivering safer, higher-quality courts for local players, families and clubs.
+
+“This is an important project and a strong investment in Strauch Reserve and the Huntly community,” Ms Johnston said.
+
+“The design and timing of works were developed in consultation with user groups, and we are supporting clubs to access alternative places to play and train during construction. The new courts will give local players a safe, reliable place to play and keep Strauch Reserve a welcoming hub for sport and community connection for years to come.”
+Why it matters / next step (inference): Inference: investigate site timing, workforce plans and existing supplier arrangements. External recruitment demand is unconfirmed.
+Source: https://www.bendigo.vic.gov.au/about-us/news-and-media/city-improve-netball-facilities-huntlys-strauch-reserve
+Assessment: workforceDemand: 2; serviceRelevance: 3; timing: 2; commercialPotential: 0; evidenceStrength: 3; Published direct recruitment does not confirm external provider demand.
+
 Organisation unverified — DUMAWUL bus to help cultural immersion [Monitor; New]
 “This new accessible minibus will allow us to transport groups seamlessly across Country, while creating opportunities to expand our cultural offerings into the future.”
 
@@ -33,17 +43,11 @@ Why it matters / next step (inference): Inference: investigate site timing, work
 Source: https://timesnewsgroup.com.au/bendigotimes/news/dumawul-bus-to-help-cultural-immersion
 Assessment: workforceDemand: 2; serviceRelevance: 3; timing: 2; commercialPotential: 0; evidenceStrength: 2; Published direct recruitment does not confirm external provider demand.
 
-Organisation unverified — Greater Bendigo welcomes new Mayor and Deputy Mayor [Monitor; New]
-"Small businesses are the lifeblood of our local economy. They create jobs, bring our streets to life and give Greater Bendigo its character. I want Council to keep creating opportunities for businesses to succeed while strengthening Greater Bendigo's reputation as a leader in tourism, innovation and economic development.
-Why it matters / next step (inference): Inference: investigate site timing, workforce plans and existing supplier arrangements. External recruitment demand is unconfirmed.
-Source: https://www.bendigo.vic.gov.au/about-us/news-and-media/greater-bendigo-welcomes-new-mayor-and-deputy-mayor-0
-Assessment: workforceDemand: 4; serviceRelevance: 0; timing: 2; commercialPotential: 0; evidenceStrength: 3; Published direct recruitment does not confirm external provider demand.; Risk, competitor or economic context: separated from sales opportunities.
-
 COVERAGE / FAILURES
 Regional Development Victoria: failed — Robots access failed (403); collection stopped
 City of Greater Bendigo: success
 Greater Shepparton Council: failed — Network/proxy connection failed: timed out
-Mildura Rural City Council: failed — Discovery returned no article links; not evidence of no developments
+Mildura Rural City Council: failed — Robots access failed (403); collection stopped
 The Shepparton Adviser: success
 Bendigo Times: success
 Foodmach Careers: success

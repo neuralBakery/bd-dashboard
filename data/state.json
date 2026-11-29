@@ -1932,6 +1932,79 @@
       "status": "incomplete",
       "partialAdded": 1,
       "partialUpdated": 0
+    },
+    {
+      "startedAt": "2026-11-29T20:39:40.061512+00:00",
+      "finishedAt": "2026-11-29T20:42:30.129965+00:00",
+      "sources": [
+        {
+          "name": "Regional Development Victoria",
+          "url": "https://www.rdv.vic.gov.au/news",
+          "status": "failed",
+          "error": "Robots access failed (403); collection stopped"
+        },
+        {
+          "name": "City of Greater Bendigo",
+          "url": "https://www.bendigo.vic.gov.au/about-us/news-and-media",
+          "status": "success",
+          "coverage": {
+            "discoveredLinks": 14,
+            "checkedPages": 14,
+            "windowLimit": 12,
+            "boundedCoverage": true
+          }
+        },
+        {
+          "name": "Greater Shepparton Council",
+          "url": "https://greatershepparton.vic.gov.au/whats-happening/news",
+          "status": "failed",
+          "error": "Network/proxy connection failed: timed out"
+        },
+        {
+          "name": "Mildura Rural City Council",
+          "url": "https://www.mildura.vic.gov.au/Contact-us/News-and-media/Media-Releases",
+          "status": "failed",
+          "error": "Robots access failed (403); collection stopped"
+        },
+        {
+          "name": "The Shepparton Adviser",
+          "url": "https://www.sheppadviser.com.au/feed/",
+          "status": "success",
+          "coverage": {
+            "discoveredLinks": 1,
+            "checkedPages": 3,
+            "windowLimit": 12,
+            "boundedCoverage": false
+          }
+        },
+        {
+          "name": "Bendigo Times",
+          "url": "https://timesnewsgroup.com.au/bendigotimes/feed/",
+          "status": "success",
+          "coverage": {
+            "discoveredLinks": 10,
+            "checkedPages": 11,
+            "windowLimit": 12,
+            "boundedCoverage": false
+          }
+        },
+        {
+          "name": "Foodmach Careers",
+          "url": "https://foodmach.com.au/jobs/",
+          "status": "success",
+          "coverage": {
+            "discoveredLinks": 0,
+            "checkedPages": 2,
+            "windowLimit": 12,
+            "boundedCoverage": false
+          }
+        }
+      ],
+      "added": 0,
+      "updated": 0,
+      "status": "incomplete",
+      "partialAdded": 1,
+      "partialUpdated": 0
     }
   ],
   "partialRecords": [
@@ -2426,7 +2499,7 @@
       "verification": "source checked",
       "confidence": "Source text checked; commercial relevance is inference",
       "firstDiscovered": "2026-11-05T03:31:40.257994+00:00",
-      "lastChecked": "2026-11-22T20:36:01.998772+00:00",
+      "lastChecked": "2026-11-29T20:40:10.719852+00:00",
       "change": "Unchanged",
       "history": [
         {
@@ -2687,7 +2760,7 @@
       "verification": "source checked",
       "confidence": "Source text checked; commercial relevance is inference",
       "firstDiscovered": "2026-11-05T03:32:58.334451+00:00",
-      "lastChecked": "2026-11-22T20:37:53.414486+00:00",
+      "lastChecked": "2026-11-29T20:41:58.565465+00:00",
       "change": "Unchanged",
       "history": [
         {
@@ -2812,7 +2885,7 @@
       "verification": "source checked",
       "confidence": "Source text checked; commercial relevance is inference",
       "firstDiscovered": "2026-11-05T03:33:18.434311+00:00",
-      "lastChecked": "2026-11-22T20:37:53.418031+00:00",
+      "lastChecked": "2026-11-29T20:41:58.568412+00:00",
       "change": "Unchanged",
       "history": [],
       "evidence": [
@@ -2885,7 +2958,7 @@
       "verification": "source checked",
       "confidence": "Source text checked; commercial relevance is inference",
       "firstDiscovered": "2026-11-05T03:33:18.434311+00:00",
-      "lastChecked": "2026-11-22T20:37:53.418308+00:00",
+      "lastChecked": "2026-11-29T20:41:58.568636+00:00",
       "change": "Unchanged",
       "history": [
         {
@@ -3091,7 +3164,7 @@
       "verification": "source checked",
       "confidence": "Source text checked; commercial relevance is inference",
       "firstDiscovered": "2026-11-05T03:33:42.627491+00:00",
-      "lastChecked": "2026-11-22T20:38:18.170047+00:00",
+      "lastChecked": "2026-11-29T20:42:23.202488+00:00",
       "change": "Unchanged",
       "history": [
         {
@@ -3291,7 +3364,7 @@
       "verification": "source checked",
       "confidence": "Source text checked; commercial relevance is inference",
       "firstDiscovered": "2026-11-05T03:34:10.312128+00:00",
-      "lastChecked": "2026-11-22T20:38:25.685039+00:00",
+      "lastChecked": "2026-11-29T20:42:30.126805+00:00",
       "change": "Unchanged",
       "history": [
         {
@@ -3751,9 +3824,80 @@
       "priority": "Monitor",
       "changedAt": "2026-11-22T20:38:25.695864+00:00",
       "coverageStatus": "Partial coverage — completed source only"
+    },
+    {
+      "id": "Aa9402488e9aa49446c45",
+      "company": "Organisation unverified",
+      "region": "Bendigo",
+      "town": "Bendigo",
+      "geographicMatches": [
+        {
+          "branch": "Bendigo",
+          "town": "Bendigo"
+        }
+      ],
+      "sector": "Industry unverified",
+      "type": "Expansion & investment",
+      "date": "2026-11-25",
+      "headline": "City to improve netball facilities at Huntly's Strauch Reserve",
+      "summary": "The City of Greater Bendigo will begin construction this month on the renewal and upgrade of the netball and tennis facilities at Huntly’s Strauch Recreation Reserve, delivering safer, higher-quality courts for local players, families and clubs.\n\n“This is an important project and a strong investment in Strauch Reserve and the Huntly community,” Ms Johnston said.\n\n“The design and timing of works were developed in consultation with user groups, and we are supporting clubs to access alternative places to play and train during construction. The new courts will give local players a safe, reliable place to play and keep Strauch Reserve a welcoming hub for sport and community connection for years to come.”",
+      "source": "City of Greater Bendigo",
+      "url": "https://www.bendigo.vic.gov.au/about-us/news-and-media/city-improve-netball-facilities-huntlys-strauch-reserve",
+      "state": "New",
+      "note": "",
+      "contact": "Operations / HR / procurement role — name unverified",
+      "contactUrl": "",
+      "relationship": "Unverified",
+      "primarySource": true,
+      "verification": "source checked",
+      "confidence": "Source text checked; commercial relevance is inference",
+      "firstDiscovered": "2026-11-29T20:40:10.726421+00:00",
+      "lastChecked": "2026-11-29T20:40:10.726426+00:00",
+      "change": "New",
+      "history": [],
+      "evidence": [
+        {
+          "url": "https://www.bendigo.vic.gov.au/about-us/news-and-media/city-improve-netball-facilities-huntlys-strauch-reserve",
+          "publisher": "City of Greater Bendigo",
+          "publicationDate": "2026-11-25",
+          "retrievedAt": "2026-11-29T20:40:10.726429+00:00",
+          "sha256": "41fb223b935a39ba3df973548f4178e3f41abc64397872a829f3ac3abbb99919",
+          "snapshot": "data/evidence/41fb223b935a39ba3df973548f4178e3f41abc64397872a829f3ac3abbb99919.txt",
+          "quotes": [
+            "The City of Greater Bendigo will begin construction this month on the renewal and upgrade of the netball and tennis facilities at Huntly’s Strauch Recreation Reserve, delivering safer, higher-quality courts for local players, families and clubs.",
+            "“This is an important project and a strong investment in Strauch Reserve and the Huntly community,” Ms Johnston said.",
+            "“The design and timing of works were developed in consultation with user groups, and we are supporting clubs to access alternative places to play and train during construction. The new courts will give local players a safe, reliable place to play and keep Strauch Reserve a welcoming hub for sport and community connection for years to come.”"
+          ]
+        }
+      ],
+      "angle": "Inference: investigate site timing, workforce plans and existing supplier arrangements. External recruitment demand is unconfirmed.",
+      "assessment": {
+        "score": 10,
+        "maximum": 14,
+        "criteria": {
+          "workforceDemand": 2,
+          "serviceRelevance": 3,
+          "timing": 2,
+          "commercialPotential": 0,
+          "evidenceStrength": 3
+        },
+        "priority": "Monitor",
+        "reasons": [
+          "workforceDemand: 2",
+          "serviceRelevance: 3",
+          "timing: 2",
+          "commercialPotential: 0",
+          "evidenceStrength: 3",
+          "Published direct recruitment does not confirm external provider demand."
+        ],
+        "ageDays": 5
+      },
+      "priority": "Monitor",
+      "changedAt": "2026-11-29T20:42:30.128021+00:00",
+      "coverageStatus": "Partial coverage — completed source only"
     }
   ],
-  "lastPartialUpdate": "2026-11-22T20:38:25.696238+00:00",
+  "lastPartialUpdate": "2026-11-29T20:42:30.128333+00:00",
   "lastReprocessing": {
     "at": "2026-11-05T03:36:46.463966+00:00",
     "reason": "Corrected content scope, company attribution and publication metadata using original source snapshots",
