@@ -1,4 +1,5 @@
 """Bounded, robots-aware public-source collection. No browser automation or paywall bypass."""
+from datetime import datetime
 import hashlib
 import json
 import re
@@ -25,6 +26,7 @@ class Page(HTMLParser):
         self._capture = None
         self._buffer = []
         self._skip = 0
+        self._published_label = False
         self._json = False
         self._jsonbuf = []
         self.structured = []
@@ -58,6 +60,7 @@ class Page(HTMLParser):
         if not self._skip and not self._body_finished and (tag in ('h1', 'title', 'p') or (tag == 'li' and self._main)) and self._capture is None:
             self._capture = tag
             self._buffer = []
+            self._published_label = tag == 'p' and 'published-on' in a.get('class', '').split()
 
     def handle_data(self, data):
         if self._json:
@@ -79,7 +82,15 @@ class Page(HTMLParser):
             self._skip = max(0, self._skip - 1)
         if tag == self._capture:
             value = re.sub(r'\s+', ' ', ''.join(self._buffer)).strip()
-            if tag == 'h1' or (tag == 'title' and not self.title):
+            if self._published_label:
+                m = re.fullmatch(r'Published on (\d{1,2} [A-Za-z]+ \d{4})', value, re.I)
+                if m and not self.date:
+                    try:
+                        self.date = datetime.strptime(m[1], '%d %B %Y').date().isoformat()
+                    except ValueError:
+                        pass
+                self._published_label = False
+            elif tag == 'h1' or (tag == 'title' and not self.title):
                 self.title = value
             elif value and tag in ('p', 'li'):
                 self.paragraphs.append(value)
@@ -120,11 +131,16 @@ class Collector:
         self.robots = {}
         self.last_request = {}
         self.audit = []
+        self.host_crawl_delays = {}
+        for src in config.get('sources', []):
+            host = urllib.parse.urlsplit(src['url']).hostname
+            self.host_crawl_delays[host] = max(
+                self.host_crawl_delays.get(host, 0), src.get('min_request_interval_seconds', 0))
 
     def _request(self, url, delay=0):
         url = canonical(url)
         host = urllib.parse.urlsplit(url).hostname
-        interval = max(self.config.get('request_interval_seconds', 2), delay)
+        interval = max(self.config.get('request_interval_seconds', 2), delay, self.host_crawl_delays.get(host, 0))
         time.sleep(max(0, self.last_request.get(host, 0) + interval - time.monotonic()))
         self.last_request[host] = time.monotonic()
         opener = urllib.request.build_opener(SafeRedirect(host))
@@ -177,6 +193,17 @@ class Collector:
         p.finish()
         if p.restricted:
             raise ValueError('Publisher restricts access or reuse; not collected')
+        # This council project portal places headline and body in separate regions.
+        # Reparse only its public main content, not sidebar, modal or login text.
+        if not p.paragraphs and urllib.parse.urlsplit(url).hostname == 'shaping.greatershepparton.com.au':
+            main = re.search(r'<main\b[^>]*>.*?</main\s*>', text, re.I | re.S)
+            if main:
+                body = Page()
+                body.feed(main[0])
+                body.finish()
+                if body.restricted:
+                    raise ValueError('Publisher restricts access or reuse; not collected')
+                p.paragraphs = body.paragraphs
         if not p.title or not p.paragraphs:
             raise ValueError('No readable title/article text; source adapter needs review')
         return {'url': canonical(url), 'title': p.title, 'date': p.date,

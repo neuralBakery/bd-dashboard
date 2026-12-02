@@ -63,7 +63,7 @@
       "name": "Mildura Rural City Council",
       "url": "https://www.mildura.vic.gov.au/Contact-us/News-and-media/Media-Releases",
       "paths": [
-        "/Contact-us/News-and-media/Media-Releases/"
+        "/Latest-News/"
       ],
       "primary": true
     },
@@ -88,6 +88,32 @@
       "url": "https://foodmach.com.au/jobs/",
       "paths": [
         "/jobs/"
+      ],
+      "primary": true
+    },
+    {
+      "name": "Victorian Jobs, Skills, Industry and Regions",
+      "url": "https://djsir.vic.gov.au/news-and-articles",
+      "paths": [
+        "/news-and-articles/"
+      ],
+      "primary": true
+    },
+    {
+      "name": "Lower Murray Water (Sunraysia)",
+      "url": "https://www.lmw.vic.gov.au/latest-news/",
+      "paths": [
+        "/latest-news/"
+      ],
+      "primary": true,
+      "min_request_interval_seconds": 10
+    },
+    {
+      "name": "Shaping Greater Shepp (selected council projects)",
+      "url": "https://shaping.greatershepparton.com.au/projects",
+      "paths": [
+        "/proposed-sale-land-stage-2-gv-link",
+        "/renewable-energy-zone"
       ],
       "primary": true
     }
